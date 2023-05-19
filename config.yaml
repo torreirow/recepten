@@ -1,0 +1,26 @@
+baseURL: https://www.toorren.net/recepten
+languageCode: en-us
+title: Wouter Recepten
+theme: summer-qremix
+params:
+  tagline: Family Best Recipes
+  copyright: >-
+    © 2017-2022 [Connor Bär](https://twitter.com/connor_baer). © 2022 [Pim
+    Snel](https://github.com/mipmip). All rights reserved.
+  links: []
+  moreLinksTitle: More Themes
+  moreLinks:
+    - name: Wouter
+      url: http://www.toorren.net
+    - name: Maaike
+      url: http://www.intomission.nl
+  color: '#2F5536'
+  font: Taviraj
+  resources: []
+  header_image: foodbanner2.png
+  logo_image: logo.svg
+  favicon_image: favicon.png
+markup:
+  goldmark:
+    renderer:
+      unsafe: true

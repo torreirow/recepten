@@ -1,4 +1,9 @@
-on: push
+on:
+  push:
+    branches:
+      - 'main'
+  workflow_dispatch:
+
 name: Deploy website on push
 jobs:
   web-deploy:
@@ -11,7 +16,7 @@ jobs:
     - name: Sync files
       uses: SamKirkland/FTP-Deploy-Action@v4.3.4
       with:
-        server-dir: ./recepten
+        server-dir: ./recepten/
         server: ${{ secrets.WEBSITESERVER }}
         username: ${{ secrets.QUIQRUSERNAME }}
         password: ${{ secrets.QUIQRPASSWORD }}

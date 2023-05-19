@@ -1,12 +1,5 @@
-# This is a basic workflow to help you get started with Actions
-
-name: CI
-
-# Controls when the workflow will run
-on:
-
-  # Allows you to run this workflow manually from the Actions tab
-workflow_dispatch:
+on: push
+name: Deploy website on push
 jobs:
   web-deploy:
     name: Deploy
@@ -14,11 +7,10 @@ jobs:
     steps:
     - name: Get latest code
       uses: actions/checkout@v3
-    
+      
     - name: Sync files
       uses: SamKirkland/FTP-Deploy-Action@v4.3.4
-      with
-        dry-ryn: true
+      with:
         server-dir: ./recepten
         server: ${{ secrets.WEBSITESERVER }}
         username: ${{ secrets.QUIQRUSERNAME }}

@@ -21,6 +21,8 @@ jobs:
     - name: Sync files
       uses: SamKirkland/FTP-Deploy-Action@v4.3.4
       with
+        dry-ryn: true
+        server-dir: ./recepten
         server: ${{ secrets.WEBSITESERVER }}
         username: ${{ secrets.QUIQRUSERNAME }}
         password: ${{ secrets.QUIQRPASSWORD }}

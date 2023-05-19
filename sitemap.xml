@@ -36,13 +36,15 @@
   </url><url>
     <loc>https://www.toorren.net/recepten/tags/fruit/</loc>
   </url><url>
-    <loc>https://www.toorren.net/recepten/recipe/gehaktballen_wouter/</loc>
-  </url><url>
     <loc>https://www.toorren.net/recepten/recipe/gin-tonic-popsicle/</loc>
   </url><url>
     <loc>https://www.toorren.net/recepten/recipe/halloumi-watermelon-breadcrumbs/</loc>
   </url><url>
     <loc>https://www.toorren.net/recepten/recipe/physalis-caipiroska/</loc>
+  </url><url>
+    <loc>https://www.toorren.net/recepten/tags/meat/</loc>
+  </url><url>
+    <loc>https://www.toorren.net/recepten/recipe/gehaktballen_wouter/</loc>
   </url><url>
     <loc>https://www.toorren.net/recepten/page/</loc>
   </url><url>
@@ -60,6 +62,8 @@
   </url><url>
     <loc>https://www.toorren.net/recepten/tags/salty/</loc>
   </url><url>
+    <loc>https://www.toorren.net/recepten/tags/sidedish/</loc>
+  </url><url>
     <loc>https://www.toorren.net/recepten/tags/snacks/</loc>
   </url><url>
     <loc>https://www.toorren.net/recepten/tags/sweet/</loc>
@@ -69,5 +73,7 @@
     <loc>https://www.toorren.net/recepten/tags/vegan/</loc>
   </url><url>
     <loc>https://www.toorren.net/recepten/tags/vegetarian/</loc>
+  </url><url>
+    <loc>https://www.toorren.net/recepten/tags/vegitarian/</loc>
   </url>
 </urlset>

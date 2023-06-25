@@ -21,3 +21,5 @@
   _mergePartial: https://raw.githubusercontent.com/quiqr/model-partials/main/singles/configuration-hugo-076.yml
   file: config.yaml
 
+- key: wouterkey
+  _mergePartial: readme

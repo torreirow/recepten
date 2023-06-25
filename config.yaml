@@ -1,6 +1,6 @@
 baseURL: https://www.toorren.net/recepten
 languageCode: en-us
-title: Wouter Recepten
+title: Toorrenaer Recepten
 theme: summer-qremix
 params:
   tagline: Family Best Recipes
@@ -14,7 +14,7 @@ params:
       url: http://www.toorren.net
     - name: Maaike
       url: http://www.intomission.nl
-  color: '#2F5536'
+  color: '#2B3C2B'
   font: Taviraj
   resources: []
   header_image: foodbanner2.png

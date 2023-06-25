@@ -9,6 +9,11 @@
   menuItems:
     - key: images
 
+- key: wouter
+  title: Wouter
+  menuItems:
+    - key: wouterkey
+
 - key: Settings
   title: "Settings "
   menuItems:

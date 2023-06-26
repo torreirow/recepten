@@ -33,3 +33,4 @@ jobs:
         username: ${{ secrets.QUIQRUSERNAME }}
         password: ${{ secrets.QUIQRPASSWORD }}
         local-dir: ./public/
+        server-dir: ./recepten/

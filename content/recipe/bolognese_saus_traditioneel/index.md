@@ -2,9 +2,8 @@
 title: Bolognese saus Traditioneel
 ref: ''
 image: false
-category: Pasta
+category: dinner
 tags:
-  - Dinner
   - Italian
   - Pasta
 time: 30 minutes

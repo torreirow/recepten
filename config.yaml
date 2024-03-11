@@ -1,12 +1,10 @@
-baseURL: https://www.toorren.net/recepten
+baseURL: https://www.toorren.net
 languageCode: en-us
 title: Toorrenaer Recepten
 theme: summer-qremix
 params:
   tagline: Family Best Recipes
-  copyright: >-
-    © 2017-2022 [Connor Bär](https://twitter.com/connor_baer). © 2022 [Pim
-    Snel](https://github.com/mipmip). All rights reserved.
+  copyright: © 2024 - W. van der Toorren
   links: []
   moreLinksTitle: More Themes
   moreLinks:

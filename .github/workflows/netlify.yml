@@ -23,7 +23,7 @@ jobs:
           mv public $HOME/public  # Move the built site to temporary location
 
       - name: Deploy to Other Repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v3
         with:
           repository: TorreiroW/woutersite-live # target repository
           token: ${{ secrets.WEBSITE_SYNC_PAT}}
@@ -40,6 +40,7 @@ jobs:
             git push
           else
             echo "No changes to commit."
+            exit 0
           fi
 
       - name: Clean Up

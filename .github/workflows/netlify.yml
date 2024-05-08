@@ -19,7 +19,7 @@ jobs:
 
       - name: Build
         run: |
-          hugo --minify --baseURL https://torreirowrecepten.netlify.com/
+          hugo --minify --baseURL https://toorren.net/
           mv public $HOME/public  # Move the built site to temporary location
 
       - name: Deploy to Other Repository

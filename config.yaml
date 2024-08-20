@@ -22,3 +22,4 @@ markup:
   goldmark:
     renderer:
       unsafe: true
+enableRobotsTXT: false

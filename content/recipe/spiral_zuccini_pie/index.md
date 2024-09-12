@@ -23,6 +23,7 @@ ingredients:
     amount: 1 
     unit: pcs
   - name: A small bunch dill, finely chopped
+    amount: 1
     unit: pcs
   - name: courgettes, thin strips using a mandoline or knife
     amount: 3 

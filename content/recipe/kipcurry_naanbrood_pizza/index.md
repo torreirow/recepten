@@ -77,6 +77,17 @@ side_image: ./images/kipcurry_naanpizza.png
 
 Tip: Wil je zelf naanbrood maken? Begin dan met het naanbrood. De bereiding vind je onderaan de [pagina](#Naanbrood)
 
+### Voorbereiding
+
+- Snijd de kipfilet in stukjes
+- Maak een marinade van kwark en melk (of alleen karnemelk) en voeg indiaase kruiden toe, bijvoorbeeld tandoori en kurkuma
+- Meng de stukjes kipfilet door de marinade en laat tenmiste 30 minuten staan.
+
+__Voordat je de kip gaat bakken__
+
+- Haal de kipfilet uit de marinade en gooi de overtollig mariande weg. De kip niet te veel laten uitlekken.
+- Voeg een eetlepel bloem toe en mix het goed door elkaar zodat alle stukjes voorzien zijn van bloem aan de buitenkant.
+
 
 ### Kip Curry 
 
@@ -85,7 +96,6 @@ Tip: Wil je zelf naanbrood maken? Begin dan met het naanbrood. De bereiding vind
 - Snijd de ui en paprika naar eigen smaak, in ringen of stukjes.
 - Laat de kikkererwten uitlekken in een zeef.
 - Snijd de lente-ui in kleine ringetjes.
-- Snijd de kipfilet in stukjes.
 
 - Verwarm een koekenpan op middelhoog vuur met 2 el zonnebloemolie.
 - Voeg de gesneden kipfilet toe en bak tot ze goudbruin zijn aan de buitenkant.

@@ -5,6 +5,8 @@ image: true
 category: dinner
 tags:
   - dinner
+  - testing
+  - portugal
 time: 30m
 quantity: 4/8
 ingredients:

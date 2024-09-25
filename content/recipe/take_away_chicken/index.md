@@ -9,6 +9,7 @@ tags:
   - sweet
   - christmas
   - vegetarian
+  - testing
 ingredients:
   - name: kipfilet
     amount: 600

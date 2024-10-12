@@ -60,7 +60,7 @@ ingredients:
     unit: liter  
     amount: "1"
   - name: Nutmeg  
-    4nit: taste  
+    unit: taste  
     amount: "to"
   - name: Salt and pepper  
     unit: taste  
@@ -93,7 +93,7 @@ side_image: ./images/hamburger_rauw.png
 
 - Melt the butter in a saucepan over low heat. Stir in the flour to make a roux, cooking for a few minutes.
 - Gradually add the milk, whisking to avoid lumps. Bring to a boil, then reduce heat and cook until thickened.
-- Season with salt, pepper, and a pinch of nutmeg.
+- Season with salt, pepper, and a pinch of nutmeg. (just one!)
 
 ### 3. Assemble the lasagne:
 

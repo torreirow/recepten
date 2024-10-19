@@ -1,3 +1,4 @@
+---
 title: Kip Aardappels Sperziebonen Schotel
 ref: "kip_aardappels_sperziebonen_schotel"
 image: true

@@ -1,3 +1,4 @@
+---
 title: Parelcouscous met Pompoen, Geitenkaas en Walnoten
 ref: "parelcouscous_pompoen_geitenkaas_walnoten"
 image: true

@@ -108,4 +108,3 @@ side_image: ./images/hamburger_rauw.png
 - Bake the lasagne for **35-40 minutes** until golden and bubbling.
 - Let it rest for 10 minutes before slicing.
 
-B

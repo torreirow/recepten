@@ -78,10 +78,14 @@
   }
   // Stijl voor de hero-title
   .hero-title {
-    font-size: 14pt; // Kleinere tekstgrootte
+    font-size: 18pt; // Kleinere tekstgrootte
     font-weight: bold; // Maak de tekst bold
     margin-top: 0; // Verwijder marge bovenaan
     margin-bottom: 10pt; // Enige marge onder de titel
+  }
+  // Ruimte tussen de recepttitel en de bereiding verkleinen
+  .content-top {
+    margin-bottom: 1px; // Pas dit aan om de ruimte te verkleinen
   }
 
 

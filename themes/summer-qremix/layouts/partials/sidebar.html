@@ -2,6 +2,9 @@
   <div class="sidebar-background" style="background-image: url('{{ .Permalink }}{{ .Params.side_image }}'); "></div>
   <div class="sidebar-overlay"></div>
   <div class="sidebar-wrapper">
+  <div class="print-button">
+        <button onclick="window.print();">Print</button>
+  </div>
     <h1 class="sidebar-headline">Ingredients</h1>
     <form class="sidebar-ingredients">
       {{ range .Params.ingredients }}

@@ -60,3 +60,92 @@
 // 6. Theme //
 
 @import "custom/theme";
+
+@media print {
+  // Verberg alle elementen die je niet wilt afdrukken
+  .hero-background,
+  .meta,
+  .metabar-wrapper,
+  .share {
+    display: none !important;
+  }
+
+  // Basisstijl voor de body
+  body {
+    background: white; // Witte achtergrond
+    color: black; // Zwarte tekstkleur voor goede leesbaarheid
+    font-size: 12pt; // Algemene tekstgrootte
+  }
+  // Stijl voor de hero-title
+  .hero-title {
+    font-size: 14pt; // Kleinere tekstgrootte
+    font-weight: bold; // Maak de tekst bold
+    margin-top: 0; // Verwijder marge bovenaan
+    margin-bottom: 10pt; // Enige marge onder de titel
+  }
+
+
+  // Stijl voor de titel van het recept
+  h1.title {
+    font-size: 18pt; // Grotere tekstgrootte voor de titel
+    margin-top: 0; // Verwijder marge bovenaan
+    margin-bottom: 10pt; // Enige marge onder de titel
+  }
+
+  // Stijl voor de omschrijving van het recept
+  .description {
+    font-size: 14pt; // Standaard tekstgrootte voor de omschrijving
+    margin-bottom: 20pt; // Ruimte onder de omschrijving
+  }
+
+
+  .sidebar {
+    display: flex;
+    flex-direction: column; // Zorg ervoor dat items onder elkaar staan
+    justify-content: center; // Centreer de items verticaal
+    align-items: center; // Centreer de items horizontaal
+    height: auto; // Zorg ervoor dat de sidebar zich aanpast aan de inhoud
+    background-color: white !important; // Zorg voor een witte achtergrond
+    padding: 10px; // Voeg padding toe voor ruimte rondom de inhoud
+    color: black !important; // Zorg ervoor dat de tekst zwart is
+  }
+
+  .sidebar p {
+    margin-top: 0; // Geen marge aan de bovenkant van de paragrafen
+    margin-bottom: 5pt; // Enige marge onder de paragrafen
+  }
+
+
+  // Maak de achtergrondkleur van de sidebar wit
+  .sidebar-background {
+    background-image: none !important; // Verberg de achtergrondafbeelding
+    background-color: white !important; // Maak de achtergrondkleur wit
+  }
+
+  // Zorg ervoor dat de sidebar zelf ook een witte achtergrond heeft
+  .sidebar {
+    background-color: white !important; // Maak de sidebar wit
+  }
+
+  // Zorg ervoor dat alle divs binnen de sidebar ook een witte achtergrond hebben
+  .sidebar * {
+    background-color: white !important; // Maak alle elementen binnen de sidebar wit
+    color: black !important; // Zorg ervoor dat de tekst goed leesbaar is
+  } 
+
+  // Verberg alle footer elementen
+  footer, .footer, .footer-wrapper, .meta-footer, .hero-backkground, .print-button {
+    display: none !important; // Verberg de footer-elementen
+  }
+
+  // Stijlen voor de ingrediënten sectie
+  .ingredients {
+    margin-top: 20pt; // Ruimte boven de ingrediënten
+    margin-bottom: 20pt; // Ruimte onder de ingrediënten
+  }
+
+  // Algemene styling voor alle andere elementen
+  h2, h3, h4, h5, h6 {
+    page-break-after: avoid; // Voorkom paginawisseling na kopjes
+  }
+}

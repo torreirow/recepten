@@ -2930,3 +2930,55 @@ textarea {
 
 .content-top {
   position: relative; }
+
+@media print {
+  .hero-background,
+  .meta,
+  .metabar-wrapper,
+  .share {
+    display: none !important; }
+  body {
+    background: white;
+    color: black;
+    font-size: 12pt; }
+  .hero-title {
+    font-size: 18pt;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 10pt; }
+  .content-top {
+    margin-bottom: 1px; }
+  h1.title {
+    font-size: 18pt;
+    margin-top: 0;
+    margin-bottom: 10pt; }
+  .description {
+    font-size: 14pt;
+    margin-bottom: 20pt; }
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    background-color: white !important;
+    padding: 10px;
+    color: black !important; }
+  .sidebar p {
+    margin-top: 0;
+    margin-bottom: 5pt; }
+  .sidebar-background {
+    background-image: none !important;
+    background-color: white !important; }
+  .sidebar {
+    background-color: white !important; }
+  .sidebar * {
+    background-color: white !important;
+    color: black !important; }
+  footer, .footer, .footer-wrapper, .meta-footer, .hero-backkground, .print-button {
+    display: none !important; }
+  .ingredients {
+    margin-top: 20pt;
+    margin-bottom: 20pt; }
+  h2, h3, h4, h5, h6 {
+    page-break-after: avoid; } }

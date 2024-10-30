@@ -1,75 +1,64 @@
 ---
-title: Bitoque à Portuguesa
-ref: ""
+title: Bitoque a Portugesa
+ref: "bitoque_a_portugesa"
 image: true
 category: dinner
 tags:
   - dinner
-  - portugal
-  - testing
-time: 20m + 10
-quantity: 4
+  - meat
+  - Testing
+time: 45 mins
+quantity: 2
 ingredients:
-  - name: Bieflapjes (of kalfsvlees)
-    unit: stuks
-    amount: "4"
-  - name: Rijst
-    unit: kopjes
-    amount: "2"
-  - name: Aardappels
-    unit: gram
-    amount: "800"
-  - name: Eieren
-    unit: stuks
-    amount: "4"
-  - name: Bouillonblokjes
-    unit: stuks
-    amount: "2"
-  - name: Water
-    unit: kopjes
-    amount: "4"
-  - name: Boter
-    unit: 
-    amount: ""
-  - name: Witte wijn
-    unit: scheut
-    amount: ""
-  - name: Knoflook
-    unit: tenen
-    amount: "4"
-  - name: Laurierblaadjes
-    unit: stuks
-    amount: "4"
-  - name: Olijfolie
-    unit: 
-    amount: ""
-  - name: Mosterd
-    unit: 
-    amount: ""
-  - name: Zout & peper
-    unit: 
-    amount: ""
-  - name: Olie om te frituren
-    unit: 
-    amount: ""
-side_image: 
+
+  - name: bieflapjes (of kalfsvlees)
+    amount: 2
+    unit: pcs
+  - name: rijst
+    amount: 1
+    unit: cup
+  - name: aardappels
+    amount: 400
+    unit: g
+  - name: eieren
+    amount: 2
+    unit: pcs
+  - name: bouillonblokje
+    amount: 1
+    unit: pcs
+  - name: water
+    amount: 2
+    unit: cups
+  - name: boter
+    amount: to taste
+    unit: none
+  - name: witte wijn
+    amount: a splash
+    unit: none
+  - name: knoflook
+    amount: 2
+    unit: cloves
+  - name: laurierblaadjes
+    amount: 2
+    unit: pcs
+  - name: olijfolie
+    amount: to taste
+    unit: none
+  - name: mosterd
+    amount: 1
+    unit: tbsp
+  - name: zout & peper
+    amount: to taste
+    unit: none
+  - name: olie om te frituren
+    amount: to taste
+    unit: none
+side_image: ./images/portugees_biefstuk_rijst_frietjes_ei.png
 ---
-
-#### Bereiding
-
-- Snijd 150 g katenspek in kleine stukjes
-- Bak in een ruime pan (zonder olie) rondom aan. De katenspek hoeft niet door- en door krokant te zijn. Haal uit de pan en zet even weg.
-- Mix ondertussen in de foodprocessor of met de kom van de staafmixer 2 tenen knoflook, 2 sjalotten en 1 rode peper fijn. Je kan het ook ragfijn snijden. 
-- Voeg wat olie toe aan de pan en fruit op laag vuur even aan.
-
-- Snijd ondertussen 1 kleine kipfilet heel fijn (hele kleine stukjes) en voeg toe aan het geheel. 
-- Bak al omscheppend enkele minuten tot de kip gaar is.
-
-- Voeg 4 el ketjap manis toe samen met 1 verkruimeld kipbouillonblokje en 1 tl laos. Meng door het geheel.
-- Voeg nu ook de katenspek weer toe en laat op laag vuur even pruttelen.
-- Schuif het mengsel nu naar één kant van de pan en voeg 2 eieren toe. Blijf roeren zodat je roerei krijgt. 
-- Meng vervolgens door de rest van het geheel.
-- Voeg vervolgens circa 150-200 g spits- of witte kool toe en meng door het geheel. Laat op matig vuur pruttelen (eventueel met deksel).
-
-- Maak de mihoen door deze 2 minuten te koken in ruim water. Spoel af onder koud water en laat uitlekken.
-- Voeg nu de mihoen stapsgewijs toe en roer steeds goed door elkaar. Doe niet in een keer de mihoen erbij, want dan is het een klus om alles goed te vermengen.
+### Bereiding
+- Sla de bieflapjes goed plat en breng op smaak met zout, peper, laurierblaadjes, en een in plakjes gesneden teen knoflook.
+- Verwarm een pan met een scheut olijfolie en een geperst teentje knoflook. Voeg de rijst toe en roer kort door. Doe het bouillonblokje en twee kopjes water erbij en laat sudderen tot het water verdampt is en de rijst gaar is.
+- Schil de aardappels en snijd ze in frietjes. Frituur de frietjes goudbruin en laat uitlekken op keukenpapier.
+- Verhit een koekenpan met boter en olie, bak het vlees aan beide kanten gaar. Blus de pan af met een scheut witte wijn, voeg een lepel mosterd toe en roer goed door. Laat het kort inkoken en zet het vuur uit.
+- Bak de eieren in een beetje boter.
+- Serveer het vlees in het midden van het bord, giet de saus erover en leg een gebakken ei bovenop. Serveer de rijst aan één kant van het bord en de frietjes aan de andere kant. Bom apetite!

@@ -15,12 +15,18 @@ ingredients:
   - name: Union
     unit: whole
     amount: '1'
+  - name: Garlic
+    amount: '2'
+    unit: gloves
   - name: Mushrooms
     unit: grams
     amount: '400'
   - name: Italian herbs
     unit: tbsp
     amount: '1'
+  - name: Risotto
+    amount: 300
+    unit: grams
   - name: vegetable stock/broth
     unit: ml
     amount: '600'

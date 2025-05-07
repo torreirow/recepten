@@ -5,7 +5,6 @@ image: true
 category: dinner
 tags:
   - dinner
-  - testing
   - portugal
 time: 30m
 quantity: 4/8
@@ -43,7 +42,7 @@ ingredients:
   - name: Mosterd
     unit:  
     amount: ""
-side_image:
+side_image: images/bifana.png
 ---
 
 #### Voorbereiding

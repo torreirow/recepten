@@ -6,7 +6,6 @@ category: dinner
 tags:
   - dinner
   - meat
-  - Testing
 time: 45 mins
 quantity: 2
 ingredients:

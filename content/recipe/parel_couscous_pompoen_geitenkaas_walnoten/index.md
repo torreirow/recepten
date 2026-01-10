@@ -41,7 +41,7 @@ ingredients:
   - name: olijfolie
     amount: to taste
     unit: none
-side_image: 
+side_image: ./images/parel_couscous_pompoen_geitenkaas_walnoten.jpg
 ---
 ### Step 1
 - Verwarm de oven voor op 200 graden.

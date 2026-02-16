@@ -10,8 +10,6 @@ params:
   moreLinks:
     - name: Wouter
       url: http://www.toorren.net
-    - name: Maaike
-      url: http://www.intomission.nl
   color: '#2B3C2B'
   font: Taviraj
   resources: []

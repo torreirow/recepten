@@ -24,6 +24,7 @@
   {{ end }}
 
   <div class="content-bottom">
+    <h2 class="instructions-headline">{{ default "Instructions" .Site.Params.instructionsLabel }}</h2>
     <div class="content content-recipe content-style">
 
       {{ .Content }}
@@ -32,6 +33,8 @@
 
     </div>
   </div>
+
+  <div class="print-footer">{{ .Site.Title }} - {{ .Site.BaseURL }}</div>
 </article>
 
 {{ end }}

@@ -6,7 +6,7 @@ params:
   tagline: Family Best Recipes
   copyright: © 2024 - W. van der Toorren
   links: []
-  moreLinksTitle: 
+  moreLinksTitle:
   moreLinks:
     - name: Wouter
       url: http://www.toorren.net
@@ -16,6 +16,8 @@ params:
   header_image: foodbanner2.png
   logo_image: logo.svg
   favicon_image: favicon.png
+  ingredientsLabel: Ingredients
+  instructionsLabel: Instructions
 markup:
   goldmark:
     renderer:

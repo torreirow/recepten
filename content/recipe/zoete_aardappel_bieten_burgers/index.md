@@ -38,7 +38,7 @@ ingredients:
     amount: 200
     unit: g
 
-side_image: ./images/rode_bieten_zoete_aardappel_burgers.png
+side_image: ./images/zoete_aardappel_bieten_burgers.png
 ---
 ### Bereiding
 1. Schil de biet en de zoete aardappel en rasp ze fijn.

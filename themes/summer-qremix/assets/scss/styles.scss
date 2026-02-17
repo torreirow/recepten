@@ -61,95 +61,345 @@
 
 @import "custom/theme";
 
+// Verberg print-footer en instructions headline op normale website
+.print-footer,
+.instructions-headline {
+  display: none;
+}
+
 @media print {
   // Verberg alle elementen die je niet wilt afdrukken
   .hero-background,
-  .meta,
+  .hero-overlay,
   .metabar-wrapper,
-  .share {
+  .share,
+  .share-svg,
+  .share-twitter,
+  .meta.share,
+  .sidebar-background,
+  .sidebar-overlay,
+  .print-button,
+  img,
+  figure,
+  .hero-image {
     display: none !important;
   }
 
   // Basisstijl voor de body
   body {
-    background: white; // Witte achtergrond
-    color: black; // Zwarte tekstkleur voor goede leesbaarheid
-    font-size: 12pt; // Algemene tekstgrootte
+    background: white;
+    color: black;
+    font-size: 11pt;
+    margin: 0;
+    padding: 0;
   }
-  // Stijl voor de hero-title
-  .hero-title {
-    font-size: 18pt; // Kleinere tekstgrootte
-    font-weight: bold; // Maak de tekst bold
-    margin-top: 0; // Verwijder marge bovenaan
-    margin-bottom: 10pt; // Enige marge onder de titel
+
+  // Voorkom lege pagina's
+  * {
+    orphans: 3;
+    widows: 3;
   }
-  // Ruimte tussen de recepttitel en de bereiding verkleinen
+
+  // Zorg dat de recipe container full width is
+  .recipe,
+  .recipe-hasSidebar,
+  .recipe-hasSidebar > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  // Content top sectie - bevat de titel
   .content-top {
-    margin-bottom: 1px; // Pas dit aan om de ruimte te verkleinen
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 10pt 20pt 5pt 20pt !important;
+    page-break-after: avoid;
+    page-break-inside: avoid;
   }
 
-
-  // Stijl voor de titel van het recept
-  h1.title {
-    font-size: 18pt; // Grotere tekstgrootte voor de titel
-    margin-top: 0; // Verwijder marge bovenaan
-    margin-bottom: 10pt; // Enige marge onder de titel
+  // Hero sectie met titel
+  .hero {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    page-break-after: avoid;
+    page-break-inside: avoid;
   }
 
-  // Stijl voor de omschrijving van het recept
-  .description {
-    font-size: 14pt; // Standaard tekstgrootte voor de omschrijving
-    margin-bottom: 20pt; // Ruimte onder de omschrijving
+  // Stijl voor de hero-title (de recepttitel)
+  .hero-title {
+    display: block !important;
+    font-size: 20pt !important;
+    font-weight: bold !important;
+    margin: 0 0 8pt 0 !important;
+    padding: 0 !important;
+    color: black !important;
+    text-align: left !important;
   }
 
+  // Meta informatie (tijd, personen, tags)
+  .meta {
+    display: block !important;
+    margin: 0 0 6pt 0 !important;
+    padding: 0 !important;
+    font-size: 9pt !important;
+    color: black !important;
+    text-shadow: none !important;
+  }
 
+  .meta-text {
+    display: inline-block !important;
+    margin-right: 10pt !important;
+    color: black !important;
+    font-size: 9pt !important;
+  }
+
+  .meta-svg {
+    display: inline-block !important;
+    width: 12pt !important;
+    height: 12pt !important;
+    vertical-align: middle !important;
+    margin-right: 3pt !important;
+    fill: black !important;
+  }
+
+  .duration,
+  .tags {
+    color: black !important;
+    font-size: 9pt !important;
+  }
+
+  // Sidebar met ingrediënten - 2 kolommen layout
   .sidebar {
-    display: flex;
-    flex-direction: column; // Zorg ervoor dat items onder elkaar staan
-    justify-content: center; // Centreer de items verticaal
-    align-items: center; // Centreer de items horizontaal
-    height: auto; // Zorg ervoor dat de sidebar zich aanpast aan de inhoud
-    background-color: white !important; // Zorg voor een witte achtergrond
-    padding: 10px; // Voeg padding toe voor ruimte rondom de inhoud
-    color: black !important; // Zorg ervoor dat de tekst zwart is
+    display: block !important;
+    position: relative !important;
+    float: none !important;
+    width: 100% !important;
+    height: auto !important;
+    background-color: white !important;
+    padding: 0pt 20pt 10pt 20pt !important;
+    margin: 0 !important;
+    color: black !important;
+    page-break-inside: avoid;
+    page-break-after: avoid; // GEEN page break, bereiding komt gewoon erna
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    z-index: auto !important;
   }
 
-  .sidebar p {
-    margin-top: 0; // Geen marge aan de bovenkant van de paragrafen
-    margin-bottom: 5pt; // Enige marge onder de paragrafen
+  .sidebar-wrapper {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    text-shadow: none !important;
+    color: black !important;
+    transform: none !important;
+    top: auto !important;
   }
 
-
-  // Maak de achtergrondkleur van de sidebar wit
-  .sidebar-background {
-    background-image: none !important; // Verberg de achtergrondafbeelding
-    background-color: white !important; // Maak de achtergrondkleur wit
+  // Ingredients titel
+  .sidebar-headline {
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    margin: 0 0 6pt 0 !important;
+    color: black !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
   }
 
-  // Zorg ervoor dat de sidebar zelf ook een witte achtergrond heeft
-  .sidebar {
-    background-color: white !important; // Maak de sidebar wit
+  // Section headers binnen ingrediënten
+  .sidebar-section-header {
+    display: block !important;
+    margin: 10pt 0 5pt 0 !important;
+    font-size: 11pt !important;
+    font-weight: bold !important;
+    color: black !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    border-bottom: 1pt solid #ccc !important;
+    padding-bottom: 2pt !important;
   }
 
-  // Zorg ervoor dat alle divs binnen de sidebar ook een witte achtergrond hebben
-  .sidebar * {
-    background-color: white !important; // Maak alle elementen binnen de sidebar wit
-    color: black !important; // Zorg ervoor dat de tekst goed leesbaar is
-  } 
-
-  // Verberg alle footer elementen
-  footer, .footer, .footer-wrapper, .meta-footer, .hero-backkground, .print-button {
-    display: none !important; // Verberg de footer-elementen
+  // Ingrediënten in 2 kolommen
+  .sidebar-ingredients {
+    display: block !important;
+    column-count: 2 !important;
+    column-gap: 20pt !important;
+    margin: 0 !important;
+    padding: 0 !important;
   }
 
-  // Stijlen voor de ingrediënten sectie
-  .ingredients {
-    margin-top: 20pt; // Ruimte boven de ingrediënten
-    margin-bottom: 20pt; // Ruimte onder de ingrediënten
+  .sidebar-ingredient {
+    display: block !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    margin: 0 0 5pt 0 !important;
+    padding: 0 !important;
   }
 
-  // Algemene styling voor alle andere elementen
-  h2, h3, h4, h5, h6 {
-    page-break-after: avoid; // Voorkom paginawisseling na kopjes
+  .sidebar-label {
+    display: block !important;
+    font-size: 10pt !important;
+    color: black !important;
+    line-height: 1.3 !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+  }
+
+  // Toon checkboxes als simpele vierkantjes in print
+  .sidebar-checkbox {
+    display: inline-block !important;
+    width: 10pt !important;
+    height: 10pt !important;
+    margin-right: 4pt !important;
+    vertical-align: middle !important;
+  }
+
+  .sidebar-checkbox svg {
+    width: 10pt !important;
+    height: 10pt !important;
+    fill: black !important;
+  }
+
+  // Verberg de checked versie, toon alleen lege checkbox
+  .sidebar-checkbox .checked {
+    display: none !important;
+  }
+
+  .sidebar-checkbox .unchecked {
+    display: block !important;
+  }
+
+  .sidebar-input {
+    display: none !important;
+  }
+
+  .sidebar-amount,
+  .sidebar-unit,
+  .sidebar-name {
+    font-size: 10pt !important;
+    color: black !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+  }
+
+  // Verwijder alle visuele effecten van de sidebar elementen
+  .sidebar,
+  .sidebar *,
+  .sidebar-wrapper,
+  .sidebar-wrapper *,
+  .sidebar-ingredients,
+  .sidebar-ingredients * {
+    text-shadow: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+    background-image: none !important;
+  }
+
+  // Content bottom - de bereiding komt direct na de ingrediënten
+  .content-bottom {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0pt 20pt 80pt 20pt !important;
+    page-break-before: avoid; // GEEN page break, komt gewoon na ingrediënten
+    position: relative !important;
+  }
+
+  // Instructions header
+  .instructions-headline {
+    display: block !important;
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    margin: 0 0 10pt 0 !important;
+    padding: 0 20pt !important;
+    color: black !important;
+    text-shadow: none !important;
+  }
+
+  .content-recipe {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  // Verberg footer elementen
+  footer, .footer, .footer-wrapper, .meta-footer {
+    display: none !important;
+  }
+
+  // Print footer met site titel en URL op elke pagina
+  @page {
+    margin: 20pt 20pt 50pt 20pt;
+  }
+
+  @page :first {
+    margin-top: 10pt;
+  }
+
+  // Print footer styling
+  .print-footer {
+    display: block !important;
+    position: fixed !important;
+    bottom: 15pt !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    text-align: center !important;
+    font-size: 9pt !important;
+    color: #666 !important;
+    background: white !important;
+    border-top: 1pt solid #ccc !important;
+    padding-top: 10pt !important;
+    padding-bottom: 10pt !important;
+  }
+
+  // Algemene styling voor kopjes in de bereiding
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+    color: black !important;
+  }
+
+  h2 {
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    margin: 10pt 0 5pt 0 !important;
+  }
+
+  h3 {
+    font-size: 12pt !important;
+    font-weight: bold !important;
+    margin: 8pt 0 4pt 0 !important;
+  }
+
+  // Paragrafen
+  p {
+    margin: 0 0 8pt 0 !important;
+    line-height: 1.4 !important;
+  }
+
+  // Lijsten
+  ul, ol {
+    margin: 0 0 10pt 0 !important;
+    padding-left: 20pt !important;
+  }
+
+  li {
+    margin-bottom: 4pt !important;
   }
 }

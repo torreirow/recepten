@@ -5,7 +5,7 @@
 
 .hero {
   padding-top: 4rem;
-  padding-bottom: 2rem;
+  padding-bottom: 1rem;
 
   @include mappy-query(tablet) {
     padding-top: 6rem;

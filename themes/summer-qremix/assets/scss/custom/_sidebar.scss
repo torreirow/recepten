@@ -65,7 +65,8 @@ $sidebar-width: 16rem;
 
   @include mappy-query(tablet) {
     position: absolute;
-    bottom: 0;
+    top: 50%;
+    transform: translateY(-50%);
     max-height: 100%;
     padding: 2rem;
     color: white;
@@ -79,10 +80,25 @@ $sidebar-width: 16rem;
 
   display: block;
   clear: both;
+  font-size: ms(1); // Verkleind van header2 (ms(2)) naar ms(1)
+}
+
+.sidebar-section-header {
+  display: block;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  font-weight: $macro-bold;
+  color: white;
+
+  @include mappy-query(phone) {
+    color: palette(gray, darker);
+  }
 }
 
 .sidebar-label {
   font-weight: $macro-semibold;
+  font-size: 0.9rem; // Iets kleiner dan body text
 
   .sidebar-input {
     display: none;
@@ -121,5 +137,56 @@ $sidebar-width: 16rem;
 
   .unchecked {
     display: none;
+  }
+}
+
+// Print button styling
+.print-button {
+  margin-bottom: 1.5rem;
+  text-align: center;
+
+  button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: white;
+    font-family: $sans;
+    font-size: 0.9rem;
+    font-weight: $sans-semibold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+
+    svg {
+      width: 16px;
+      height: 16px;
+      stroke-width: 2;
+    }
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.25);
+      border-color: rgba(255, 255, 255, 0.5);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+
+    @include mappy-query(phone) {
+      background: palette($primary);
+      border-color: palette($primary);
+      color: white;
+
+      &:hover {
+        background: palette($primary, dark);
+        border-color: palette($primary, dark);
+      }
+    }
   }
 }

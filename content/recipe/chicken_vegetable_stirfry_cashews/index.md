@@ -65,7 +65,7 @@ ingredients:
     amount: 10
     unit: g
     
-side_image: ./images/japanese_chicken_stir_fry_with_broccoli.png
+side_image: ./images/chicken_vegetable_stirfry_cashews.png
 ---
 
 #### Notitie:

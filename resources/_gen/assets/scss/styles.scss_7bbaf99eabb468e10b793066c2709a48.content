@@ -422,13 +422,13 @@ html {
   line-height: 2; }
   @media all and (min-width: 359px) {
     html {
-      font-size: 100%; } }
+      font-size: 93.75%; } }
   @media all and (min-width: 769px) {
     html {
-      font-size: 125%; } }
+      font-size: 106.25%; } }
   @media all and (min-width: 1441px) {
     html {
-      font-size: 150%; } }
+      font-size: 112.5%; } }
 *,
 *::before,
 *::after {
@@ -525,7 +525,7 @@ time {
   display: inline-block;
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: .25px;
   line-height: 1.5; }
@@ -552,7 +552,7 @@ time {
 .button {
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: .25px;
   line-height: 1.5;
@@ -696,7 +696,7 @@ textarea {
 .form-error {
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: .25px;
   line-height: 1.5;
@@ -767,14 +767,14 @@ textarea {
 .form-input:focus ~ .form-label, .form-input:valid ~ .form-label {
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: .25px;
   line-height: 1.5;
   top: -1.5rem;
   left: 0;
   color: #fab005;
-  font-size: 0.8rem; }
+  font-size: 0.83333333rem; }
   .form-input:focus ~ .form-label a, .form-input:valid ~ .form-label a {
     background-repeat: no-repeat, no-repeat, repeat-x;
     background-position: 0 90%, 100% 90%, 0 90%;
@@ -813,7 +813,7 @@ textarea {
 .form-input:not(:placeholder-shown) ~ .form-label {
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: .25px;
   line-height: 1.5;
@@ -1141,7 +1141,7 @@ textarea {
 .nav-link {
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: 0.25px; }
   .nav-link a {
@@ -1165,7 +1165,7 @@ textarea {
     .nav-close {
       color: #868e96;
       font-family: "Overpass", Arial, sans-serif;
-      font-size: 0.8rem;
+      font-size: 0.83333333rem;
       font-weight: 600;
       letter-spacing: .25px;
       line-height: 1.5;
@@ -1241,7 +1241,7 @@ textarea {
       text-align: center; }
     .metabar-nav .nav-link {
       color: #343a40;
-      font-size: 2.44140625rem;
+      font-size: 2.0736rem;
       font-weight: 800;
       line-height: 1.4;
       display: block;
@@ -1284,13 +1284,13 @@ textarea {
 
 .hero {
   padding-top: 4rem;
-  padding-bottom: 2rem; }
+  padding-bottom: 1rem; }
   @media all and (min-width: 36em) {
     .hero {
       padding-top: 6rem; } }
 .hero-title {
   color: #343a40;
-  font-size: 2.44140625rem;
+  font-size: 2.0736rem;
   font-weight: 800;
   line-height: 1.4;
   margin-bottom: 1rem; }
@@ -1373,7 +1373,7 @@ textarea {
   padding: .125rem .75rem .125rem 2rem;
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   line-height: 2; }
 
 .search-icon {
@@ -1390,7 +1390,7 @@ textarea {
 .searchbar-button {
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: .25px;
   line-height: 1.5;
@@ -1471,7 +1471,7 @@ textarea {
 .list-category {
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: .25px;
   line-height: 1.5;
@@ -1513,7 +1513,7 @@ textarea {
   margin-top: .5rem;
   margin-bottom: .25rem;
   color: #343a40;
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   font-weight: 800;
   line-height: 1.25; }
   .list-header a {
@@ -1588,7 +1588,7 @@ textarea {
     margin-top: .5rem;
     margin-bottom: .25rem;
     color: #343a40;
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 800;
     line-height: 1.25;
     font-family: "Overpass", Arial, sans-serif;
@@ -1620,7 +1620,7 @@ textarea {
   .author-text p {
     color: #868e96;
     font-family: "Overpass", Arial, sans-serif;
-    font-size: 0.8rem;
+    font-size: 0.83333333rem;
     font-weight: 600;
     letter-spacing: .25px;
     line-height: 1.5; }
@@ -1698,7 +1698,7 @@ textarea {
     margin-top: .1rem;
     margin-bottom: .5rem;
     clear: right;
-    font-size: 1.953125rem;
+    font-size: 1.728rem;
     font-weight: 800;
     line-height: 1.25;
     margin-top: 1rem; }
@@ -1737,7 +1737,7 @@ textarea {
     display: inline;
     margin-top: .5rem;
     margin-bottom: .25rem;
-    font-size: 1.5625rem;
+    font-size: 1.44rem;
     font-weight: 800;
     line-height: 1.25; }
     .content-style h2 a {
@@ -1770,7 +1770,7 @@ textarea {
     margin-top: .5rem;
     margin-bottom: .25rem;
     color: #343a40;
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 800;
     line-height: 1.25; }
     .content-style h3 a {
@@ -1801,7 +1801,7 @@ textarea {
     margin-top: .5rem;
     margin-bottom: .25rem;
     color: #343a40;
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 800;
     line-height: 1.25;
     color: #fab005; }
@@ -1860,7 +1860,7 @@ textarea {
   .content-style p.message {
     color: #868e96;
     font-family: "Overpass", Arial, sans-serif;
-    font-size: 0.8rem;
+    font-size: 0.83333333rem;
     font-weight: 600;
     letter-spacing: .25px;
     line-height: 1.5;
@@ -1952,7 +1952,7 @@ textarea {
     max-width: 100%;
     clear: both;
     color: #343a40;
-    font-size: 2.44140625rem;
+    font-size: 2.0736rem;
     line-height: 1.4;
     padding-top: 3.5rem;
     padding-bottom: 3.5rem; }
@@ -2030,7 +2030,7 @@ textarea {
         margin-top: 4rem; } }
     .content-style blockquote.sidebar::before {
       color: #343a40;
-      font-size: 2.44140625rem;
+      font-size: 2.0736rem;
       line-height: 1.4;
       position: absolute;
       top: -3rem;
@@ -2065,7 +2065,7 @@ textarea {
   .content-style cite {
     color: #868e96;
     font-family: "Overpass", Arial, sans-serif;
-    font-size: 0.8rem;
+    font-size: 0.83333333rem;
     font-weight: 600;
     letter-spacing: .25px;
     line-height: 1.5;
@@ -2124,7 +2124,7 @@ textarea {
   .content-style figcaption {
     color: #868e96;
     font-family: "Overpass", Arial, sans-serif;
-    font-size: 0.8rem;
+    font-size: 0.83333333rem;
     font-weight: 600;
     letter-spacing: .25px;
     line-height: 1.5;
@@ -2223,7 +2223,7 @@ textarea {
     .content-style .next-post .next-header {
       color: #868e96;
       font-family: "Overpass", Arial, sans-serif;
-      font-size: 0.8rem;
+      font-size: 0.83333333rem;
       font-weight: 600;
       letter-spacing: .25px;
       line-height: 1.5;
@@ -2257,7 +2257,7 @@ textarea {
     margin-top: .5rem;
     margin-bottom: .25rem;
     color: #343a40;
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 800;
     line-height: 1.25;
     background-repeat: no-repeat, no-repeat, repeat-x;
@@ -2324,7 +2324,7 @@ textarea {
     display: inline;
     margin-top: .5rem;
     margin-bottom: .25rem;
-    font-size: 1.5625rem;
+    font-size: 1.44rem;
     font-weight: 800;
     line-height: 1.25;
     font-family: "Overpass", Arial, sans-serif;
@@ -2373,7 +2373,7 @@ textarea {
     margin-top: .5rem;
     margin-bottom: .25rem;
     color: #343a40;
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 800;
     line-height: 1.25;
     font-family: "Overpass", Arial, sans-serif;
@@ -2462,7 +2462,8 @@ textarea {
   @media all and (min-width: 36em) {
     .sidebar-wrapper {
       position: absolute;
-      bottom: 0;
+      top: 50%;
+      transform: translateY(-50%);
       max-height: 100%;
       padding: 2rem;
       color: white;
@@ -2472,11 +2473,12 @@ textarea {
   display: inline;
   margin-top: .5rem;
   margin-bottom: .25rem;
-  font-size: 1.5625rem;
+  font-size: 1.44rem;
   font-weight: 800;
   line-height: 1.25;
   display: block;
-  clear: both; }
+  clear: both;
+  font-size: 1.2rem; }
   .sidebar-headline a {
     background-repeat: no-repeat, no-repeat, repeat-x;
     background-position: 0 90%, 100% 90%, 0 90%;
@@ -2503,8 +2505,19 @@ textarea {
   .macro .sidebar-headline {
     font-weight: 800; }
 
+.sidebar-section-header {
+  display: block;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: white; }
+  @media all and (max-width: 35.9375em) {
+    .sidebar-section-header {
+      color: #212529; } }
 .sidebar-label {
-  font-weight: 600; }
+  font-weight: 600;
+  font-size: 0.9rem; }
   .sidebar-label .sidebar-input {
     display: none; }
 
@@ -2531,13 +2544,50 @@ textarea {
 .sidebar-input[type=checkbox]:checked + .sidebar-checkbox .unchecked {
   display: none; }
 
+.print-button {
+  margin-bottom: 1.5rem;
+  text-align: center; }
+  .print-button button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: white;
+    font-family: "Overpass", Arial, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px); }
+    .print-button button svg {
+      width: 16px;
+      height: 16px;
+      stroke-width: 2; }
+    .print-button button:hover {
+      background: rgba(255, 255, 255, 0.25);
+      border-color: rgba(255, 255, 255, 0.5);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); }
+    .print-button button:active {
+      transform: translateY(0); }
+    @media all and (max-width: 35.9375em) {
+      .print-button button {
+        background: #fab005;
+        border-color: #fab005;
+        color: white; }
+        .print-button button:hover {
+          background: #f08c00;
+          border-color: #f08c00; } }
 .meta {
   display: block; }
 
 .meta-text {
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: .25px;
   line-height: 1.5;
@@ -2641,7 +2691,7 @@ textarea {
   margin-top: .5rem;
   margin-bottom: .25rem;
   color: #343a40;
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   font-weight: 800;
   line-height: 1.25;
   display: block;
@@ -2682,7 +2732,7 @@ textarea {
   width: 100%;
   color: #868e96;
   font-family: "Overpass", Arial, sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.83333333rem;
   font-weight: 600;
   letter-spacing: .25px;
   line-height: 1.5;
@@ -2827,7 +2877,7 @@ textarea {
       margin-bottom: 1rem; }
       .content-style.content-recipe > ol li::before {
         color: #343a40;
-        font-size: 2.44140625rem;
+        font-size: 2.0736rem;
         font-weight: 800;
         line-height: 1.4;
         position: absolute;
@@ -2931,54 +2981,244 @@ textarea {
 .content-top {
   position: relative; }
 
+.print-footer,
+.instructions-headline {
+  display: none; }
+
 @media print {
   .hero-background,
-  .meta,
+  .hero-overlay,
   .metabar-wrapper,
-  .share {
+  .share,
+  .share-svg,
+  .share-twitter,
+  .meta.share,
+  .sidebar-background,
+  .sidebar-overlay,
+  .print-button,
+  img,
+  figure,
+  .hero-image {
     display: none !important; }
   body {
     background: white;
     color: black;
-    font-size: 12pt; }
-  .hero-title {
-    font-size: 18pt;
-    font-weight: bold;
-    margin-top: 0;
-    margin-bottom: 10pt; }
+    font-size: 11pt;
+    margin: 0;
+    padding: 0; }
+  * {
+    orphans: 3;
+    widows: 3; }
+  .recipe,
+  .recipe-hasSidebar,
+  .recipe-hasSidebar > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    padding-right: 0 !important; }
   .content-top {
-    margin-bottom: 1px; }
-  h1.title {
-    font-size: 18pt;
-    margin-top: 0;
-    margin-bottom: 10pt; }
-  .description {
-    font-size: 14pt;
-    margin-bottom: 20pt; }
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 10pt 20pt 5pt 20pt !important;
+    page-break-after: avoid;
+    page-break-inside: avoid; }
+  .hero {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    page-break-after: avoid;
+    page-break-inside: avoid; }
+  .hero-title {
+    display: block !important;
+    font-size: 20pt !important;
+    font-weight: bold !important;
+    margin: 0 0 8pt 0 !important;
+    padding: 0 !important;
+    color: black !important;
+    text-align: left !important; }
+  .meta {
+    display: block !important;
+    margin: 0 0 6pt 0 !important;
+    padding: 0 !important;
+    font-size: 9pt !important;
+    color: black !important;
+    text-shadow: none !important; }
+  .meta-text {
+    display: inline-block !important;
+    margin-right: 10pt !important;
+    color: black !important;
+    font-size: 9pt !important; }
+  .meta-svg {
+    display: inline-block !important;
+    width: 12pt !important;
+    height: 12pt !important;
+    vertical-align: middle !important;
+    margin-right: 3pt !important;
+    fill: black !important; }
+  .duration,
+  .tags {
+    color: black !important;
+    font-size: 9pt !important; }
   .sidebar {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    height: auto;
+    display: block !important;
+    position: relative !important;
+    float: none !important;
+    width: 100% !important;
+    height: auto !important;
     background-color: white !important;
-    padding: 10px;
-    color: black !important; }
-  .sidebar p {
-    margin-top: 0;
-    margin-bottom: 5pt; }
-  .sidebar-background {
-    background-image: none !important;
-    background-color: white !important; }
-  .sidebar {
-    background-color: white !important; }
-  .sidebar * {
-    background-color: white !important;
-    color: black !important; }
-  footer, .footer, .footer-wrapper, .meta-footer, .hero-backkground, .print-button {
+    padding: 0pt 20pt 10pt 20pt !important;
+    margin: 0 !important;
+    color: black !important;
+    page-break-inside: avoid;
+    page-break-after: avoid;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    z-index: auto !important; }
+  .sidebar-wrapper {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    text-shadow: none !important;
+    color: black !important;
+    transform: none !important;
+    top: auto !important; }
+  .sidebar-headline {
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    margin: 0 0 6pt 0 !important;
+    color: black !important;
+    text-shadow: none !important;
+    opacity: 1 !important; }
+  .sidebar-section-header {
+    display: block !important;
+    margin: 10pt 0 5pt 0 !important;
+    font-size: 11pt !important;
+    font-weight: bold !important;
+    color: black !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    border-bottom: 1pt solid #ccc !important;
+    padding-bottom: 2pt !important; }
+  .sidebar-ingredients {
+    display: block !important;
+    column-count: 2 !important;
+    column-gap: 20pt !important;
+    margin: 0 !important;
+    padding: 0 !important; }
+  .sidebar-ingredient {
+    display: block !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    margin: 0 0 5pt 0 !important;
+    padding: 0 !important; }
+  .sidebar-label {
+    display: block !important;
+    font-size: 10pt !important;
+    color: black !important;
+    line-height: 1.3 !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    filter: none !important; }
+  .sidebar-checkbox {
+    display: inline-block !important;
+    width: 10pt !important;
+    height: 10pt !important;
+    margin-right: 4pt !important;
+    vertical-align: middle !important; }
+  .sidebar-checkbox svg {
+    width: 10pt !important;
+    height: 10pt !important;
+    fill: black !important; }
+  .sidebar-checkbox .checked {
     display: none !important; }
-  .ingredients {
-    margin-top: 20pt;
-    margin-bottom: 20pt; }
-  h2, h3, h4, h5, h6 {
-    page-break-after: avoid; } }
+  .sidebar-checkbox .unchecked {
+    display: block !important; }
+  .sidebar-input {
+    display: none !important; }
+  .sidebar-amount,
+  .sidebar-unit,
+  .sidebar-name {
+    font-size: 10pt !important;
+    color: black !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    filter: none !important; }
+  .sidebar,
+  .sidebar *,
+  .sidebar-wrapper,
+  .sidebar-wrapper *,
+  .sidebar-ingredients,
+  .sidebar-ingredients * {
+    text-shadow: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+    background-image: none !important; }
+  .content-bottom {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0pt 20pt 80pt 20pt !important;
+    page-break-before: avoid;
+    position: relative !important; }
+  .instructions-headline {
+    display: block !important;
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    margin: 0 0 10pt 0 !important;
+    padding: 0 20pt !important;
+    color: black !important;
+    text-shadow: none !important; }
+  .content-recipe {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important; }
+  footer, .footer, .footer-wrapper, .meta-footer {
+    display: none !important; }
+  @page {
+    margin: 20pt 20pt 50pt 20pt; }
+  @page :first {
+    margin-top: 10pt; }
+  .print-footer {
+    display: block !important;
+    position: fixed !important;
+    bottom: 15pt !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    text-align: center !important;
+    font-size: 9pt !important;
+    color: #666 !important;
+    background: white !important;
+    border-top: 1pt solid #ccc !important;
+    padding-top: 10pt !important;
+    padding-bottom: 10pt !important; }
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+    color: black !important; }
+  h2 {
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    margin: 10pt 0 5pt 0 !important; }
+  h3 {
+    font-size: 12pt !important;
+    font-weight: bold !important;
+    margin: 8pt 0 4pt 0 !important; }
+  p {
+    margin: 0 0 8pt 0 !important;
+    line-height: 1.4 !important; }
+  ul, ol {
+    margin: 0 0 10pt 0 !important;
+    padding-left: 20pt !important; }
+  li {
+    margin-bottom: 4pt !important; } }

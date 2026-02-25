@@ -51,7 +51,7 @@ ingredients:
   - name: Paprika
     amount: 1
     unit: pcs
-side_image: 
+side_image: ./images/take_away_chicken.png
 ---
 ## Kip marineren
 - Snijd de kip in blokjes

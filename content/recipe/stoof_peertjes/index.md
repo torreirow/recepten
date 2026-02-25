@@ -23,7 +23,7 @@ ingredients:
   - name: Kaneel
     unit: tsp
     amount: "1"
-side_image: 
+side_image: images/stoof_peertjes.png
 ---
 
 ### Keuze van de wijn

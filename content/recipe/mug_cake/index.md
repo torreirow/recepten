@@ -30,7 +30,7 @@ ingredients:
   - name: Olie (zonnebloem)
     amount: 3
     unit: tbsp
-side_image: ./images/chocolade-mug-cake.jpg
+side_image: ./images/chocolade-mug-cake.png
 ---
 
 ### **Voorbereiding**

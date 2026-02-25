@@ -116,7 +116,7 @@
     display: block !important;
     width: 100% !important;
     margin: 0 !important;
-    padding: 10pt 20pt 5pt 20pt !important;
+    padding: 10pt 20pt 5pt 30pt !important;
     page-break-after: avoid;
     page-break-inside: avoid;
   }
@@ -136,7 +136,7 @@
     display: block !important;
     font-size: 20pt !important;
     font-weight: bold !important;
-    margin: 0 0 8pt 0 !important;
+    margin: 15pt 0 12pt 0 !important;
     padding: 0 !important;
     color: black !important;
     text-align: left !important;
@@ -145,7 +145,7 @@
   // Meta informatie (tijd, personen, tags)
   .meta {
     display: block !important;
-    margin: 0 0 6pt 0 !important;
+    margin: 0 0 12pt 0 !important;
     padding: 0 !important;
     font-size: 9pt !important;
     color: black !important;
@@ -182,7 +182,7 @@
     width: 100% !important;
     height: auto !important;
     background-color: white !important;
-    padding: 0pt 20pt 10pt 20pt !important;
+    padding: 0pt 20pt 10pt 30pt !important;
     margin: 0 !important;
     color: black !important;
     page-break-inside: avoid;
@@ -314,7 +314,7 @@
     display: block !important;
     width: 100% !important;
     margin: 0 !important;
-    padding: 0pt 20pt 80pt 20pt !important;
+    padding: 0pt 20pt 80pt 30pt !important;
     page-break-before: avoid; // GEEN page break, komt gewoon na ingrediënten
     position: relative !important;
   }
@@ -325,7 +325,7 @@
     font-size: 14pt !important;
     font-weight: bold !important;
     margin: 0 0 10pt 0 !important;
-    padding: 0 20pt !important;
+    padding: 0 20pt 0 30pt !important;
     color: black !important;
     text-shadow: none !important;
   }
@@ -345,7 +345,7 @@
 
   // Print footer met site titel en URL op elke pagina
   @page {
-    margin: 20pt 20pt 50pt 20pt;
+    margin: 20pt 20pt 50pt 30pt;
   }
 
   @page :first {

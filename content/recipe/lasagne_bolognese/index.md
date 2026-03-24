@@ -65,7 +65,7 @@ ingredients:
   - name: "Suiker"
     unit: taste
     amount: "to"
-side_image: images/lasagna_bolognese.png
+side_image: images/lasagna_bolognese.webp
 ---
 
 ### Vooraf

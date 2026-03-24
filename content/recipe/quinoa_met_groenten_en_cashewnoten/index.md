@@ -41,7 +41,7 @@ ingredients:
     amount: 600
     unit: ml
 
-side_image: ./images/quinoa_groenten_cashewnoten.png
+side_image: ./images/quinoa_groenten_cashewnoten.webp
 ---
 ### Bereiding
 1. Was de quinoa in een zeef en breng in het water aan de kook. Laat nog 15 minuten zachtjes doorkoken.

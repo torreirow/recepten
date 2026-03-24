@@ -40,7 +40,7 @@ ingredients:
   - name: Chopped cilantro or parsley
     amount: 2
     unit: tbsp
-side_image: ./images/easy_garlic_naan_bread.jpg
+side_image: ./images/easy_garlic_naan_bread.webp
 ---
 ### **Bereiding**
 - **Gist activeren**

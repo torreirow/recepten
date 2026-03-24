@@ -37,7 +37,7 @@ ingredients:
   - name: Pepper
     amount: to
     unit: taste
-side_image: ./images/spiral_zuccini_pie.png
+side_image: ./images/spiral_zuccini_pie.webp
 ---
 - Prerheat the oven to 180°C
 - Cover a baking tin with the puff pastery

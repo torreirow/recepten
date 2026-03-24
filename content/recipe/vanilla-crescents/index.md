@@ -40,7 +40,7 @@ ingredients:
   - name: vanilla sugar
     amount: 2
     unit: packages
-side_image: ./images/vanilla-crescents-large.jpeg
+side_image: ./images/vanilla-crescents-large.webp
 ---
 
 {{< figure src="./images/vanilla-crescents-1-large.jpeg" caption="You can substitute almond flour for the ground walnuts." >}}

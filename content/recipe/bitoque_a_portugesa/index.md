@@ -52,7 +52,7 @@ ingredients:
   - name: olie om te frituren
     amount: to taste
     unit: none
-side_image: ./images/portugees_biefstuk_rijst_frietjes_ei.png
+side_image: ./images/portugees_biefstuk_rijst_frietjes_ei.webp
 ---
 ### Bereiding
 - Sla de bieflapjes goed plat en breng op smaak met zout, peper, laurierblaadjes, en een in plakjes gesneden teen knoflook.

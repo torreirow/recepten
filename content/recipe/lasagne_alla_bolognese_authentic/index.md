@@ -74,7 +74,7 @@ ingredients:
   - name: Butter for dotting  
     unit: as needed  
     amount: "-"
-side_image: ./images/lasagne_authentic.png
+side_image: ./images/lasagne_authentic.webp
 
 
 ---

@@ -25,7 +25,7 @@ ingredients:
   - name: Egg
     unit: piece
     amount: '1'
-side_image: ./images/kip-hapjes.png
+side_image: ./images/kip-hapjes.webp
 
 ---
 

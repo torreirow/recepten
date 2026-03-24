@@ -35,7 +35,7 @@ ingredients:
   - name: zout en peper
     amount: to taste
     unit: none
-side_image: images/kip_aardappels_en_sperziebonen_uit_de_oven.png
+side_image: images/kip_aardappels_en_sperziebonen_uit_de_oven.webp
 ---
 ### Step 1
 - Verwarm de oven voor op 180 graden.

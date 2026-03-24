@@ -45,7 +45,7 @@ ingredients:
   - name: Karwijzaad
     unit: tl
     amount: 1,5
-side_image: ./images/kipgoulashmetmacaroni.png
+side_image: ./images/kipgoulashmetmacaroni.webp
 
 ---
 

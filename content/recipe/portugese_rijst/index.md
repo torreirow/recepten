@@ -27,7 +27,7 @@ ingredients:
     amount: 1  
     unit: liter  
 
-side_image: ./images/portugese-rijst.png  
+side_image: ./images/portugese-rijst.webp
 ---  
 ### Bereiding
 - Verhit een pan met een scheut olijfolie.  

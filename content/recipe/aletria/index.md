@@ -36,7 +36,7 @@ ingredients:
     amount: 1
     unit: sprinkle
 
-side_image: ./images/aletria.png
+side_image: ./images/aletria.webp
 ---
 ### Step 1
 - Breng de melk in een pan aan de kook met het kaneelstokje, de citroenschil en een snufje zout. Laat de smaken zo’n 5 minuten intrekken.

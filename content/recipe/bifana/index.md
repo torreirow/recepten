@@ -42,7 +42,7 @@ ingredients:
   - name: Mosterd
     unit:  
     amount: ""
-side_image: images/bifana.png
+side_image: images/bifana.webp
 ---
 
 #### Voorbereiding

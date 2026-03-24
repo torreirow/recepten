@@ -42,7 +42,7 @@ ingredients:
   - name: Peper en zout naar smaak
     unit: ''
     amount: ''
-side_image: ./images/shakshuka_recept.png
+side_image: ./images/shakshuka_recept.webp
 
 ---
 

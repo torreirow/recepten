@@ -45,7 +45,7 @@ ingredients:
   - name: Witte bollen
     unit: piece
     amount: "6"
-side_image: ./images/pulled_chicken_slowcooker.png
+side_image: ./images/pulled_chicken_slowcooker.webp
 ---
 
   - Meng in een kom de gemalen knoflook, uienpoeder, gerookt-paprikapoeder, komijn, cayennepeper en het zout.

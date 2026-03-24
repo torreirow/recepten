@@ -37,7 +37,7 @@ ingredients:
   - name: hot sauce, to serve
     unit: pcs
     amount: 1
-side_image: ./images/courgette_fritters.png
+side_image: ./images/courgette_fritters.webp
 ---
 ### Step 1
 - Tip the flour, turmeric, cumin seeds, 1 of the eggs and lots of seasoning into a bowl

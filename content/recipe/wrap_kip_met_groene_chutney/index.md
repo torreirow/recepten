@@ -83,7 +83,7 @@ ingredients:
   - name: Citroen
     unit: stuks
     amount: "1"
-side_image: ./images/vlcsnap-2024-03-19-08h08m28s158.png
+side_image: ./images/vlcsnap-2024-03-19-08h08m28s158.webp
 ---
 
 ## Voorbereiding

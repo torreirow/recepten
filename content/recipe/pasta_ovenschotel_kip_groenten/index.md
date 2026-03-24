@@ -34,7 +34,7 @@ ingredients:
   - name: Geraspte kaas
     unit: g
     amount: "100"
-side_image: images/pasta_ovenschotel_kip_groente.png
+side_image: images/pasta_ovenschotel_kip_groente.webp
 ---
   - Verwarm de oven voor op 180 °C.
   - Kook de pasta volgens de aanwijzingen op de verpakking gaar en giet af.

@@ -35,7 +35,7 @@ ingredients:
   - name: Citroensap
     unit: taste
     amount: "to"
-side_image: images/kentucky_fried_chicken.png
+side_image: images/kentucky_fried_chicken.webp
 ---
 
 ### Voorbereiding

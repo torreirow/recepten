@@ -42,7 +42,7 @@ ingredients:
     amount: naar smaak
     unit: noe
 
-side_image: ./images/kipsate.png  
+side_image: ./images/kipsate.webp
 ---  
 ### **Voorbereiding**  
 **Kip marineren**  

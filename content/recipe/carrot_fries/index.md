@@ -22,7 +22,7 @@ ingredients:
   - name: Peper (Cayenne)
     unit: smaak
     amount: naar
-side_image: ./images/wortelfrietjes-met-parmezaa.png
+side_image: ./images/wortelfrietjes-met-parmezaa.webp
 
 ---
 

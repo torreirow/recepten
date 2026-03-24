@@ -30,7 +30,7 @@ ingredients:
   - name: munt (fijngesneden)
     unit: blaadjes
     amount: '8'
-side_image: ./images/auberginebootjes.png
+side_image: ./images/auberginebootjes.webp
 
 ---
 

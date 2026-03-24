@@ -26,7 +26,7 @@ tools:
   - Barbecue met twee zones  
   - Aluminium lekbak  
 
-side_image: ./images/picanha-bbq.png  
+side_image: ./images/picanha-bbq.webp
 ---  
 ### **Voorbereiding (ca. 1 uur vooraf)**  
 #### **Picanha voorbereiden**  

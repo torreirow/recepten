@@ -41,7 +41,7 @@ ingredients:
   - name: Laos kruiden
     unit: tl
     amount: "1"
-side_image: images/mihoen_goreng.png
+side_image: images/mihoen_goreng.webp
 ---
 
 ## Bereiding

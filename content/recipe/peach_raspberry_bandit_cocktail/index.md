@@ -19,7 +19,7 @@ ingredients:
   - name: Crushed Ices
     unit: taste
     amount: 'to '
-side_image: ./images/peachraspberry.png
+side_image: ./images/peachraspberry.webp
 
 ---
 

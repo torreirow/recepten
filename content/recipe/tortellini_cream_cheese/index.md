@@ -31,7 +31,7 @@ ingredients:
   - name: Rucola
     unit: gram
     amount: '50'
-side_image: ./images/tortellini.png
+side_image: ./images/tortellini.webp
 
 ---
 

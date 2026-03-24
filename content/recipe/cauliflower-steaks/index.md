@@ -37,7 +37,7 @@ ingredients:
     amount: 2
     unit: tbsp
 sample_field: ./images/cauliflower-steaks-large.jpeg
-side_image: ./images/cauliflower-steaks-large.jpeg
+side_image: ./images/cauliflower-steaks-large.webp
 ---
 
 Unlock the flavours of cauliflower with a red pepper, olive and caper salsa, topped with almonds. Healthy and vegan, it makes a tasty light lunch or supper.

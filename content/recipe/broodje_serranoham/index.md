@@ -33,7 +33,7 @@ ingredients:
   - name: Basilicum (vers)
     unit: blaadjes
     amount: enkele
-side_image: ./images/broodjeseranoham.png
+side_image: ./images/broodjeseranoham.webp
 
 ---
 

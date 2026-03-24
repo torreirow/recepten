@@ -73,7 +73,7 @@ ingredients:
     amount: 1
     unit: tl
 
-side_image: ./images/marry_me_chicken.png
+side_image: ./images/marry_me_chicken.webp
 ---
 ### Bereiding
 1. Snijd de ui fijn en pers het teentje knoflook. Verwarm een eetlepel olijfolie in een koekenpan en fruit hierin de ui en knoflook.

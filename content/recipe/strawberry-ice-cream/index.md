@@ -20,7 +20,7 @@ ingredients:
   - name: cones and sprinkles, to serve
     amount: null
     unit: null
-side_image: ./images/strawberry-ice-cream-large.jpeg
+side_image: ./images/strawberry-ice-cream-large.webp
 ---
 
 Children aged 3-6 can enjoy getting stuck in to making and eating this summery treat. Add your own toppings for extra fun.

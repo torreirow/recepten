@@ -46,7 +46,7 @@ ingredients:
   - name: mint
     amount: small
     unit: bunch of
-side_image: ./images/halloumi-watermelon-breadcrumbs-large.jpeg
+side_image: ./images/halloumi-watermelon-breadcrumbs-large.webp
 ---
 
 This salad has a great interplay of textures, temperatures and flavours. Toss juicy watermelon with salty cheese, crispy breadcrumbs, capers, almonds and mint.

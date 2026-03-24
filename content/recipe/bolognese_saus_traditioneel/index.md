@@ -48,7 +48,7 @@ ingredients:
   - name: Zout
     unit: smaak
     amount: naar
-side_image: ./images/seed_631020_00002.png
+side_image: ./images/seed_631020_00002.webp
 
 ---
 

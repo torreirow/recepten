@@ -22,7 +22,7 @@ ingredients:
     amount: 1  
     unit: el  
 
-side_image: ./images/krokante-aardappelpartjes.png
+side_image: ./images/krokante-aardappelpartjes.webp
 ---  
 
 ### **Voorbereiding**  

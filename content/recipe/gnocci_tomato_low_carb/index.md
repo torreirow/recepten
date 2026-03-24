@@ -33,7 +33,7 @@ ingredients:
   - name: Strooikaas (low-carb)
     unit: taste
     amount: to
-side_image: ./images/gnocci_lowcarb.png
+side_image: ./images/gnocci_lowcarb.webp
 resources: []
 
 ---

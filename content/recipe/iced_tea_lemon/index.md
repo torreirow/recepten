@@ -21,7 +21,7 @@ ingredients:
   - name: Zoetstof naar keuze (suiker, honing,agavesiroop, stevia)
     unit: ''
     amount: ''
-side_image: ./images/icedtealemon.png
+side_image: ./images/icedtealemon.webp
 
 ---
 

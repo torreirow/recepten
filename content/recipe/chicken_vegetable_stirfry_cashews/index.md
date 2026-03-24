@@ -65,7 +65,7 @@ ingredients:
     amount: 10
     unit: g
     
-side_image: ./images/chicken_vegetable_stirfry_cashews.png
+side_image: ./images/chicken_vegetable_stirfry_cashews.webp
 ---
 
 #### Notitie:

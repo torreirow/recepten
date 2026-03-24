@@ -26,7 +26,7 @@ ingredients:
   - name: Crushed ice
     amount: null
     unit: null
-side_image: ./images/physalis-caipiroska-large.jpeg
+side_image: ./images/physalis-caipiroska-large.webp
 ---
 
 

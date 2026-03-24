@@ -53,7 +53,7 @@ ingredients:
   - name: Peper
     unit: tl
     amount: "¼"
-side_image: ./images/canneloli_ricotta_met_spinazie.png
+side_image: ./images/canneloli_ricotta_met_spinazie.webp
 ---
 - Verwarm de oven voor op 180 °C en vet een ruime ovenschaal licht in.
 - Snipper de ui en knoflook

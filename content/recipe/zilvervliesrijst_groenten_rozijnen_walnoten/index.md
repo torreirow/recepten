@@ -36,7 +36,7 @@ ingredients:
   - name: Walnoot
     amount: naar smaak
 
-side_image: ./images/zilvervliesrijst_groenten_rozijnen_walnoten.png
+side_image: ./images/zilvervliesrijst_groenten_rozijnen_walnoten.webp
 ---
 ### Bereiding
 1. Kook de zilvervliesrijst met de majoraan gaar.

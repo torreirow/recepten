@@ -23,7 +23,7 @@ ingredients:
   - name: Citroensap of limoensap
     unit: ml
     amount: "30"
-side_image: ./images/mango_kwark_dessert.png
+side_image: ./images/mango_kwark_dessert.webp
 ---
 ### Mango voorbereiden
 - Schil de mango, snijd het vruchtvlees van de pit 

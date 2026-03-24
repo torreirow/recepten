@@ -71,7 +71,7 @@ ingredients:
   - name: bakmeel zelfrijzend
     unit: gr
     amount: '270'
-side_image: ./images/kipcurry_naanpizza.png
+side_image: ./images/kipcurry_naanpizza.webp
 
 ---
 

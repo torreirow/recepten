@@ -36,7 +36,7 @@ ingredients:
   - name: Fresh, ready-to-cook spinach.
     unit: grams
     amount: '600'
-side_image: ./images/risotto-spinach_2.png
+side_image: ./images/risotto-spinach_2.webp
 
 ---
 

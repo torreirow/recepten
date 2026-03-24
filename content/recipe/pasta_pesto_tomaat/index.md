@@ -31,7 +31,7 @@ ingredients:
   - name: Groene pesto
     unit: g
     amount: "190"
-side_image: ./images/pasta_pesto_tomaat.png
+side_image: ./images/pasta_pesto_tomaat.webp
 ---
   - Rooster de pijnboompitten in een droge koekenpan en leg apart.
   - Bak de kerstomaatjes kort tot ze iets zachter zijn.

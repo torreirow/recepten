@@ -32,7 +32,7 @@ ingredients:
   - name: Poederstuiker naar smaak, voor bestrooien
     unit: ''
     amount: ''
-side_image: ./images/sintra.png
+side_image: ./images/sintra.webp
 time: 30min
 quantity: '16'
 

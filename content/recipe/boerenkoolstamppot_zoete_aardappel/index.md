@@ -34,7 +34,7 @@ ingredients:
   - name: Peper
     unit: tl
     amount: "¼"
-side_image: ./images/boerenkoolstamppot_zoete_aardappel_rookworst_spekjes.png
+side_image: ./images/boerenkoolstamppot_zoete_aardappel_rookworst_spekjes.webp
 ---
   - ❗ Verwarm de rookworst in heet (niet kokend) water volgens de aanwijzingen op de verpakking.
   - Schil de zoete aardappel, snijd in blokjes en kook in ruim water in ongeveer 15–20 minuten gaar.

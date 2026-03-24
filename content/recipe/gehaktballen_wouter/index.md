@@ -40,7 +40,7 @@ ingredients:
   - name: Boter of olie (om te bakken)
     amount: naar wens
     unit: g/ml
-side_image: ./images/gehaktballen-wouters-recept.jpg
+side_image: ./images/gehaktballen-wouters-recept.webp
 ---
 ### **Bereiding**
 - Snijd de korsten van de sneetjes brood.  

@@ -33,7 +33,7 @@ ingredients:
     amount: '2'
     name: ''
 resources: []
-side_image: images/tonijn_pasteitjes.png
+side_image: images/tonijn_pasteitjes.webp
 ---
 
 Preheat the oven to 180 degrees Celsius.

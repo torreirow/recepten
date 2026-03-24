@@ -25,7 +25,7 @@ ingredients:
   - name: caster sugar
     amount: 50
     unit: g
-side_image: ./images/gin-tonic-popsicle-large.jpeg
+side_image: ./images/gin-tonic-popsicle-large.webp
 quantity: ''
 
 ---

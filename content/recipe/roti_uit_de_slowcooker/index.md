@@ -51,7 +51,7 @@ ingredients:
   - name: roti pannenkoeken
     amount: 2
     unit: pcs
-side_image: ./images/roti_slowcooker.png
+side_image: ./images/roti_slowcooker.webp
 ---
 ### Step 1
 - Pel en snipper de sjalot. Pel en hak de knoflook fijn. Snijd de kip in blokjes en maak de kousenband schoon.

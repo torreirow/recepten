@@ -36,7 +36,7 @@ ingredients:
   - name: Peper en zout
     unit: smaak
     amount: naar
-side_image: ./images/elvis_burger.png
+side_image: ./images/elvis_burger.webp
 
 ---
 

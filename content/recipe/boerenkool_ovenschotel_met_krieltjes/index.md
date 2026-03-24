@@ -24,7 +24,7 @@ ingredients:
   - name: Kruidenroomkaas (Philidelphia bijv.)
     unit: gram
     amount: '200'
-side_image: ./images/boerenkoolovenschotelmetkrieltjes.png
+side_image: ./images/boerenkoolovenschotelmetkrieltjes.webp
 
 ---
 

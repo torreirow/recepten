@@ -22,7 +22,7 @@ ingredients:
   - name: Zwarte peper, gemalen
     unit: pince
     amount: '1'
-side_image: ./images/hamburger_rauw.png
+side_image: ./images/hamburger_rauw.webp
 
 ---
 

@@ -55,7 +55,7 @@ ingredients:
   - name: Crême Fraîche
     unit: tbsp
     amount: 2
-side_image: ./images/goulash_crockpot.png
+side_image: ./images/goulash_crockpot.webp
 
 ---
 

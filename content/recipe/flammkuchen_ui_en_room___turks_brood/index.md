@@ -32,7 +32,7 @@ ingredients:
   - name: Rucola Sla
     unit: ''
     amount: ''
-side_image: ./images/flammkuchen_onion_bacon.png
+side_image: ./images/flammkuchen_onion_bacon.webp
 
 ---
 

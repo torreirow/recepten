@@ -23,7 +23,7 @@ ingredients:
   - name: Water (warm)
     unit: gram / dl
     amount: 300(325) / 3(3,25)
-side_image: ./images/brood_tarwe_spelt.png
+side_image: ./images/brood_tarwe_spelt.webp
 
 ---
 

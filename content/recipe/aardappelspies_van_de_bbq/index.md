@@ -34,7 +34,7 @@ ingredients:
   - name: Peper en zout naar smaak
     unit: ''
     amount: ''
-side_image: ./images/aardappelspiesvandebbq.png
+side_image: ./images/aardappelspiesvandebbq.webp
 
 ---
 

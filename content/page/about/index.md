@@ -1,19 +1,17 @@
 ---
 layout: default
 title: About
-lang: en
+lang: nl
 ref: about
 
 ---
 
-> Hey there! 
+## Over deze site
 
-Welome!
-## Introduction
+Welkom bij de receptenverzameling van de familie Toorrenaer (van der Toorren).
 
-We are the Toorrenaer tribe (van der Toorrens)
+We zijn een gezin met een neus voor lekker eten — en een uitgesproken mening over wat dat níet is. AVG (aardappelen, vlees en groente) vind je hier dan ook nauwelijks terug. Wij houden van gerechten met karakter: kruiden, smaken en een beetje avontuur op het bord.
 
-Some of us like to cook and/or bake.
-On this blog you'll find our favourite recipes.
+Jaren lang hebben we in Portugal gewoond, en dat heeft onze keuken flink beïnvloed. Van traditionele Portugese gerechten als bifana en pastéis tot de ontdekking dat eten veel meer kan zijn dan wat er standaard op tafel komt.
 
-Thanks for reading!
+Op deze site verzamelen we onze familie-favorieten: de gerechten die we keer op keer maken, die altijd goed vallen en die we niet kwijt willen raken. Voor onszelf, en voor wie er inspiratie in wil vinden.

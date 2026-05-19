@@ -6,6 +6,8 @@ ref: about
 
 ---
 
+![The Toorrenaer family](images/toorrens-2024.webp)
+
 ## About this site
 
 Welcome to the recipe collection of the Toorrenaer family (van der Toorren).

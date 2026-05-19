@@ -1,0 +1,52 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <!-- Enable responsiveness on mobile devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+
+  <link href="http://gmpg.org/xfn/11" rel="profile">
+
+  <!-- Preconnect to Google Fonts for faster font loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Prefetch the pages in the navigation menu -->
+  {{ range where .Site.Pages "Section" "page" }}
+    {{ if .Params.title }}
+      <link rel="prefetch" href="{{ .Permalink }}">
+    {{ end }}
+  {{ end }}
+
+  <!-- Preload LCP image (hero/header background) to avoid late discovery via CSS -->
+  {{ if .Params.image }}
+    {{ if eq .Section "" }}
+      <link rel="preload" as="image" href="{{ .Site.BaseURL }}images/{{ .Site.Params.header_image }}">
+    {{ else }}
+      {{ with .Params.side_image }}
+        <link rel="preload" as="image" href="{{ $.Permalink }}{{ strings.TrimPrefix "./" . }}">
+      {{ end }}
+    {{ end }}
+  {{ end }}
+
+  <title>
+    {{ if .Params.title }} {{ .Params.title }} · {{ .Site.Title }} {{ else }} {{ .Site.Title }} · {{ .Site.Params.tagline }} {{ end }}
+  </title>
+
+  {{ $scss := resources.Get "scss/styles.scss" }}
+  {{ $style := $scss | css.Sass }}
+  <link rel="stylesheet" href="{{$style.Permalink}}">
+
+  <!-- Google Fonts loaded via link tag (faster than CSS @import) -->
+  {{ $fontFamily := $.Site.Params.font | replaceRE " " "+" }}
+  {{ $fontURL := printf "https://fonts.googleapis.com/css2?family=%s:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" $fontFamily }}
+  <link rel="stylesheet" href="{{ $fontURL | safeURL }}">
+
+  {{ partial "style.html" . }}
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="{{ .Site.BaseURL }}images/{{ .Site.Params.favicon_image }}">
+  <meta name="msapplication-TileColor" content="{{ .Site.Params.color }}">
+  <meta name="theme-color" content="{{ .Site.Params.color }}">
+
+</head>

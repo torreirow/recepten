@@ -50,7 +50,7 @@ ingredients:
   - name: Schezwan saus
     unit: el
     amount: "1"
-side_image: ./images/indian_fried_rice.jpg
+side_image: ./images/indian_fried_rice.webp
 ---
 
   - Verhit de olie in een pan op middelhoog vuur en voeg de komijnzaadjes toe tot ze beginnen te knetteren.

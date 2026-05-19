@@ -13,7 +13,7 @@ params:
   color: '#2B3C2B'
   font: Taviraj
   resources: []
-  header_image: foodbanner2.png
+  header_image: recepten-toorrenaer-banner.webp
   logo_image: logo.svg
   favicon_image: favicon.png
   ingredientsLabel: Ingredients

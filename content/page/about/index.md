@@ -6,8 +6,6 @@ ref: about
 
 ---
 
-![The Toorrenaer family](images/toorrens-2024.webp)
-
 ## About this site
 
 Welcome to the recipe collection of the Toorrenaer family (van der Toorren).
@@ -17,3 +15,5 @@ We are a family with a passion for good food — and strong opinions about what 
 We also spent several years living in Portugal, which has had a lasting influence on our cooking. From traditional Portuguese dishes like bifana and pastéis to the discovery that food can be so much more than what ends up on the average dinner table.
 
 This site is where we collect our family favourites: the dishes we make time and again, that always go down well, and that we never want to lose. For ourselves, and for anyone looking for a little inspiration.
+
+<img src="images/toorrens-2024.webp" alt="The Toorrenaer family" style="width: 60%; display: block; margin: 2rem auto 0;">

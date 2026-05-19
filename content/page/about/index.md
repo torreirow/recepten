@@ -1,17 +1,17 @@
 ---
 layout: default
 title: About
-lang: nl
+lang: en
 ref: about
 
 ---
 
-## Over deze site
+## About this site
 
-Welkom bij de receptenverzameling van de familie Toorrenaer (van der Toorren).
+Welcome to the recipe collection of the Toorrenaer family (van der Toorren).
 
-We zijn een gezin met een neus voor lekker eten — en een uitgesproken mening over wat dat níet is. AVG (aardappelen, vlees en groente) vind je hier dan ook nauwelijks terug. Wij houden van gerechten met karakter: kruiden, smaken en een beetje avontuur op het bord.
+We are a family with a passion for good food — and strong opinions about what that does not include. You won't find many plain meat-and-potatoes dishes here. We like recipes with character: herbs, bold flavours, and a little adventure on the plate.
 
-Jaren lang hebben we in Portugal gewoond, en dat heeft onze keuken flink beïnvloed. Van traditionele Portugese gerechten als bifana en pastéis tot de ontdekking dat eten veel meer kan zijn dan wat er standaard op tafel komt.
+We also spent several years living in Portugal, which has had a lasting influence on our cooking. From traditional Portuguese dishes like bifana and pastéis to the discovery that food can be so much more than what ends up on the average dinner table.
 
-Op deze site verzamelen we onze familie-favorieten: de gerechten die we keer op keer maken, die altijd goed vallen en die we niet kwijt willen raken. Voor onszelf, en voor wie er inspiratie in wil vinden.
+This site is where we collect our family favourites: the dishes we make time and again, that always go down well, and that we never want to lose. For ourselves, and for anyone looking for a little inspiration.

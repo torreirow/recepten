@@ -16,4 +16,4 @@ We also spent several years living in Portugal, which has had a lasting influenc
 
 This site is where we collect our family favourites: the dishes we make time and again, that always go down well, and that we never want to lose. For ourselves, and for anyone looking for a little inspiration.
 
-<div><img src="images/toorrens-kerst-2023.webp" alt="The Toorrenaer family" style="width: 40%; display: block; margin-top: 2rem;"></div>
+<div><img src="images/toorrens-kerst-2023.webp" alt="The Toorrenaer family" style="width: 70%; display: block; margin-top: 2rem;"></div>

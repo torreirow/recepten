@@ -11,13 +11,7 @@ const searchOptions = {
     'duration',
     { name: 'ingredients', attr: 'data-ingredients' }
   ],
-  fuzzySearch: {
-    searchClass: 'search',
-    location: 0,
-    distance: 20,
-    threshold: 0.4,
-    multiSearch: true
-  }
+  searchClass: 'search'
 };
 
 // Define the list object.

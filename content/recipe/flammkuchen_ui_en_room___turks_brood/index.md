@@ -1,53 +1,53 @@
 ---
-title: Flammkuchen Ui en Room - Turks Brood
+title: Flammkuchen with Onion and Cream - Turkish Bread
 ref: Dinner
 image: true
 category: Dinner
 tags:
-  - side-dish
-time: 15min + 15min
-quantity: 4 servings
+  - side dish
+time: 30 min
+quantity: 4
 ingredients:
-  - name: Turks Brood
-    unit: stuks
+  - name: Turkish bread
+    unit: pieces
     amount: '1'
   - name: Crême Fraîche
     unit: tbsp
     amount: '3'
-  - name: Zure room
+  - name: Sour cream
     unit: tbsp
     amount: '3'
-  - name: Rode ui
+  - name: Red onion
     unit: pcs
     amount: '1'
-  - name: Knoflook poeder
+  - name: Garlic powder
     unit: tsp
     amount: 0,5
-  - name: Spekreepjes
+  - name: Bacon strips
     unit: gr
     amount: '75'
   - name: Pepper
-    unit: tast
-    amount: to
-  - name: Rucola Sla
+    unit: to taste
+    amount: ''
+  - name: Rocket salad
     unit: ''
     amount: ''
 side_image: ./images/flammkuchen_onion_bacon.webp
 
 ---
 
-- Verwarm de oven voor op 200°C
-- Snij de ui in dunne halve ringen.
-- Bak de spekreepjes in een pan zonder olie krokant in ongeveer 4-5 minuten.
-- Bak de uitjes daarna nog even glazig in het vet dat is vrijgekomen uit de spekjes.
-- Meng in een bakje de crème fraîche, knoflook poeder en zure room.
-- Snijd een kapje van het Turks brood af (of horizontaal doormidden).
-- Smeer het Turks brood in met het mengsel crème fraîche en zure room.
-- Verdeel de spekjes en ui over het Turkse brood.
-- Bak het brood daarna af in de oven voor ongeveer 15 minuten.
-- Haal het Turkse brood uit de oven en strooi er peper na smaak over
-- Leg desgewenst wat blaadjes rucola eroverheen.
-- Serveer met bijvoorbeeld een salade
+- Preheat the oven to 200°C.
+- Cut the onion into thin half rings.
+- Fry the bacon strips in a pan without oil until crispy, about 4-5 minutes.
+- Then fry the onion until translucent in the fat released from the bacon.
+- In a small bowl, mix the crème fraîche, garlic powder and sour cream.
+- Cut the top off the Turkish bread (or slice horizontally in half).
+- Spread the Turkish bread with the crème fraîche and sour cream mixture.
+- Distribute the bacon and onion over the Turkish bread.
+- Bake the bread in the oven for about 15 minutes.
+- Remove the Turkish bread from the oven and sprinkle with pepper to taste.
+- If desired, place some rocket leaves on top.
+- Serve with a salad, for example.
 
 
 

@@ -1,37 +1,35 @@
 ---
-title: Aardappelspies van de BBQ
+title: Potato Skewers from the BBQ
 ref: ''
 image: true
 category: bbq
-time: 10+15min
+time: 25 min
 quantity: 4
 tags:
-  - sidedish
+  - side dish
   - jorritsofie
   - bbq
-  - bbq
-  - jorritsofie
-  - vegetarisch
+  - vegetarian
 ingredients:
-  - name: Krieltjes (voorgekookt)
+  - name: Baby potatoes (pre-cooked)
     unit: gram
     amount: '500'
   - name: Courgette
-    unit: stuks
+    unit: pieces
     amount: 0,5
-  - name: olijfolie
+  - name: olive oil
     unit: el
     amount: '3'
-  - name: Rode ui
-    unit: stuks
+  - name: Red onion
+    unit: pieces
     amount: '2'
-  - name: Tijm
+  - name: Thyme
     unit: tl
     amount: '1'
-  - name: Knoflookpoeder
+  - name: Garlic powder
     unit: tl
     amount: 0,5
-  - name: Peper en zout naar smaak
+  - name: Salt and pepper to taste
     unit: ''
     amount: ''
 side_image: ./images/aardappelspiesvandebbq.webp
@@ -39,16 +37,16 @@ side_image: ./images/aardappelspiesvandebbq.webp
 ---
 
 
-- Bak de spiezen op ongeveer 180-200 graden. 
-- Maak de barbecue vervolgens klaar voor een indirecte bereiding door een Plate setter/heat deflector te gebruiken. 
+- Grill the skewers at approximately 180-200 degrees.
+- Prepare the barbecue for indirect cooking by using a plate setter/heat deflector.
 
-- Spoel de krieltjes schoon onder de kraan
-- Kook de krieltjes vervolgens vijf minuten voor in een pan met water. 
-- Snijd de rode uien in stukken en de courgette in halve plakjes van ongeveer 1 cm dikte. 
-- Meng in schaaltje de olijfolie met de kruiden. 
+- Rinse the baby potatoes under the tap.
+- Pre-cook the baby potatoes for five minutes in a pan of water.
+- Cut the red onions into chunks and the courgette into half-slices about 1 cm thick.
+- Mix the olive oil with the herbs in a small bowl.
 
-- Rijg de krieltjes, de rode ui en courgette aan de spiesjes.
-- Smeer daarna in met een klein beetje kruidenolie
-- Bestrooi met wat zout en peper. 
-- Leg de aardappelspiesjes op het rooster van de barbecue en grill ze in ongeveer 10-15 minuten mooi goudbruin. 
-- Smeer eventueel tussendoor nog een keertje in met een beetje kruidenolie. 
+- Thread the baby potatoes, red onion and courgette onto the skewers.
+- Brush lightly with a little herb oil.
+- Sprinkle with some salt and pepper.
+- Place the potato skewers on the barbecue grate and grill for approximately 10-15 minutes until nicely golden brown.
+- Optionally brush with a little more herb oil halfway through.

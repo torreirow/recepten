@@ -1,15 +1,12 @@
 ---
-title: Lasagne alla Bolognese Authentic 
+title: Lasagne alla Bolognese Authentic
 ref: lasagne_alla_bolognese_authentic
 image: true
 category: dinner
-time: 45m + 45m
+time: 90 min
 quantity: 4-6
 tags:
   - italian
-  - recept
-  - recipe
-  - testing
 ingredients:
   - name: Ground beef  
     unit: g  

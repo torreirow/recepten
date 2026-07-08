@@ -5,56 +5,56 @@ image: true
 category: dinner
 tags:
   - dinner
-time: 30m
+time: 30 min
 quantity: 4
 ingredients:
-  - name: Mihoen
+  - name: Rice vermicelli (mihoen)
     unit: g
     amount: "200"
-  - name: Katenspek
+  - name: Smoked streaky bacon (katenspek)
     unit: g
     amount: "150"
-  - name: Spitskool
+  - name: Pointed cabbage
     unit: g
     amount: "150"
-  - name: Sjarlotten
+  - name: Shallots
     unit: pcs
     amount: "2"
-  - name: Knoflook
-    unit: gloves
+  - name: Garlic
+    unit: cloves
     amount: "2"
-  - name: Eieren
+  - name: Eggs
     unit: pcs
     amount: "2"
-  - name: Kipfilet
+  - name: Chicken breast
     unit: pcs
     amount: "1"
-  - name: Lombok (rode peper)
+  - name: Lombok (red chilli pepper)
     unit: pcs
     amount: "1"
-  - name: Bouillonblokje Kip
+  - name: Chicken stock cube
     unit: cube
     amount: "1"
   - name: Ketjap Manis
     unit: tbsp
     amount: "4"
-  - name: Laos kruiden
+  - name: Laos (galangal) spice
     unit: tl
     amount: "1"
 side_image: images/mihoen_goreng.webp
 ---
 
-## Bereiding
-- Snijd 150 g katenspek in kleine stukjes
-- Bak in een ruime pan (zonder olie) rondom aan. De katenspek hoeft niet door- en door krokant te zijn. Haal uit de pan en zet even weg.
-- Mix ondertussen in de foodprocessor of met de kom van de staafmixer 2 tenen knoflook, 2 sjalotten en 1 rode peper fijn. Je kan het ook ragfijn snijden. 
-- Voeg wat olie toe aan de pan en fruit op laag vuur even aan.
-- Snijd ondertussen 1 kleine kipfilet heel fijn (hele kleine stukjes) en voeg toe aan het geheel. 
-- Bak al omscheppend enkele minuten tot de kip gaar is.
-- Voeg 4 el ketjap manis toe samen met 1 verkruimeld kipbouillonblokje en 1 tl laos. Meng door het geheel.
-- Voeg nu ook de katenspek weer toe en laat op laag vuur even pruttelen.
-- Schuif het mengsel nu naar één kant van de pan en voeg 2 eieren toe. Blijf roeren zodat je roerei krijgt. 
-- Meng vervolgens door de rest van het geheel.
-- Voeg vervolgens circa 150-200 g spits- of witte kool toe en meng door het geheel. Laat op matig vuur pruttelen (eventueel met deksel).
-- Maak de mihoen door deze 2 minuten te koken in ruim water. Spoel af onder koud water en laat uitlekken.
-- Voeg nu de mihoen stapsgewijs toe en roer steeds goed door elkaar. Doe niet in een keer de mihoen erbij, want dan is het een klus om alles goed te vermengen.
+## Method
+- Cut 150 g smoked bacon into small pieces
+- Fry in a wide pan (without oil) until browned all over. The bacon does not need to be completely crispy. Remove from the pan and set aside.
+- Meanwhile blend 2 garlic cloves, 2 shallots and 1 red chilli pepper in a food processor or with the bowl of a stick blender. You can also chop them very finely by hand. 
+- Add a little oil to the pan and gently sauté over low heat.
+- Meanwhile cut 1 small chicken breast very finely (very small pieces) and add to the mixture. 
+- Fry for a few minutes, stirring, until the chicken is cooked through.
+- Add 4 tbsp ketjap manis together with 1 crumbled chicken stock cube and 1 tsp laos. Mix through the whole mixture.
+- Now add the bacon back in and let it simmer on low heat for a moment.
+- Push the mixture to one side of the pan and add 2 eggs. Keep stirring so you get scrambled eggs. 
+- Then mix through the rest of the mixture.
+- Add approximately 150-200 g pointed or white cabbage and mix through the whole mixture. Let it simmer on medium heat (with the lid on if desired).
+- Cook the rice vermicelli by boiling it for 2 minutes in plenty of water. Rinse under cold water and drain.
+- Now add the rice vermicelli gradually and stir well each time. Do not add all the vermicelli at once, as it will be a challenge to mix everything properly.

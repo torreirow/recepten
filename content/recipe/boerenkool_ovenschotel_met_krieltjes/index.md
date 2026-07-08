@@ -1,43 +1,43 @@
 ---
-title: Boerenkool ovenschotel met krieltjes
+title: Kale Oven Dish with Baby Potatoes
 ref: ''
 image: false
 category: Dinner
 quantity: 4
-time: 15+15min
+time: 30 min
 tags:
-  - ovenschotel
+  - oven dish
   - jorritsofie
 ingredients:
-  - name: Krieltjes (voorgekookt)
+  - name: Baby potatoes (pre-cooked)
     unit: kg
     amount: '1'
-  - name: Boerenkool
+  - name: Kale
     unit: gram
     amount: '400'
-  - name: Spek reepjes
+  - name: Bacon strips
     unit: gram
     amount: '200'
-  - name: Uien
-    unit: stuks
+  - name: Onions
+    unit: pieces
     amount: '2'
-  - name: Kruidenroomkaas (Philidelphia bijv.)
+  - name: Herb cream cheese (e.g. Philadelphia)
     unit: gram
     amount: '200'
 side_image: ./images/boerenkoolovenschotelmetkrieltjes.webp
 
 ---
 
-Voor 4 personen
+Serves 4
 
-- Verwarm de oven voor op 180 graden.
+- Preheat the oven to 180 degrees.
 
-- Snijd grote krieltjes in tweeën en kook de krieltjes daarna 5-8 minuten voor.
-- Snipper ondertussen de ui en snijd de rookworst in plakjes.
-- Doe de spekjes in een pan en bak aan.
-- Zodra er wat vet uit de spekjes vrijkomt doe je de ui en boerenkool erbij. Bak dit een minuut of vijf en roer ondertussen regelmatig even door.
-- Doe dan de kruidenroomkaas erbij en laat smelten, daarna kan het vuur uit.
-- Giet het water van de krieltjes af en doe ze vervolgens in een ovenschaal.
-- Doe daaroverheen de boerenkool en spek met kruidenroomkaas. Verdeel tot slot over de bovenkant wat plakjes worst.
+- Cut large baby potatoes in half and then par-cook the potatoes for 5-8 minutes.
+- Meanwhile, finely chop the onion and cut the smoked sausage into slices.
+- Place the bacon in a pan and fry until crispy.
+- Once some fat has rendered from the bacon, add the onion and kale. Fry for about five minutes, stirring regularly.
+- Add the herb cream cheese and let it melt, then turn off the heat.
+- Drain the baby potatoes and place them in an oven dish.
+- Top with the kale and bacon mixture with herb cream cheese. Finally, spread some slices of sausage over the top.
 
-- Bak de ovenschotel dan nog 15-20 minuten in de oven.
+- Bake the oven dish for another 15-20 minutes in the oven.

@@ -1,86 +1,85 @@
 ---
-title: Spinazieschotel met Kaas (Low Carb)
+title: Spinach Bake with Cheese (Low Carb)
 ref: "spinazieschotel-met-kaas-low-carb"
 image: true
-category: hoofdgerecht
+category: main course
 tags:
-  - low_carb
-  - koolhydraatarm
-  - spinazie
-  - ovenschotel
-  - kaas
-  - vegetarisch
-time: 40 mins
-quantity: 4 porties
+  - low carb
+  - spinach
+  - oven dish
+  - cheese
+  - vegetarian
+time: 40 min
+quantity: 4
 ingredients:
   - name: Mozzarella
     amount: 1
-    unit: bol (geraspt, ± 125 g)
-  - name: Slagroom
+    unit: ball (grated, ± 125 g)
+  - name: Whipping cream
     amount: 200
     unit: ml
   - name: Cream cheese
     amount: 175
     unit: g
-  - name: Parmezaanse kaas
+  - name: Parmesan cheese
     amount: 100
     unit: g
-  - name: Ei
+  - name: Egg
     amount: 1
-    unit: stuk
-  - name: Diepvries spinazie
+    unit: piece
+  - name: Frozen spinach
     amount: 500
     unit: g
-  - name: Zout
+  - name: Salt
     amount: 1
     unit: tsp
-  - name: Zwarte peper
-    amount: naar smaak
+  - name: Black pepper
+    amount: to taste
     unit: ""
-  - name: Knoflookpoeder
+  - name: Garlic powder
     amount: 0.5
     unit: tsp
-  - name: Geraspte kaas
+  - name: Grated cheese
     amount: 100
     unit: g
-  - name: Boter of olie (voor het invetten)
-    amount: naar behoefte
+  - name: Butter or oil (for greasing)
+    amount: as needed
     unit: ""
 side_image: ./images/spinazie_schotel_kaas_low_carb.png
 ---
-### **Bereiding**
+### **Preparation**
 
-- **Oven voorverwarmen**
-  - Verwarm de oven voor op **190 °C**.
+- **Preheat the oven**
+  - Preheat the oven to **190 °C**.
 
-- **Spinazie voorbereiden**
-  - Ontdooi de spinazie volledig.
-  - Laat de spinazie goed uitlekken en knijp zoveel mogelijk vocht eruit. Hoe droger de spinazie, hoe steviger de ovenschotel wordt.
+- **Prepare the spinach**
+  - Thaw the spinach completely.
+  - Drain the spinach well and squeeze out as much moisture as possible. The drier the spinach, the firmer the bake will be.
 
-- **Mengsel maken**
-  - Meng in een grote kom de mozzarella, slagroom, cream cheese, Parmezaanse kaas, het ei, zout, peper en knoflookpoeder tot een egaal mengsel.
+- **Make the mixture**
+  - In a large bowl, mix the mozzarella, whipping cream, cream cheese, Parmesan cheese, egg, salt, pepper and garlic powder until smooth.
 
-- **Spinazie toevoegen**
-  - Voeg de uitgelekte spinazie toe en meng alles goed door elkaar.
+- **Add the spinach**
+  - Add the drained spinach and mix everything together thoroughly.
 
-- **Ovenschaal vullen**
-  - Vet een ovenschaal licht in.
-  - Verdeel het spinaziemengsel gelijkmatig over de schaal.
+- **Fill the baking dish**
+  - Lightly grease a baking dish.
+  - Spread the spinach mixture evenly over the dish.
 
-- **Afwerken**
-  - Bestrooi de bovenkant met de geraspte kaas.
+- **Finish**
+  - Sprinkle the top with the grated cheese.
 
-- **Bakken**
-  - Bak de schotel **25–30 minuten** in de voorverwarmde oven.
-  - Voor een goudbruine, knapperige kaaskorst kun je de schotel enkele minuten langer bakken of kort onder de grill zetten.
+- **Bake**
+  - Bake the dish for **25–30 minutes** in the preheated oven.
+  - For a golden-brown, crispy cheese crust you can bake the dish a few minutes longer or briefly place under the grill.
 
-### **Variatie**
+### **Variation**
 
-- Voeg bij het mengen van de spinazie **gebakken kipblokjes** of **pulled chicken** toe.
-- Zorg ervoor dat de kip volledig gaar is voordat deze wordt toegevoegd.
+- When mixing the spinach, add **fried chicken cubes** or **pulled chicken**.
+- Make sure the chicken is fully cooked before adding it.
 
-### **Serveren**
+### **Serving**
 
-- Serveer als complete koolhydraatarme maaltijd.
-- Voor wie niet strikt koolhydraatarm eet is een knapperig stokbrood of tortilla chips er heerlijk bij.
-- Lekker in combinatie met een frisse groene salade.
+- Serve as a complete low-carb meal.
+- For those not strictly eating low-carb, a crispy baguette or tortilla chips go great alongside.
+- Delicious in combination with a fresh green salad.

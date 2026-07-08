@@ -2,7 +2,7 @@
 title: Austrian vanilla crescents
 ref: vanilla-crescents
 image: true
-time: 60
+time: 60 min
 category: snacks
 tags:
   - cookies

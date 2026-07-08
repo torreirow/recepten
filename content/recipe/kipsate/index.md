@@ -1,70 +1,69 @@
 ---
-title: Kipsaté  
+title: Chicken Satay
 ref: "kipsate"  
 image: false
 category: bbq  
 tags:  
-  - kip  
-  - spies  
-  - bbq  
-  - oosters  
-time: 25 mins + marineren  
-quantity: 6 stokjes  
+  - chicken
+  - skewers
+  - bbq
+  - asian
+time: 25 min + marineren
+quantity: 6 stokjes
 ingredients:  
-  - name: Kipdijfilet  
+  - name: Chicken thigh fillet  
     amount: 400  
     unit: g  
-  - name: Maggiblokje  
+  - name: Maggi stock cube  
     amount: 1  
-    unit: stuk  
-  - name: Knoflook  
+    unit: piece  
+  - name: Garlic  
     amount: 2  
-    unit: tenen  
-  - name: Sojasaus  
+    unit: cloves  
+  - name: Soy sauce  
     amount: 2  
     unit: el  
   - name: Ketjap manis  
     amount: 1.5  
     unit: el  
-  - name: Sesamolie  
+  - name: Sesame oil  
     amount: 2  
     unit: tl  
-  - name: Gemalen koriander (ketoembar)  
+  - name: Ground coriander (ketoembar)  
     amount: 2  
     unit: tl  
-  - name: Verse gember (geraspt)  
+  - name: Fresh ginger (grated)  
     amount: 1  
     unit: tl  
   - name: Sambal  
     amount: 1  
     unit: tl  
-  - name: Zwarte peper  
+  - name: Black pepper  
     amount: naar smaak
     unit: noe
 
 side_image: ./images/kipsate.webp
 ---  
-### **Voorbereiding**  
-**Kip marineren**  
-- Snijd de kipdijfilet in kleine blokjes en doe deze in een kom.  
-- Voeg alle overige ingrediënten toe, zwarte peper naar smaak.  
-- Meng alles goed door elkaar zodat de kip goed bedekt is met de marinade.  
-- Dek de kom af en laat minimaal een paar uur, bij voorkeur een nacht, marineren in de koelkast.  
+### **Preparation**  
+**Marinating the chicken**  
+- Cut the chicken thigh fillet into small cubes and place in a bowl.  
+- Add all the remaining ingredients, black pepper to taste.  
+- Mix everything well so that the chicken is thoroughly coated with the marinade.  
+- Cover the bowl and leave to marinate for at least a few hours, preferably overnight, in the fridge.  
 
 ---  
-### **Bereiding**  
-**Spiesen maken**  
-- Rijg de gemarineerde kipblokjes aan houten of metalen spiesjes.  
-- Laat houten stokjes eventueel vooraf even weken in water om verbranden te voorkomen.  
+### **Method**  
+**Making the skewers**  
+- Thread the marinated chicken cubes onto wooden or metal skewers.  
+- Soak wooden skewers in water beforehand if necessary to prevent burning.  
 
-**Grillen**  
-- Grill de spiesjes om en om op de BBQ of in een grillpan.  
-- Bak ze tot ze gaar en goudbruin zijn (ca. 10 minuten, afhankelijk van de hitte).  
+**Grilling**  
+- Grill the skewers on both sides on the BBQ or in a grill pan.  
+- Cook until done and golden brown (approx. 10 minutes, depending on the heat).  
 
 ---  
-### **Serveren**  
-- Serveer direct met pindasaus, gebakken uitjes of frisse atjar.  
-- Lekker met nasi, bami of een frisse salade.
+### **Serving**  
+- Serve immediately with peanut sauce, fried onions or fresh atjar.  
+- Great with nasi, bami or a fresh salad.
 
-🔥 **Eet smakelijk!** 🔥
-
+🔥 **Enjoy your meal!** 🔥

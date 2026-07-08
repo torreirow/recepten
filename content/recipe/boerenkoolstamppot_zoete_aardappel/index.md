@@ -1,46 +1,46 @@
 ---
-title: Boerenkoolstamppot van zoete aardappel met rookworst en spekjes
+title: Kale Mash with Sweet Potato, Smoked Sausage and Bacon
 image: true
 category: Dinner
 tags:
-  - Stamppot
-  - Hollandse keuken
-  - Winter
-  - Boerenkool
-time: 10m prep, 30m cooking
-quantity: 4 people
+  - stamppot
+  - dutch
+  - winter
+  - kale
+time: 40 min
+quantity: 4
 ingredients:
-  - name: Zoete aardappel
+  - name: Sweet potato
     unit: g
     amount: "1000"
-  - name: Boerenkool
+  - name: Kale
     unit: g
     amount: "300"
-  - name: Rookworst
+  - name: Smoked sausage
     unit: st
     amount: "1"
-  - name: Spekblokjes
+  - name: Bacon lardons
     unit: g
     amount: "100"
-  - name: Roomboter
+  - name: Butter
     unit: g
     amount: "25"
-  - name: Warme melk
+  - name: Warm milk
     unit: ml
     amount: "50"
-  - name: Zout
+  - name: Salt
     unit: tl
     amount: "½"
-  - name: Peper
+  - name: Pepper
     unit: tl
     amount: "¼"
 side_image: ./images/boerenkoolstamppot_zoete_aardappel_rookworst_spekjes.webp
 ---
-  - ❗ Verwarm de rookworst in heet (niet kokend) water volgens de aanwijzingen op de verpakking.
-  - Schil de zoete aardappel, snijd in blokjes en kook in ruim water in ongeveer 15–20 minuten gaar.
-  - Blancheer de boerenkool kort in kokend water of kook de laatste 5 minuten mee met de zoete aardappel.
-  - Giet af en stamp met een pureestamper tot een grove puree.
-  - Voeg roomboter en een scheut warme melk toe en stamp tot een smeuïge stamppot.
-  - Bak de spekblokjes in een koekenpan knapperig en laat kort uitlekken op keukenpapier.
-  - Schep de spekblokjes door de stamppot en breng op smaak met zout en peper.
-  - Serveer de stamppot met de warme rookworst.
+  - ❗ Heat the smoked sausage in hot (not boiling) water according to the instructions on the packaging.
+  - Peel the sweet potato, cut into cubes and cook in plenty of water for approximately 15–20 minutes until tender.
+  - Blanch the kale briefly in boiling water or cook together with the sweet potato for the last 5 minutes.
+  - Drain and mash with a potato masher to a coarse mash.
+  - Add the butter and a splash of warm milk and mash to a smooth stamppot.
+  - Fry the bacon lardons in a frying pan until crispy and drain briefly on kitchen paper.
+  - Stir the bacon lardons through the mash and season with salt and pepper.
+  - Serve the mash with the warm smoked sausage.

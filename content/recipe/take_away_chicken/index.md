@@ -2,28 +2,27 @@
 title: Take-Away Chicken
 ref: takeaway-chicken
 image: true
-time: 60
+time: 60 min
 category: snacks
 tags:
   - cookies
   - sweet
   - christmas
   - vegetarian
-  - testing
 ingredients:
-  - name: kipfilet
+  - name: Chicken breast
     amount: 600
     unit: g
-  - name: Sesam olie
+  - name: Sesame oil
     amount: 1
     unit: tsp
-  - name: Soja saus
+  - name: Soy sauce
     amount: 1
-    unit: scheut
-  - name: ei
+    unit: dash
+  - name: Egg
     amount: 1
     unit: pcs
-  - name: Honing
+  - name: Honey
     amount: ¼
     unit: cup
   - name: Sriracha
@@ -32,60 +31,60 @@ ingredients:
   - name: Ketchup
     amount: ¼
     unit: cup
-  - name: Zoete Soja saus
+  - name: Sweet soy sauce
     amount: 1
-    unit: scheut
-  - name: Honing
+    unit: dash
+  - name: Honey
     amount: 1
-    unit: scheut
-  - name: Appelciderazijn
+    unit: dash
+  - name: Apple cider vinegar
     amount:
     unit:
-  - name: Ui
-  - name: Knoflook
+  - name: Onion
+  - name: Garlic
     amount: 2
-    unit: teentjes 
-  - name: Wortel
+    unit: cloves
+  - name: Carrot
     amount: 2
     unit: pcs
-  - name: Paprika
+  - name: Bell pepper
     amount: 1
     unit: pcs
 side_image: ./images/take_away_chicken.webp
 ---
-## Kip marineren
-- Snijd de kip in blokjes
-- Maake de marinade met:
-    - Een scheut Sriracha
-    - 1 tsp Sesame olie
-    - Een scheut zoete Sojasaus
-    - 1 ei 
+## Marinating the chicken
+- Cut the chicken into cubes.
+- Make the marinade with:
+    - A dash of Sriracha
+    - 1 tsp sesame oil
+    - A dash of sweet soy sauce
+    - 1 egg
 
-Meng alle ingrediënten goed door elkaar en voeg tenslotten de kipblokjes toe.
-Laat minimaal 30 minuten rusten.
+Mix all the ingredients together well and finally add the chicken cubes.
+Leave to rest for at least 30 minutes.
 
-### Airfryer
-Doe dan een laagje maïzena in de airfryer gedurende 15 minuten en zorg ervoor dat het bedekt is met olie en schud elke 5 minuten.
+### Air fryer
+Then add a layer of cornstarch in the air fryer for 15 minutes and make sure it is coated with oil, shaking every 5 minutes.
 
-### Braadpan
-Braad de kip in een braadpan bruin en gaar. (Niet te lang!)
+### Frying pan
+Brown and cook the chicken in a frying pan. (Not too long!)
 
-## Saus
-Voeg de ingredienten toe en mix goed:
-- ¼ cup honing
-- ¼ cup Sriracha saus
+## Sauce
+Add the ingredients and mix well:
+- ¼ cup honey
+- ¼ cup Sriracha sauce
 - ¼ cup ketchup
 - 1 tbsp apple cider vinegar
-- Een scheut zoete Soja saus
-- Een scheut sesam olie
+- A dash of sweet soy sauce
+- A dash of sesame oil
 
-## Groente
-- Snijd de groente in stukjes.
-- Snipper de ui en fruit deze aan in een pan
-- Snijd de knoflook fijn of pers deze uit en bak mee
-- Voeg de groente toe en bak mee
-- Voeg de groentemix toe aan de saus
-- Laat de saus indikken
-- Voeg de laatste paar minuten de kip toe
+## Vegetables
+- Cut the vegetables into pieces.
+- Dice the onion and sauté in a pan.
+- Finely chop or press the garlic and fry along with the onion.
+- Add the vegetables and stir-fry.
+- Add the vegetable mix to the sauce.
+- Let the sauce thicken.
+- Add the chicken in the last few minutes.
 
-Serveer met rijst of noodles
+Serve with rice or noodles.

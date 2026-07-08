@@ -2,66 +2,66 @@
 title: Elvis Burger
 ref: elvis_burger
 image: true
-category: recept
-time: null
+category: recipe
+time: ''
 quantity: 4
 tags:
   - meat
   - bbq
 ingredients:
-  - name: hamburgers, 140gr/stuk
+  - name: hamburgers, 140g/piece
     unit: pcs
     amount: '4'
-  - name: burger broodhes
+  - name: burger buns
     unit: pcs
     amount: '4'
-  - name: Ontbijtspek, gerookt
-    unit: plakken
+  - name: Breakfast bacon, smoked
+    unit: slices
     amount: 12
-  - name: Bananen
+  - name: Bananas
     unit: pcs
     amount: '4'
-  - name: Aardbeienjam
+  - name: Strawberry jam
     unit: tbsp
     amount: '4'
-  - name: BBQ Saus
+  - name: BBQ sauce
     unit: tbsp
     amount: '2'
-  - name: Zout (gerookt)
+  - name: Salt (smoked)
     unit: tsp
     amount: '1'
-  - name: Pindakaas, extra crunchy
+  - name: Peanut butter, extra crunchy
     unit: tbsp
     amount: '6'
-  - name: Peper en zout
-    unit: smaak
-    amount: naar
+  - name: Salt and pepper
+    unit: to taste
+    amount: ''
 side_image: ./images/elvis_burger.webp
 
 ---
 
-Informatie: Je kunt kant-en-klare hamburgers kopen. Of zelf maken. Check dit <a href="/recipe/basic_hamburger"> hamburger recept</a>
+Note: You can buy ready-made hamburgers. Or make them yourself. Check this <a href="/recipe/basic_hamburger"> hamburger recipe</a>
 
-- Bereid een BBQ of grill met gietijzeren rooster voor op direct grillen en verhit deze tot een temperatuur van 200℃ bereikt is
+- Prepare a BBQ or grill with a cast-iron grate for direct grilling and heat until a temperature of 200℃ is reached.
 
-- Gril de plakken gerookt ontbijtspel krokant en zet ze opzij
+- Grill the slices of smoked breakfast bacon until crispy and set aside.
 
-- Schil de bananen en snijd ze eerst in de lengte door de helft en halveer daarna nomaals in de breedte
-- Gril kort en heet zodat er mooie grillstrepen ontstaan, maar je de banaan niet to tmoes gaart.
-- Haal de banaan van de grull en houd warm.
+- Peel the bananas and cut them first in half lengthways, then halve again crossways.
+- Grill briefly and hot so that nice grill marks form, but without cooking the banana to a mush.
+- Remove the banana from the grill and keep warm.
 
-- Men de aairdbeienjam met de BBQ-saus
-- Roer het gerookte zout door de pindakaas
-- Snijd de burgerbroodjes doormidden en toast het brood op de grill
+- Mix the strawberry jam with the BBQ sauce.
+- Stir the smoked salt through the peanut butter.
+- Cut the burger buns in half and toast the bread on the grill.
 
-- Kruid de burgers met zout en peper  (indien nodig!).
-- Grill de burgers aan beide kanten tot een kerntemperatuur van 54℃ voor een mooi medium rare resultaat. (ongeveer 4 minuten per kant)
+- Season the burgers with salt and pepper (if needed!).
+- Grill the burgers on both sides until a core temperature of 54℃ for a nice medium rare result. (approximately 4 minutes per side)
 
-- Smeer op de onderste helft van de burgerbroodjes een royale hoeveelheid pindakaas
-- Leg de burger er bovenop
-- Verdeel de bacon en gegrilde banaan over de burgers
-- Maak het geheel af met de aardbeienjam, BBQ-saus
-- Dek het geheel af met de bovenkant van de burgerbroodjes.
+- Spread a generous amount of peanut butter on the bottom half of the burger buns.
+- Place the burger on top.
+- Divide the bacon and grilled banana over the burgers.
+- Finish with the strawberry jam and BBQ sauce.
+- Cover with the top half of the burger buns.
 
-Eet smakelijk!
+Enjoy your meal!
 

@@ -1,55 +1,55 @@
 ---
-title: Goulash uit Crockpot
+title: Goulash from the Crockpot
 ref: goulash_uit_crockpot
 image: true
 category: dinner
-time: 20min (prep) + 7,5uur (slow-cook)
+time: 8 hours
 quantity: 4
 tags:
   - meat
   - dinner
-  - crockpot
+  - slow cooker
 ingredients:
-  - name: Runderlappen
+  - name: Beef chuck steak
     unit: gram
     amount: '500'
-  - name: Paprika groen
+  - name: Green bell pepper
     unit: pcs
     amount: '1'
-  - name: Paprika rood
+  - name: Red bell pepper
     unit: pcs
     amount: '1'
-  - name: Uien, large
+  - name: Onions, large
     unit: pcs
     amount: '3'
-  - name: Knoflook
-    unit: teentjes
+  - name: Garlic
+    unit: cloves
     amount: '2'
-  - name: Tomaten, gezeefd
+  - name: Tomatoes, sieved
     unit: gram
     amount: 500
-  - name: Tomatenpuree
-    unit: blikje
+  - name: Tomato paste
+    unit: can
     amount: 1
-  - name: Laurier
-    unit: blaadjes
+  - name: Bay leaves
+    unit: leaves
     amount: 3
-  - name: Zout
+  - name: Salt
     unit: tsp
     amount: 2
-  - name: Peper
+  - name: Pepper
     unit: tsp
     amount: 2
-  - name: Knoflook poeder
+  - name: Garlic powder
     unit: tsp
     amount: 3
-  - name: Paprika poeder
+  - name: Paprika powder
     unit: tsp
     amount: 2
-  - name: Bloem
+  - name: Flour
     unit: tbsp
     amount: 2
-  - name: Bouillon blokje
+  - name: Stock cube
     unit: pcs
     amount: 1
   - name: Crême Fraîche
@@ -59,28 +59,28 @@ side_image: ./images/goulash_crockpot.webp
 
 ---
 
-- Was de paprika's schoon en snijd deze in mooie vierkantjes,
-- Snipper de ui
-- Leg de paprika en ui op de bodem van de Slow-Cooker
+- Wash the peppers and cut them into nice squares.
+- Finely chop the onion.
+- Place the pepper and onion on the bottom of the slow cooker.
 
-- Maak de runderlappen ‘schoon' door alle extra vetrandjes en peesjes te verwijderen.
-- Snijd ze in vierkante blokjes van ongeveer een centimeter of 3.
-- Doe 2 eetlepels bloem in een schaaltje of op een plat bord en haal hier de rundvleesblokjes doorheen. Tik het teveel aan bloem even af.
+- Clean the beef chuck steak by removing all extra fat edges and sinews.
+- Cut into square cubes of about 3 centimetres.
+- Put 2 tablespoons of flour in a small bowl or on a flat plate and coat the beef cubes. Shake off any excess flour.
 
-- Zet een pan op het vuur en bak de blokjes om en om even kort bruin.
-- Leg ze daarna bovenop de groenten.
+- Place a pan on the heat and briefly brown the cubes on all sides.
+- Then place them on top of the vegetables.
 
-- Snijd de knoflook in kleine stukjes (persen mag ook) en doe dit bovenop het vlees in de slowcooker.
-- Strooi vervolgens de kruiden over het vlees en voeg het bouillonblokje toe.
-- Voeg de laurierblaadjes (heel laten) toe.
+- Cut the garlic into small pieces (pressing is fine too) and place on top of the meat in the slow cooker.
+- Then sprinkle the spices over the meat and add the stock cube.
+- Add the bay leaves (leave whole).
 
-- Voeg tot slot de tomatenpuree en gezeefde tomaat toe.
-- Doe de deksel op de pan, zet hem op de laagste stand voor de komende 7,5uur. !! Laat de deksel zitten !!
+- Finally, add the tomato paste and sieved tomatoes.
+- Put the lid on the pan, set it to the lowest setting for the next 7.5 hours. !! Keep the lid on !!
 
-Na 7,5uur:
+After 7.5 hours:
 
-- Haal de laurierblaadjes eruit en roer alles goed door elkaar.
-- Voeg 2 eetlepels crème fraiche toe en roer nog een keer
-- laat de deksel nogmaals voor 10 minuten op de pan.
+- Remove the bay leaves and stir everything together well.
+- Add 2 tablespoons of crème fraîche and stir once more.
+- Leave the lid on the pan for another 10 minutes.
 
-Lekker met rijst!
+Great with rice!

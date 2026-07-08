@@ -1,46 +1,45 @@
 ---
-title: Pasta pesto met tomaat
+title: Pasta pesto with tomato
 ref: linguine_pesto_tomaat
 image: true
 category: Dinner
 tags:
-  - Pasta
-  - Pesto
-  - Vegetarisch
-time: 15m prep, 20m cooking
-quantity: 4 people
+  - pasta
+  - pesto
+  - vegetarian
+time: 35 min
+quantity: 4
 ingredients:
   - name: Linguine
     unit: g
     amount: "300"
-  - name: Kerstomaat
+  - name: Cherry tomatoes
     unit: g
     amount: "300"
-  - name: Pijnboompitten
+  - name: Pine nuts
     unit: g
     amount: "90"
-  - name: Parmezaanse kaas
+  - name: Parmesan cheese
     unit: g
     amount: "75"
-  - name: Olijfolie extra vergine
+  - name: Extra virgin olive oil
     unit: ml
     amount: "150"
-  - name: Basilicumblad
+  - name: Basil leaves
     unit: g
     amount: "50"
-  - name: Groene pesto
+  - name: Green pesto
     unit: g
     amount: "190"
 side_image: ./images/pasta_pesto_tomaat.webp
 ---
-  - Rooster de pijnboompitten in een droge koekenpan en leg apart.
-  - Bak de kerstomaatjes kort tot ze iets zachter zijn.
-  - ❗ Kook de linguine volgens de aanwijzingen op de verpakking tot beetgaar.
-  - **Optie 1 – Verse pesto:** doe basilicum, 75 g pijnboompitten en Parmezaanse kaas in een blender. Voeg de olijfolie in een dunne straal toe tot een gladde pesto ontstaat.
-  - **Optie 2 – Pesto uit pot:** gebruik de groene pesto direct, eventueel losgeroerd met een klein scheutje warm pastawater.
-  - Giet de pasta af en doe terug in de pan.
-  - Meng de pesto (optie 1 of 2) door de warme pasta.
-  - Voeg de aangebakken tomaatjes toe en schep alles goed om.
-  - Verdeel de pasta over de borden.
-  - Garneer met resterende pijnboompitten en extra Parmezaanse kaas.
-
+  - Toast the pine nuts in a dry frying pan and set aside.
+  - Briefly fry the cherry tomatoes until they are slightly softened.
+  - ❗ Cook the linguine according to the instructions on the packaging until al dente.
+  - **Option 1 – Fresh pesto:** place the basil, 75 g pine nuts and Parmesan cheese in a blender. Add the olive oil in a thin stream until a smooth pesto forms.
+  - **Option 2 – Jar pesto:** use the green pesto directly, optionally loosened with a small splash of warm pasta water.
+  - Drain the pasta and return to the pan.
+  - Mix the pesto (option 1 or 2) through the warm pasta.
+  - Add the fried tomatoes and toss everything together well.
+  - Divide the pasta over the plates.
+  - Garnish with the remaining pine nuts and extra Parmesan cheese.

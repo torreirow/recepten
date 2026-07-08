@@ -8,7 +8,7 @@ tags:
   - cocktail
   - alcoholic
 time: 2 min
-quantity: 1 drink
+quantity: 1 glas
 ingredients:
   - name: Peach Liquor
     unit: shots

@@ -2,11 +2,11 @@
 title: Gin & tonic ice lollies
 ref: gin-tonic-popsicle
 image: true
-time: 5
+time: 5 min
 category: snacks
 tags:
   - sweet
-  - alcohol
+  - alcoholic
   - dessert
   - cold
 ingredients:
@@ -26,7 +26,7 @@ ingredients:
     amount: 50
     unit: g
 side_image: ./images/gin-tonic-popsicle-large.webp
-quantity: ''
+quantity: 
 
 ---
 

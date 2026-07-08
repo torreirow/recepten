@@ -4,13 +4,13 @@ ref: ''
 image: true
 category: Dinner
 tags: []
-time: 20+15min
-quantity: 4 people
+time: 35 min
+quantity: 4
 ingredients:
   - name: Tortellini
     unit: gram
     amount: '400'
-  - name: Punt Paprika
+  - name: Pointed pepper
     unit: pcs
     amount: '2'
   - name: Onion Red

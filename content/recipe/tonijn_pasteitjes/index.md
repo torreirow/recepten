@@ -1,14 +1,14 @@
 ---
-title: Tonijn pasteitjes
+title: Tuna patties
 ref: ''
 image: false
 category: lunch
 tags:
-  - lowcarb
+  - low carb
   - lunch
   - fish
-time: 5min + 20min
-quantity: 2 servings
+time: 25 min
+quantity: 2
 ingredients:
   - name: Tuna, water-based
     unit: can
@@ -23,7 +23,7 @@ ingredients:
     unit: cup
     amount: 1/4
   - name: garlic
-    unit: glove
+    unit: clove
     amount: 1
   - name: salt and pepper
     unit: taste
@@ -38,7 +38,7 @@ side_image: images/tonijn_pasteitjes.webp
 
 Preheat the oven to 180 degrees Celsius.
 
-Cut the onion finely
-Put everthing in a bowl and mix it thoroughly
+Cut the onion finely.
+Put everything in a bowl and mix it thoroughly.
 Form small patties from the mixture.
- Bake the patties for 20 minutes, or until golden brown.
+Bake the patties for 20 minutes, or until golden brown.

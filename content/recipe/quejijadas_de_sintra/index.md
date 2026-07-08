@@ -5,56 +5,55 @@ image: true
 category: Snacks
 tags:
   - snacks
-  - portugal
-  - doces
+  - portuguese
+  - portuguese sweets
 ingredients:
-  - name: Verse kaas (bijvoorbeeld ricotta of kwark)
+  - name: Fresh cheese (e.g. ricotta or quark)
     unit: gram
     amount: '500'
-  - name: Suiker
+  - name: Sugar
     unit: gram
     amount: '250'
-  - name: Bloem
+  - name: Flour
     unit: gram
     amount: '75'
-  - name: Eidooiers
-    unit: stuks
+  - name: Egg yolks
+    unit: pieces
     amount: '6'
-  - name: Eieren
-    unit: stuks
+  - name: Eggs
+    unit: pieces
     amount: '2'
-  - name: Citroen rasp
-    unit: stuks
+  - name: Lemon zest
+    unit: pieces
     amount: '1'
-  - name: Kaneel poeder, naar smaak, voor het bestrooien
+  - name: Cinnamon powder, to taste, for dusting
     unit: ''
     amount: ''
-  - name: Poederstuiker naar smaak, voor bestrooien
+  - name: Icing sugar, to taste, for dusting
     unit: ''
     amount: ''
 side_image: ./images/sintra.webp
-time: 30min
-quantity: '16'
+time: 30 min
+quantity: 16
 
 ---
 
-1.  Verwarm de oven voor op 220°C. Vet een muffinbakvorm in met boter en bestuif met bloem, of gebruik papieren muffinvormpjes.
+1.  Preheat the oven to 220°C. Grease a muffin tin with butter and dust with flour, or use paper muffin cases.
 
-2.  In een grote kom meng je de verse kaas, suiker en eierdooiers tot een glad mengsel.
+2.  In a large bowl, mix the fresh cheese, sugar and egg yolks until a smooth mixture forms.
 
-3.  Voeg de eieren toe aan het kaasmengsel en meng opnieuw tot alles goed gecombineerd is.
+3.  Add the eggs to the cheese mixture and mix again until everything is well combined.
 
-4.  Voeg de bloem toe aan het mengsel en mix tot een glad beslag.
+4.  Add the flour to the mixture and mix until a smooth batter forms.
 
-5.  Voeg de citroenrasp toe en meng opnieuw.
+5.  Add the lemon zest and mix again.
 
-6.  Giet het beslag in de muffinbakvorm, vul elke holte ongeveer driekwart vol.
+6.  Pour the batter into the muffin tin, filling each cavity about three quarters full.
 
-7.  Bak de Queijadas de Sintra in de voorverwarmde oven gedurende ongeveer 15-20 minuten, of tot de bovenkant goudbruin is en een tandenstoker er schoon uitkomt wanneer je deze in het midden steekt.
+7.  Bake the Queijadas de Sintra in the preheated oven for approximately 15-20 minutes, or until the top is golden brown and a toothpick comes out clean when inserted in the centre.
 
-8.  Haal de bakvorm uit de oven en laat de Queijadas de Sintra afkoelen in de vorm gedurende ongeveer 10 minuten. Verwijder ze voorzichtig uit de vorm en laat ze volledig afkoelen op een rooster.
+8.  Remove the tin from the oven and leave the Queijadas de Sintra to cool in the tin for approximately 10 minutes. Carefully remove them from the tin and leave to cool completely on a rack.
 
-- Als je wilt, kun je de Queijadas de Sintra bestrooien met een beetje kaneelpoeder en/of poedersuiker voor het serveren.
+- If desired, you can dust the Queijadas de Sintra with a little cinnamon powder and/or icing sugar before serving.
 
-Eet smakelijk
-
+Enjoy your meal!

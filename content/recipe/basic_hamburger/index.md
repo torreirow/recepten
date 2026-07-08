@@ -2,48 +2,47 @@
 title: Hamburger Patty - Basic
 ref: hamburger_patty_basic
 image: true
-category: recept
+category: recipe
 time: 10 min
 quantity: 2
 tags:
   - meat
   - basic
-  - recept
 ingredients:
-  - name: Rundergehakt
+  - name: Beef mince
     unit: gram
     amount: '280'
-  - name: Worcestersaus
+  - name: Worcestershire sauce
     unit: tbsp
     amount: '1'
-  - name: Zeezout, grof
+  - name: Sea salt, coarse
     unit: tsp
     amount: ½
-  - name: Zwarte peper, gemalen
+  - name: Black pepper, ground
     unit: pince
     amount: '1'
 side_image: ./images/hamburger_rauw.webp
 
 ---
 
-Benodigdheden: hamburgerpers, wax-papiertjes of bakpapier
+Equipment needed: burger press, wax paper squares or baking paper
 
-Informatie:
+Notes:
 
-- Maak eerst de hamburgers en laat ze afkoelen in de koelkast. Haal het gehakt ongeveer 30 minuten voordat je gaat grillen uit de koelkast.
-- Je kunt van een bakpapier vierkantjes knippen ter groote van je hamburger (controleer de maat van je hamburgerpers)
-- Haal gehakt bij de slager. Supermarkt gehakt bevat water, je BBQ gaat daar erg van roken en de temperatuur kan omlaag gaan.
+- Make the burgers first and let them rest in the fridge. Take the mince out of the fridge about 30 minutes before grilling.
+- You can cut squares of baking paper to the size of your burger (check the size of your burger press).
+- Buy mince from the butcher. Supermarket mince contains water, which causes a lot of smoke on your BBQ and can lower the temperature.
 
-Bereiding:
+Preparation:
 
-- Doe het gehakt in een kom en voeg het zout, de worcestersaus en de peper toe.
-- Mix het geheel goed door elkaar.
-- Verdeel het gehakt in gelijke hoeveelheden
-- Maak er een mooie, stevige bal van.
-- Doe de bal gehakt in de hamburger pers en druk goed aan
-- Leg de hamburger op een bakpapier.
+- Place the mince in a bowl and add the salt, Worcestershire sauce and pepper.
+- Mix everything together well.
+- Divide the mince into equal portions.
+- Shape each portion into a nice, firm ball.
+- Place the ball of mince in the burger press and press down firmly.
+- Place the burger on a sheet of baking paper.
 
-Bakken:
+Cooking:
 
-- Verhit de BBQ tot zeker 200℃
-- Bak de buger tussen de 5 - 7 minuten per kant op directe warmte en met gesloten deksel gaar. Bak 4 minuten per kant voor medium
+- Heat the BBQ to at least 200℃.
+- Cook the burger for 5-7 minutes per side over direct heat with the lid closed. Cook 4 minutes per side for medium.

@@ -1,45 +1,44 @@
 ---
-title: Portugese rijst  
+title: Portuguese rice
 ref: "portugese-rijst"  
 image: true  
-category: bijgerecht  
+category: side dish  
 tags:  
-  - rijst  
-  - portugees  
-  - makkelijk  
-  - bijgerecht  
-time: 25 mins  
-quantity: 4 personen  
+  - rice
+  - portuguese
+  - easy
+  - side dish
+time: 25 min
+quantity: 4
 ingredients:  
-  - name: Olijfolie  
+  - name: Olive oil  
     amount: 1  
-    unit: scheut  
-  - name: Knoflook  
+    unit: splash  
+  - name: Garlic  
     amount: 2  
-    unit: tenen  
-  - name: Rijst  
+    unit: cloves  
+  - name: Rice  
     amount: 2  
     unit: cups  
-  - name: Bouillonblokje  
+  - name: Stock cube  
     amount: 1  
-    unit: stuk  
+    unit: piece  
   - name: Water  
     amount: 1  
     unit: liter  
 
 side_image: ./images/portugese-rijst.webp
 ---  
-### Bereiding
-- Verhit een pan met een scheut olijfolie.  
-- Pers de knoflookteentjes uit 
-- Verkruimel het bouillonblokjei
-- Mix door elkaar en fruit de knoflook kort in de olie tot ze geuren en iets bruin worden.  
-- Voeg de rijst toe en roer goed door zodat de korrels bedekt zijn met olie.  
-- Voeg 1 liter water toe.  
-- Roer even door en breng aan de kook.  
-- Zet het vuur laag en laat de rijst zachtjes koken zonder deksel.  
-- Laat sudderen tot het water volledig is opgenomen en/of de rijst gaar is (ongeveer 15–20 minuten).  
+### Preparation
+- Heat a pan with a splash of olive oil.  
+- Press the garlic cloves.  
+- Crumble the stock cube.  
+- Mix together and briefly sauté the garlic in the oil until fragrant and slightly browned.  
+- Add the rice and stir well so the grains are coated with oil.  
+- Add 1 litre of water.  
+- Stir briefly and bring to a boil.  
+- Turn down the heat and let the rice simmer gently without a lid.  
+- Simmer until the water is fully absorbed and/or the rice is cooked (approximately 15–20 minutes).  
 
 
 🔥 **Bom apetite!** 🔥
-

@@ -1,48 +1,43 @@
 ---
-title: Broodje Serranoham
+title: Serrano Ham Roll
 ref: lunch
 image: true
 category: lunch
 tags:
   - lunch
   - quick
-time: 15min
-quantity: 4pers
+time: 15 min
+quantity: 4
 ingredients:
-  - name: Pistolet meergranen
-    unit: stuks
+  - name: Multigrain roll
+    unit: pieces
     amount: '2'
-  - name: Serranoham
-    unit: plakjes
+  - name: Serrano ham
+    unit: slices
     amount: '4'
-  - name: Rucola
-    unit: handje
+  - name: Rocket
+    unit: handful
     amount: '1'
-  - name: Mayonaise (halfvolle)
+  - name: Mayonnaise (light)
     unit: el
     amount: '2'
-  - name: Balsamico azijn
-    unit: scheutje
+  - name: Balsamic vinegar
+    unit: dash
     amount: '1'
-  - name: Pijnboompitten
+  - name: Pine nuts
     unit: tl
     amount: '2'
-  - name: Snoep-tomaatjes (gehalveerd)
-    unit: stuks
+  - name: Cherry tomatoes (halved)
+    unit: pieces
     amount: '4'
-  - name: Basilicum (vers)
-    unit: blaadjes
+  - name: Basil (fresh)
+    unit: leaves
     amount: enkele
 side_image: ./images/broodjeseranoham.webp
 
 ---
 
-- Meng de mayonaise met de balsamico azijn en breng op smaak met peper
-- Besmeer de pistolet met dit mengsel
-- Beleg de pistolet met de ham, rucola, pijnboompitten en tomaatjes
-- Top de pistolet met wat verse basilicum blaadjes
-
-
-
-
-
+- Mix the mayonnaise with the balsamic vinegar and season with pepper.
+- Spread the roll with this mixture.
+- Top the roll with the ham, rocket, pine nuts and tomatoes.
+- Finish the roll with some fresh basil leaves.

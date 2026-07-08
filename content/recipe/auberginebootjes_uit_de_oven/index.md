@@ -1,53 +1,50 @@
 ---
-title: Auberginebootjes uit de oven
+title: Aubergine Boats from the Oven
 ref: auberginebootjes-oven
 image: false
 category: Dinner
 tags:
   - oven
   - vegetarian
-time: 20 + 50
+time: 70 min
 quantity: 2-4
 ingredients:
   - name: Aubergine
-    unit: stuks
+    unit: pieces
     amount: '2'
-  - name: Knoflook
-    unit: teentjes
+  - name: Garlic
+    unit: cloves
     amount: '3'
-  - name: chili vlokken
-    unit: snufjes
+  - name: chili flakes
+    unit: pinches
     amount: 2-3
-  - name: Olijfolie
+  - name: Olive oil
     unit: el
     amount: 4-5
-  - name: Zeezout en versgemalen zwarte peper
-    unit: smaak
-    amount: naar
-  - name: 4-6 el dikke, volle yoghurt
+  - name: Sea salt and freshly ground black pepper
+    unit: taste
+    amount: to
+  - name: 4-6 tbsp thick, full-fat yoghurt
     unit: el
     amount: 4-6
-  - name: munt (fijngesneden)
-    unit: blaadjes
+  - name: mint (finely chopped)
+    unit: leaves
     amount: '8'
 side_image: ./images/auberginebootjes.webp
 
 ---
 
 
+- Preheat the oven to 190 °C.
+- Cut the aubergines in half lengthways.
+- Using a small, sharp knife, make deep cuts in the flesh, but do not pierce through the skin.
+- Per aubergine you will need to make about 6-10 cuts, 1-2 cm apart, depending on the size of your aubergines.
+- Mix the garlic and chili with 2 tbsp of the olive oil.
+- Hold an aubergine half in your hand and squeeze it gently to open the cuts slightly.
+- Spread some garlic-chili oil over it with a teaspoon, using the back of the teaspoon to work the mixture into the cuts. Repeat with the other halves.
+- Place the aubergines cut-side up in a roasting tin.
+- Sprinkle with salt and pepper and drizzle with a little extra olive oil - almost all of the aubergine flesh should be covered with oil.
 
-
-
-- Verwarm de oven voor op 190 °C . 
-- Snijd de aubergines in de lengte doormidden. 
-- Maak met een klein, scherp mesje diepe sneden in het vruchtvlees, maar prik hierbij niet door de schil heen. 
-- Per aubergine zul je ongeveer 6-10 sneden moeten maken, op 1-2 cm afstand van elkaar, afhankelijk van hoe groot je aubergines zijn.
-- Vermeng de knoflook en chili met 2 el van de olijfolie. 
-- Houd een auberginehelft in je hand en knijp er een beetje in om de sneden iets te openen. 
-- Verdeel er wat knoflook-chiliolie overheen met een theelepeltje, waarbij je de achterkant van de theelepel gebruikt om het mengsel in de sneden te krijgen. Herhaal met de andere helften.
-- Leg de aubergines met de snijkant naar boven in een braadslede. 
-- Besprenkel met zout en peper en verdeel er nog wat extra olijfolie overheen - bijna al het auberginevruchtvlees zou met olie bedekt moeten zijn. 
-
-- Zet 50 minuten in de oven, tot ze diep goudbruin en flink geslonken zijn.
-- Laat de aubergines wat afkoelen. 
-- Dien ze heet of warm op met yoghurt en munt en wat extra zout, of besmeerd met wat pesto.
+- Bake for 50 minutes until deeply golden brown and considerably shrunken.
+- Allow the aubergines to cool slightly.
+- Serve hot or warm with yoghurt and mint and a little extra salt, or spread with some pesto.

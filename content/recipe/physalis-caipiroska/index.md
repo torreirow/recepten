@@ -2,13 +2,13 @@
 title: Lime, physalis and elderflower caipiroska
 ref: physalis-caipiroska
 image: true
-time: 10
+time: 10 min
 category: drinks
 tags:
   - cold
   - fruit
   - vegetarian
-  - alcohol
+  - alcoholic
   - cocktail
 ingredients:
   - name: vodka

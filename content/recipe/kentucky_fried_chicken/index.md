@@ -2,62 +2,62 @@
 title: Kentucky Fried Chicken, Hannah edition
 ref: ""
 image: true
-category: sidedish
+category: side dish
 tags:
   - dinner
-time: 15m + 40m
-quantity: 4-8 servings 
+time: 55 min
+quantity: 4-8
 ingredients:
-  - name: Kipfilet
+  - name: Chicken breast
     unit: pcs
     amount: "4-6"
-  - name: Bloem
+  - name: Flour
     unit: g
     amount: "400-500"
-  - name: Crispy Chicken Kruiden zakje
+  - name: Crispy Chicken Spice sachet
     unit: pcs
     amount: "2"
-  - name: Karnemelk
+  - name: Buttermilk
     unit: l
     amount: "½"
-  - name: Frituurpan / pan met olie
+  - name: Deep fryer / pan with oil
     unit: pcs
     amount: "1"
-  - name: Vergiet
+  - name: Colander
     unit: pcs
     amount: "1"
-  - name: Keuken papier
+  - name: Kitchen paper
     unit: pcs
     amount: "1"
-  - name: Ovenschaal / vuurvaste schaal
+  - name: Oven dish / heatproof dish
     unit: pcs
     amount: "1"
-  - name: Citroensap
+  - name: Lemon juice
     unit: taste
     amount: "to"
 side_image: images/kentucky_fried_chicken.webp
 ---
 
-### Voorbereiding
-Voor een stevige "donkere" smaak, kies voor een stevige rode wijn.
-Voor een "zoetige" en "zachte" smaak, kies voor een fruitige wijn (fruitwijn?).
+### Preparation
+For a firm "dark" flavour, choose a full-bodied red wine.
+For a "sweet" and "mild" flavour, choose a fruity wine (fruit wine?).
 
 
-## Bereiding
-- Knip of snij het kipfilet in reepjes van ongeveer 2 cm breed.
-- Doe de kipstukjes in een schaal en giet er karnemelk over heen totdat de kip ondergedompeld is.
-- Zet de schaal in de koelkast, tenminste 30 minute, het liefste langer. Hierdoor wordt de kip malser
-- Meng in een ovenschaal de bloem en de crispy chicken kruiden door elkaar.
-- Verwarm de frituurpan, zonder mandje, of giet in een grote diepe pan zonnebloem olie zodat het diep genoeg is. Ongeveer 4-6 cm diep.
-- Als de olie warm is, prik.met een vork een reepje kip uit de karnemelk en haal het door de gekruide bloem.
-- Doe het dan nog een keer door de karnemelk en dan nog een keer door het bloem mengsel.
-- Leg het stukje kip in de olie en frituur het totdat het de kleur heeft van een lichte ontbijtkoek.
-- Haal het uit de frituur pan en laat de kip uitlekken in een vergiet met keukenpapier
-- Als het uitgelekt is leg je de kip in een andere ovenschaal en hou je het warm in de oven.
+## Method
+- Cut or slice the chicken breast into strips about 2 cm wide.
+- Place the chicken pieces in a dish and pour buttermilk over them until the chicken is submerged.
+- Put the dish in the fridge for at least 30 minutes, preferably longer. This makes the chicken more tender.
+- In an oven dish, mix the flour and the crispy chicken spices together.
+- Heat the deep fryer, without the basket, or pour sunflower oil into a large deep pan so it is deep enough. About 4-6 cm deep.
+- When the oil is hot, use a fork to pick a strip of chicken out of the buttermilk and coat it in the seasoned flour.
+- Dip it back into the buttermilk and then once more through the flour mixture.
+- Place the piece of chicken in the oil and deep-fry it until it has the colour of a light gingerbread.
+- Remove from the fryer and let the chicken drain in a colander lined with kitchen paper.
+- Once drained, place the chicken in another oven dish and keep warm in the oven.
 
-Herhaal de stappen 5- 8 totdat de kip op is.
+Repeat steps 5–8 until all the chicken is done.
 
-### Helpende suggesties
-Deze maaltijd is heel erg lekker samen met boontjes en aardappel partjes.
-Een frisse salade erbij is ook erg lekker.
-Geef de suggestie aan de gasten om wat citroensap over de kip te sprenkelen alvorens te eten.
+### Helpful suggestions
+This meal is delicious served with green beans and potato wedges.
+A fresh salad on the side is also very nice.
+Suggest to guests that they sprinkle a little lemon juice over the chicken before eating.

@@ -5,56 +5,54 @@ image: true
 category: dessert
 tags:
   - dessert
-  - Portuguese
+  - portuguese
   - sweet
-  - Testing
-time: 45 mins
+time: 45 min
 quantity: 6
 ingredients:
   - name: vermicelli
     amount: 200
     unit: g
-  - name: melk
+  - name: milk
     amount: 1
     unit: l
-  - name: suiker
+  - name: sugar
     amount: 150
     unit: g
-  - name: citroenschil
+  - name: lemon peel
     amount: 1
     unit: strip
-  - name: kaneelstokje
+  - name: cinnamon stick
     amount: 1
     unit: pcs
-  - name: eidooiers
+  - name: egg yolks
     amount: 4
     unit: pcs
-  - name: zout
+  - name: salt
     amount: 1
     unit: pinch
-  - name: gemalen kaneel, om te garneren
+  - name: ground cinnamon, to garnish
     amount: 1
     unit: sprinkle
 
 side_image: ./images/aletria.webp
 ---
 ### Step 1
-- Breng de melk in een pan aan de kook met het kaneelstokje, de citroenschil en een snufje zout. Laat de smaken zo’n 5 minuten intrekken.
+- Bring the milk to a boil in a pan with the cinnamon stick, lemon peel and a pinch of salt. Allow the flavours to infuse for about 5 minutes.
 
 ### Step 2
-- Voeg de vermicelli toe aan de melk en laat deze zachtjes koken, ongeveer 10 minuten of tot de vermicelli gaar is. Roer regelmatig om aanbranden te voorkomen.
+- Add the vermicelli to the milk and let it simmer gently for about 10 minutes or until the vermicelli is cooked. Stir regularly to prevent burning.
 
 ### Step 3
-- Verwijder de citroenschil en het kaneelstokje uit de pan. Voeg de suiker toe en roer goed door.
+- Remove the lemon peel and cinnamon stick from the pan. Add the sugar and stir well.
 
 ### Step 4
-- Klop de eidooiers los in een aparte kom. Voeg een kleine hoeveelheid warme melk aan de eidooiers toe en roer goed, om te voorkomen dat de eidooiers stollen.
+- Beat the egg yolks in a separate bowl. Add a small amount of warm milk to the egg yolks and stir well, to prevent the egg yolks from curdling.
 
 ### Step 5
-- Giet het eimengsel langzaam terug in de pan en roer goed door tot het mengsel licht begint in te dikken. Let op: het mag niet koken.
+- Slowly pour the egg mixture back into the pan and stir well until the mixture begins to thicken slightly. Note: it must not boil.
 
 ### Step 6
-- Giet de aletria in een serveerschaal of in kleine schaaltjes. Laat afkoelen en bestrooi royaal met gemalen kaneel.
+- Pour the aletria into a serving dish or into small bowls. Leave to cool and sprinkle generously with ground cinnamon.
 
-Aletria wordt traditioneel koud geserveerd en is vooral populair tijdens de kerstperiode.
-
+Aletria is traditionally served cold and is especially popular during the Christmas period.

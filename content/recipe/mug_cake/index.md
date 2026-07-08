@@ -1,54 +1,54 @@
 ---
-title: Chocolade Mug Cake
+title: Chocolate Mug Cake
 ref: "chocolade_mug_cake"
 image: true
 category: dessert
 tags:
-  - zoet
-  - chocolade
-time: 5 mins
-quantity: 1 
+  - sweet
+  - chocolate
+time: 5 min
+quantity: 1
 ingredients:
-  - name: Zelfrijzend bakmeel (versie 1)
+  - name: Self-raising flour (version 1)
     amount: 4
     unit: tbsp
-  - name: Patentbloem (versie 2)
+  - name: Plain flour (version 2)
     amount: 4
     unit: tbsp
-  - name: Baking soda (versie 2)
+  - name: Baking soda (version 2)
     amount: ½
     unit: tsp
-  - name: Suiker
+  - name: Sugar
     amount: 3
     unit: tbsp
-  - name: Cacao poeder
+  - name: Cocoa powder
     amount: 2
     unit: tbsp
-  - name: Melk
+  - name: Milk
     amount: 50 / 3
     unit: ml / tbsp
-  - name: Olie (zonnebloem)
+  - name: Oil (sunflower)
     amount: 3
     unit: tbsp
 side_image: ./images/chocolade-mug-cake.webp
 ---
 
-### **Voorbereiding**
-- Als je zelfrijzend bakmeel hebt, kies dan de ingredienten voor **versie 1**
-- Als je geen zelfrijzend bakmeel hebt, kies dan de ingredienten voor **versie 2**
+### **Preparation**
+- If you have self-raising flour, choose the ingredients for **version 1**
+- If you do not have self-raising flour, choose the ingredients for **version 2**
 
-### **Bereiding**
-- Doe alle ingrediënten in je mok en roer ze goed door elkaar. 
-  Als je het lastig vindt om ook de bodem goed mee te roeren, meng dan alles eerst in een apart schaaltje en giet het daarna in de mok.
+### **Method**
+- Put all the ingredients in your mug and stir them well together. 
+  If you find it difficult to stir the bottom properly, mix everything first in a separate small bowl and then pour it into the mug.
 
-- Zet de mok 140 seconden (2 minuten en 20 seconden) in de magnetron op 800 Watt. 
-  Houd er rekening mee dat de tijd per magnetron kan verschillen.
+- Put the mug in the microwave for 140 seconds (2 minutes and 20 seconds) at 800 Watt. 
+  Bear in mind that the time may vary per microwave.
 
-- Controleer de gaarheid door met een prikker in de cake te prikken. 
-  Als de prikker er droog en schoon uitkomt, is de cake gaar.
+- Check whether it is done by inserting a skewer into the cake. 
+  If the skewer comes out dry and clean, the cake is done.
 
-- Haal je mok met een ovenwant uit de magnetron – hij is heet! 
+- Remove your mug from the microwave using an oven glove – it is hot! 
 
-- ⚠️ Haal je mok met een ovenwant uit de magnetron – het schaaltje is heet! 
+- ⚠️ Remove your mug from the microwave using an oven glove – the dish is hot! 
 
-    ❗ Pas op dat je je mond niet verbrandt.
+    ❗ Be careful not to burn your mouth.

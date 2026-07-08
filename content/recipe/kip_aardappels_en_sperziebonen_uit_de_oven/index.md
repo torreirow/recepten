@@ -1,54 +1,52 @@
 ---
-title: Kip Aardappels Sperziebonen Schotel
+title: Chicken Potato Green Bean Bake
 ref: "kip_aardappels_sperziebonen_schotel"
 image: true
 category: dinner
 tags:
   - dinner
   - savoury
-  - Testing
-time: 30 mins
+time: 30 min
 quantity: 5
 ingredients:
 
-  - name: kipfilet
+  - name: chicken breast
     amount: 750
     unit: g
-  - name: aardappels
+  - name: potatoes
     amount: 7.5-10
     unit: pcs
-  - name: sperziebonen
+  - name: green beans
     amount: 750-1000
     unit: g
-  - name: teen knoflook
+  - name: garlic clove
     amount: 2.5
     unit: pcs
-  - name: grove mosterd
+  - name: wholegrain mustard
     amount: 5
     unit: tsp
-  - name: honing
+  - name: honey
     amount: 7.5
     unit: tbsp
   - name: water
     amount: 5
     unit: tbsp
-  - name: zout en peper
+  - name: salt and pepper
     amount: to taste
     unit: none
 side_image: images/kip_aardappels_en_sperziebonen_uit_de_oven.webp
 ---
 ### Step 1
-- Verwarm de oven voor op 180 graden.
-- Snij de kipfilet in stukjes en schil de aardappels, snij ze in kleine blokjes. Bestrooi met wat zout en peper.
-- Maak de sperziebonen schoon en kook de sperziebonen en aardappeltjes 5 minuten voor in een grote pan met water.
+- Preheat the oven to 180 degrees.
+- Cut the chicken breast into pieces and peel the potatoes, cut them into small cubes. Season with salt and pepper.
+- Clean the green beans and par-boil the green beans and potatoes for 5 minutes in a large pan of water.
 
 ### Step 2
-- Verhit wat olie in een ovenvaste pan.
-- Doe de kip in de pan en bak kort aan, totdat het een beetje krokant is.
-- Pers de knoflook uit en voeg dit toe bij de kip. Bak een minuutje mee.
-- Voeg de honing, het water, de aardappels, sperziebonen en de mosterd toe. Roer goed door de kip.
+- Heat a little oil in an oven-safe pan.
+- Add the chicken to the pan and fry briefly until slightly crispy.
+- Press the garlic and add it to the chicken. Fry for a minute.
+- Add the honey, water, potatoes, green beans and mustard. Stir well through the chicken.
 
 ### Step 3
-- Zet de ovenbestendige pan in de oven. Als je geen ovenbestendige pan hebt, schep alles in een ovenschaal.
-- Na 30 minuten is het eenpansgerecht klaar en is alles gaar.
-
+- Place the oven-safe pan in the oven. If you don't have an oven-safe pan, transfer everything to an oven dish.
+- After 30 minutes the one-pan dish is ready and everything is cooked through.

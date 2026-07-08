@@ -6,58 +6,58 @@ category: dinner
 tags:
   - dinner
   - meat
-time: 45 mins
+time: 45 min
 quantity: 2
 ingredients:
 
-  - name: bieflapjes (of kalfsvlees)
+  - name: beef steaks (or veal)
     amount: 2
     unit: pcs
-  - name: rijst
+  - name: rice
     amount: 1
     unit: cup
-  - name: aardappels
+  - name: potatoes
     amount: 400
     unit: g
-  - name: eieren
+  - name: eggs
     amount: 2
     unit: pcs
-  - name: bouillonblokje
+  - name: stock cube
     amount: 1
     unit: pcs
   - name: water
     amount: 2
     unit: cups
-  - name: boter
+  - name: butter
     amount: to taste
     unit: none
-  - name: witte wijn
+  - name: white wine
     amount: a splash
     unit: none
-  - name: knoflook
+  - name: garlic
     amount: 2
     unit: cloves
-  - name: laurierblaadjes
+  - name: bay leaves
     amount: 2
     unit: pcs
-  - name: olijfolie
+  - name: olive oil
     amount: to taste
     unit: none
-  - name: mosterd
+  - name: mustard
     amount: 1
     unit: tbsp
-  - name: zout & peper
+  - name: salt & pepper
     amount: to taste
     unit: none
-  - name: olie om te frituren
+  - name: oil for frying
     amount: to taste
     unit: none
 side_image: ./images/portugees_biefstuk_rijst_frietjes_ei.webp
 ---
-### Bereiding
-- Sla de bieflapjes goed plat en breng op smaak met zout, peper, laurierblaadjes, en een in plakjes gesneden teen knoflook.
-- Verwarm een pan met een scheut olijfolie en een geperst teentje knoflook. Voeg de rijst toe en roer kort door. Doe het bouillonblokje en twee kopjes water erbij en laat sudderen tot het water verdampt is en de rijst gaar is.
-- Schil de aardappels en snijd ze in frietjes. Frituur de frietjes goudbruin en laat uitlekken op keukenpapier.
-- Verhit een koekenpan met boter en olie, bak het vlees aan beide kanten gaar. Blus de pan af met een scheut witte wijn, voeg een lepel mosterd toe en roer goed door. Laat het kort inkoken en zet het vuur uit.
-- Bak de eieren in een beetje boter.
-- Serveer het vlees in het midden van het bord, giet de saus erover en leg een gebakken ei bovenop. Serveer de rijst aan één kant van het bord en de frietjes aan de andere kant. Bom apetite!
+### Preparation
+- Pound the steaks flat and season with salt, pepper, bay leaves and a sliced clove of garlic.
+- Heat a pan with a splash of olive oil and a crushed clove of garlic. Add the rice and stir briefly. Add the stock cube and two cups of water and simmer until the water has evaporated and the rice is cooked.
+- Peel the potatoes and cut them into chips. Deep-fry the chips until golden brown and drain on kitchen paper.
+- Heat a frying pan with butter and oil, cook the meat on both sides. Deglaze the pan with a splash of white wine, add a spoonful of mustard and stir well. Let it reduce briefly and turn off the heat.
+- Fry the eggs in a little butter.
+- Serve the meat in the centre of the plate, pour the sauce over it and place a fried egg on top. Serve the rice on one side of the plate and the chips on the other. Bom apetite!

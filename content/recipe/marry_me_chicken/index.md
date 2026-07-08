@@ -4,85 +4,84 @@ ref: "kipfilet_wraps_met_pesto_en_mozzarella"
 image: true
 category: main
 tags:
-  - lowcarb
+  - low carb
   - wraps
-  - kip
+  - chicken
   - pesto
   - mozzarella
 time: 
 quantity: 2
 ingredients:
-  - name: kleine ui
+  - name: small onion
     amount: ½
-  - name: knoflook
+  - name: garlic
     amount: 1
-    note: "klein teentje"
-  - name: olijfolie
+    note: "small clove"
+  - name: olive oil
     amount: 1
     unit: el
-  - name: kipfilet
+  - name: chicken breast
     amount: 200
     unit: g
-    note: "in blokjes"
-  - name: zongedroogde tomaten
+    note: "cut into cubes"
+  - name: sun-dried tomatoes
     amount: 30
     unit: g
-  - name: verse tijm
+  - name: fresh thyme
     amount: 1
     unit: tl
-    note: "van 2 takjes"
-  - name: gedroogde oregano
+    note: "from 2 sprigs"
+  - name: dried oregano
     amount: ½
     unit: tl
-  - name: rode pesto
+  - name: red pesto
     amount: 15
     unit: g
-  - name: zout
-    amount: naar smaak
-  - name: peper
-    amount: naar smaak
+  - name: salt
+    amount: to taste
+  - name: pepper
+    amount: to taste
   - name: crème fraîche
     amount: 50
     unit: g
   - name: mozzarella
     amount: 40
     unit: g
-    note: "geraspt + extra als topping"
-  - name: parmezaanse kaas
+    note: "grated + extra as topping"
+  - name: Parmesan cheese
     amount: 25
     unit: g
-    note: "geraspt"
+    note: "grated"
   - name: Lowcarbchef keto wraps
     amount: 2
-  - name: verse basilicum
-    amount: naar smaak
-    note: "optioneel"
-  - name: rucola slamelange
+  - name: fresh basil
+    amount: to taste
+    note: "optional"
+  - name: rocket salad mix
     amount: 75
     unit: g
-  - name: komkommer
+  - name: cucumber
     amount: ¼
-    note: "gesneden"
-  - name: cherrytomaten
+    note: "sliced"
+  - name: cherry tomatoes
     amount: 50
     unit: g
-  - name: olijfolie
+  - name: olive oil
     amount: 2
     unit: el
-  - name: citroensap
+  - name: lemon juice
     amount: 1
     unit: tl
 
 side_image: ./images/marry_me_chicken.webp
 ---
-### Bereiding
-1. Snijd de ui fijn en pers het teentje knoflook. Verwarm een eetlepel olijfolie in een koekenpan en fruit hierin de ui en knoflook.
-2. Kruid de kipfilet met zout en peper en voeg toe aan de pan. Bak de kipblokjes goudbruin en gaar.
-3. Voeg de zongedroogde tomaten toe en daarna ook de tijm, oregano en rode pesto. Bak dit kort mee. Proef de kip en breng indien nodig op smaak met extra zout en peper.
-4. Voeg de gebakken kip, tomaat en kruiden toe aan een kom en roer de crème fraîche, mozzarella en parmezaanse kaas erdoor.
-5. Smeer nu een kant van een wrap in met een beetje van de saus (dit maakt de wraps extra krokant en smaakvol aan de buitenkant).
-6. Zet het vuur lager en leg de wrap met de ‘natte’ kant in de pan. Verdeel over de linkerhelft wat kip met saus en extra geraspte kaas. Vouw de rechterhelft over de linkerhelft en bak even, draai daarna om, en bak totdat beide kanten goudbruin zijn.
-7. Herhaal deze stappen met de andere wrap.
-8. Meng in een slakom de slamelange, gesneden komkommer, en cherrytomaten. Besprenkel met olijfolie en citroen.
-9. Serveer een gevulde wrap met de helft van de frisse salade en garneer eventueel met wat basilicum. Eet smakelijk!
-
+### Method
+1. Finely chop the onion and press the garlic clove. Heat a tablespoon of olive oil in a frying pan and sauté the onion and garlic.
+2. Season the chicken breast with salt and pepper and add to the pan. Fry the chicken cubes until golden brown and cooked through.
+3. Add the sun-dried tomatoes followed by the thyme, oregano and red pesto. Briefly fry together. Taste the chicken and season with extra salt and pepper if needed.
+4. Add the fried chicken, tomato and herbs to a bowl and stir in the crème fraîche, mozzarella and Parmesan cheese.
+5. Spread one side of a wrap with a little of the sauce (this makes the wraps extra crispy and flavourful on the outside).
+6. Turn down the heat and place the wrap with the 'wet' side in the pan. Spread some chicken with sauce and extra grated cheese over the left half. Fold the right half over the left half and fry briefly, then flip over and fry until both sides are golden brown.
+7. Repeat these steps with the other wrap.
+8. In a salad bowl mix the salad leaves, sliced cucumber, and cherry tomatoes. Drizzle with olive oil and lemon juice.
+9. Serve a filled wrap with half of the fresh salad and garnish with a little basil if desired. Enjoy your meal!

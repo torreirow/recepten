@@ -6,7 +6,7 @@ category: dinner
 tags:
   - dinner
   - savoury
-time: 20 mins
+time: 20 min
 quantity: 2
 ingredients:
 

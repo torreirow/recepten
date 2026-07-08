@@ -2,71 +2,71 @@
 title: Cheeseburger bowl
 ref: cheeseburger_bowl
 image: true
-category: Dinner
+category: dinner
 tags:
-  - Bowl
-  - Rundvlees
-  - Snel
-  - Salade
-time: 10m prep, 15m cooking
-quantity: 4 people
+  - bowl
+  - beef
+  - quick
+  - salad
+time: 25 min
+quantity: 4
 ingredients:
-  - name: Rundergehakt
+  - name: Ground beef
     unit: g
     amount: "600"
-  - name: Ui
-    unit: st
+  - name: Onion
+    unit: pcs
     amount: "2"
-  - name: Komkommer
-    unit: st
+  - name: Cucumber
+    unit: pcs
     amount: "1"
-  - name: Tomaat
-    unit: st
+  - name: Tomato
+    unit: pcs
     amount: "2"
-  - name: Cheddar kaas
+  - name: Cheddar cheese
     unit: g
     amount: "200"
-  - name: Augurk
+  - name: Gherkin
     unit: g
     amount: "100"
-  - name: Sla
+  - name: Lettuce
     unit: g
     amount: "200"
-  - name: Paprikapoeder
-    unit: tl
+  - name: Paprika powder
+    unit: tsp
     amount: "3"
-  - name: Tijm
-    unit: tl
+  - name: Thyme
+    unit: tsp
     amount: "2"
-  - name: Mayonaise
-    unit: el
+  - name: Mayonnaise
+    unit: tbsp
     amount: "8"
   - name: Ketchup
-    unit: el
+    unit: tbsp
     amount: "4"
-  - name: Mosterd
-    unit: tl
+  - name: Mustard
+    unit: tsp
     amount: "2"
-  - name: Azijn
-    unit: tl
+  - name: Vinegar
+    unit: tsp
     amount: "2"
-  - name: Knoflookpoeder
-    unit: tl
+  - name: Garlic powder
+    unit: tsp
     amount: "1"
-  - name: Zout
-    unit: tl
+  - name: Salt
+    unit: tsp
     amount: "½"
-  - name: Peper
-    unit: tl
+  - name: Pepper
+    unit: tsp
     amount: "¼"
 side_image: ./images/cheeseburger_bowl.webp
 ---
-  - Snipper de ui en snijd de komkommer, tomaat en augurken in stukjes.
-  - Verhit een scheutje olie in een pan en bak het rundergehakt rul.
-  - Voeg paprikapoeder, tijm, zout en peper toe en meng goed door.
-  - Voeg de ui toe en bak mee tot deze glazig is.
-  - Meng in een kom de mayonaise, ketchup, mosterd, azijn, paprikapoeder en knoflookpoeder tot een saus.
-  - Verdeel de sla over kommen.
-  - Schep het warme gehaktmengsel erop.
-  - Verdeel de komkommer, tomaat, augurken en geraspte kaas over de bowls.
-  - Maak af met de saus en serveer direct.
+  - Finely chop the onion and dice the cucumber, tomato and gherkins.
+  - Heat a splash of oil in a pan and fry the ground beef until crumbly.
+  - Add paprika powder, thyme, salt and pepper and mix well.
+  - Add the onion and fry until translucent.
+  - In a bowl, mix the mayonnaise, ketchup, mustard, vinegar, paprika powder and garlic powder into a sauce.
+  - Divide the lettuce over bowls.
+  - Spoon the warm beef mixture on top.
+  - Divide the cucumber, tomato, gherkins and grated cheese over the bowls.
+  - Finish with the sauce and serve immediately.

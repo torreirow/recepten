@@ -1,120 +1,120 @@
 ---
-title: Kipcurry Naanbrood-pizza
+title: Chicken Curry Naan Pizza
 ref: ''
 image: false
 category: dinner
 tags:
   - dinner
-time: 20m
-quantity: '4'
+time: 20 min
+quantity: 4
 ingredients:
-  - name: ' naanbrood'
-    unit: stuks
+  - name: ' naan bread'
+    unit: pieces
     amount: '4'
-  - name: zonnebloemolie
+  - name: sunflower oil
     unit: tbsp
     amount: '3'
-  - name: kipfilet
+  - name: chicken breast
     unit: gr
     amount: '300'
-  - name: Knoflook
-    unit: teen / tsp
+  - name: Garlic
+    unit: clove / tsp
     amount: 2 / 1/4e tsp
-  - name: currypasta
+  - name: curry paste
     unit: tbsp
     amount: '4'
-  - name: kokosmel
+  - name: coconut milk
     unit: ml
     amount: '250'
-  - name: zout/peper
-    unit: smaak
-    amount: naar
-  - name: rode ui
-    unit: stuks
+  - name: salt/pepper
+    unit: taste
+    amount: to
+  - name: red onion
+    unit: pieces
     amount: '1'
-  - name: paprika groen
-    unit: stuks
+  - name: green bell pepper
+    unit: pieces
     amount: '1'
-  - name: paprika geel
-    unit: stuks
+  - name: yellow bell pepper
+    unit: pieces
     amount: '1'
-  - name: kikkererwten
-    unit: blik
+  - name: chickpeas
+    unit: can
     amount: '1'
-  - name: lente ui
-    unit: stuks
+  - name: spring onion
+    unit: pieces
     amount: '2'
-  - name: cottage kaas
+  - name: cottage cheese
     unit: gr
     amount: '125'
-  - name: koriander
-    unit: takjes / tsp
+  - name: coriander
+    unit: sprigs / tsp
     amount: 4 / 2
-  - name: '---- Naanbrood:'
+  - name: '---- Naan bread:'
     unit: ''
     amount: ''
   - name: yoghurt
     unit: gr
     amount: '200'
-  - name: olijfolie
+  - name: olive oil
     unit: tbsp
     amount: '1'
-  - name: peterselie
+  - name: parsley
     unit: tbsp
     amount: '1'
-  - name: knoflook
-    unit: teentje (fijngehakt)
+  - name: garlic
+    unit: clove (finely chopped)
     amount: '1'
-  - name: zout
+  - name: salt
     unit: tsp
     amount: '1'
-  - name: bakmeel zelfrijzend
+  - name: self-raising flour
     unit: gr
     amount: '270'
 side_image: ./images/kipcurry_naanpizza.webp
 
 ---
 
-Tip: Wil je zelf naanbrood maken? Begin dan met het naanbrood. De bereiding vind je onderaan de [pagina](#Naanbrood)
+Tip: Want to make your own naan bread? Start with the naan bread first. The instructions can be found at the bottom of the [page](#Naanbrood)
 
-### Voorbereiding
+### Preparation
 
-- Snijd de kipfilet in stukjes
-- Maak een marinade van kwark en melk (of alleen karnemelk) en voeg indiaase kruiden toe, bijvoorbeeld tandoori en kurkuma
-- Meng de stukjes kipfilet door de marinade en laat tenmiste 30 minuten staan.
+- Cut the chicken breast into pieces
+- Make a marinade of quark and milk (or just buttermilk) and add Indian spices, for example tandoori and turmeric
+- Mix the chicken pieces through the marinade and leave for at least 30 minutes.
 
-__Voordat je de kip gaat bakken__
+__Before frying the chicken__
 
-- Haal de kipfilet uit de marinade en gooi de overtollig mariande weg. De kip niet te veel laten uitlekken.
-- Voeg een eetlepel bloem toe en mix het goed door elkaar zodat alle stukjes voorzien zijn van bloem aan de buitenkant.
+- Remove the chicken from the marinade and discard the excess marinade. Do not drain the chicken too much.
+- Add a tablespoon of flour and mix well so that all pieces are coated with flour on the outside.
 
 
-### Kip Curry 
+### Chicken Curry 
 
-- Verwarm de oven voor op 200 graden Celsius.
+- Preheat the oven to 200 degrees Celsius.
 
-- Snijd de ui en paprika naar eigen smaak, in ringen of stukjes.
-- Laat de kikkererwten uitlekken in een zeef.
-- Snijd de lente-ui in kleine ringetjes.
+- Cut the onion and bell pepper to your liking, into rings or pieces.
+- Drain the chickpeas in a sieve.
+- Cut the spring onion into small rings.
 
-- Verwarm een koekenpan op middelhoog vuur met 2 el zonnebloemolie.
-- Voeg de gesneden kipfilet toe en bak tot ze goudbruin zijn aan de buitenkant.
-- Voeg de knoflook en currypasta toe en roer goed door.
-- Voeg de kokosmelk toe en laat sudderen tot de kip bijna gaar is.
-- Breng op smaak met zout.
+- Heat a frying pan over medium heat with 2 tbsp sunflower oil.
+- Add the sliced chicken breast and fry until golden brown on the outside.
+- Add the garlic and curry paste and stir well.
+- Add the coconut milk and let simmer until the chicken is almost cooked through.
+- Season with salt.
 
-- Verdeel de kipcurry over de naanbroden.
-- Verspreid de rode ui, paprika, kikkererwten en lente-ui over de naanbroden.
-- Bak de naanbrood-pizza's in de voorverwarmde oven gedurende 10-12 minuten of tot ze knapperig zijn.
+- Spread the chicken curry over the naan breads.
+- Distribute the red onion, bell pepper, chickpeas and spring onion over the naan breads.
+- Bake the naan pizzas in the preheated oven for 10-12 minutes or until crispy.
 
-Serveer de naanbrood-pizza's warm met cottage cheese en verse koriander.
+Serve the naan pizzas warm with cottage cheese and fresh coriander.
 
-Lekker met een salade van cherrytomaten.
+Delicious with a cherry tomato salad.
 
-### Naanbrood
+### Naan bread
 
-- Meng de yoghurt, bakmeel, olie, zout, peterselie en knoflook in een kom tot een deeg.
-- Kneed het deeg op een met bloem bestoven oppervlak gedurende 5-7 minuten, tot het zacht is.
-- Laat het deeg rusten onder een vochtige doek gedurende 1 uur.
-- Verdeel het deeg in kleine ballen en rol ze uit tot ovale vormen.
-- Verhit een pan op middelhoog vuur en bak de naanbroden aan beide zijden tot ze lichtbruin zijn.
+- Mix the yoghurt, self-raising flour, oil, salt, parsley and garlic in a bowl until a dough forms.
+- Knead the dough on a floured surface for 5-7 minutes, until soft.
+- Let the dough rest under a damp cloth for 1 hour.
+- Divide the dough into small balls and roll them out into oval shapes.
+- Heat a pan over medium heat and bake the naan breads on both sides until lightly browned.

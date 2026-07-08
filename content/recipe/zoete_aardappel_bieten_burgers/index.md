@@ -1,52 +1,51 @@
 ---
-title: Rode Bieten & Zoete Aardappel Burgers
+title: Beetroot & Sweet Potato Burgers
 ref: "rode_bieten_zoete_aardappel_burgers"
 image: true
 category: main
 tags:
-  - vegetarisch
+  - vegetarian
   - burgers
-  - bieten
-  - zoete_aardappel
-time: 45 mins
+  - beetroot
+  - sweet potato
+time: 45 min
 quantity: 4
 ingredients:
-  - name: Ei
+  - name: Egg
     amount: 2
-    unit: stuks
-  - name: Havermout
+    unit: pieces
+  - name: Oatmeal
     amount: 100
     unit: g
-  - name: Italiaanse kruiden
+  - name: Italian herbs
     amount: 1
-    unit: tl
-  - name: Knoflook
+    unit: tsp
+  - name: Garlic
     amount: 1
-    unit: teen
-  - name: Peper (zwart)
-    amount: naar smaak
-  - name: Rode biet
+    unit: clove
+  - name: Pepper (black)
+    amount: to taste
+  - name: Beetroot
     amount: 200
     unit: g
-    note: "rauw"
-  - name: Roomboter
+    note: "raw"
+  - name: Butter
     amount: 1
-    unit: klontje
-  - name: Ui (rode)
+    unit: knob
+  - name: Onion (red)
     amount: 1
-  - name: Zoete aardappel/bataat
+  - name: Sweet potato
     amount: 200
     unit: g
 
 side_image: ./images/zoete_aardappel_bieten_burgers.webp
 ---
-### Bereiding
-1. Schil de biet en de zoete aardappel en rasp ze fijn.
-2. Snipper de rode ui en pers de knoflook uit met behulp van een knoflookpers.
-3. Meng de biet, zoete aardappel, ui, knoflook, havermout, eieren en Italiaanse kruiden. Breng op smaak met peper en zout.
-4. Laat het mengsel ongeveer 30 minuten staan zodat de havermout het vocht kan opnemen.
-5. Smelt de boter op laag vuur in een koekenpan en vorm van het mengsel kleine ronde burgertjes.
-6. Bak de burgertjes op laag vuur gedurende 4 minuten per kant, totdat ze goudbruin en stevig zijn.
+### Preparation
+1. Peel the beetroot and sweet potato and grate them finely.
+2. Dice the red onion and press the garlic through a garlic press.
+3. Mix the beetroot, sweet potato, onion, garlic, oatmeal, eggs and Italian herbs. Season with salt and pepper.
+4. Leave the mixture to rest for about 30 minutes so the oatmeal can absorb the moisture.
+5. Melt the butter over a low heat in a frying pan and shape the mixture into small round patties.
+6. Fry the patties over a low heat for 4 minutes per side, until golden brown and firm.
 
-Serveer direct en geniet van deze heerlijke vegetarische burgers!
-
+Serve immediately and enjoy these delicious vegetarian burgers!

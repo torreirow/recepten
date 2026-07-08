@@ -2,107 +2,107 @@
 title: Lasagne Bolognese
 ref: ""
 image: true
-category: sidedish
+category: side dish
 tags:
   - dinner
-time: 45m + 45m
+time: 90 min
 quantity: 4
 ingredients:
-  - name: Ui
+  - name: Onion
     unit: pcs
     amount: "1"
-  - name: Knoflook
-    unit: teentjes
+  - name: Garlic
+    unit: cloves
     amount: "3"
-  - name: Rundergehakt
+  - name: Beef mince
     unit: g
     amount: "500"
-  - name: Italiaanse kruiden (basilicum, oregano, majoraan, peterselie, paprikapoeder)
+  - name: Italian herbs (basil, oregano, marjoram, parsley, paprika powder)
     unit: taste
     amount: "to"
-  - name: Laurier
-    unit: blad / tsp
+  - name: Bay leaf
+    unit: leaf / tsp
     amount: "1 / ¼"
-  - name: Tomatenpuree (klein blikje)
+  - name: Tomato paste (small can)
     unit: pcs
     amount: "3"
-  - name: Gepelde tomaten
-    unit: blik
+  - name: Peeled tomatoes
+    unit: can
     amount: "1"
-  - name: Gezeefde tomaten
-    unit: pak
+  - name: Sieved tomatoes
+    unit: pack
     amount: "1"
-  - name: Lasagne bladen voorgekookt
-    unit: pakje
+  - name: Pre-cooked lasagne sheets
+    unit: packet
     amount: "1"
-  - name: Olijfolie
+  - name: Olive oil
     unit: need
     amount: "to"
-  - name: Mozarella
-    unit: bolletjes
+  - name: Mozzarella
+    unit: balls
     amount: "2"
-  - name: Boter
+  - name: Butter
     unit: g
     amount: "50"
-  - name: Bloem
+  - name: Flour
     unit: g
     amount: "50"
-  - name: Melk (koud)
+  - name: Milk (cold)
     unit: ml
     amount: "500"
-  - name: Geraspte kaas
+  - name: Grated cheese
     unit: g
     amount: "50"
-  - name: Witte Wijn Azijn
-    unit: scheut
+  - name: White wine vinegar
+    unit: splash
     amount: "1"
-  - name: "Peper"
+  - name: "Pepper"
     unit: taste
     amount: "to"
-  - name: "Zout"
+  - name: "Salt"
     unit: taste
     amount: "to"
-  - name: "Suiker"
+  - name: "Sugar"
     unit: taste
     amount: "to"
 side_image: images/lasagna_bolognese.webp
 ---
 
-### Vooraf
-Traditionele lasagne bolognese volgens oud Italiaans recept. Bolognesesaus komt van oorsprong uit de plaats Bologna. Naast de bolognesesaus hoort er in een traditionele lasagne bolognese natuurlijk ook de bechamelsaus.
+### Introduction
+Traditional lasagne bolognese based on an old Italian recipe. Bolognese sauce originates from the city of Bologna. In addition to the bolognese sauce, a traditional lasagne bolognese of course also includes béchamel sauce.
 
-## Bereiding Lasagne saus
+## Preparing the lasagne sauce
 
-- Snipper de ui en de knoflook. 
-- Zet een grote koekenpan op het vuur met drie eetlepels olijfolie erin.
-- Fruit de ui in de olijfolie en voeg wanneer de ui al goudgeel begint te worden, de knoflook toe.
-- Neem vervolgens een andere kleine braadpan en zet deze op hoog vuur. Voeg alle tomaten ingrediënten toe en blijf continu roeren, zodat het niet aanbrand.
-- Wanneer het tomatenmengsel geen zurige geur meer heeft kun je het mengsel toevoegen aan de ui en knoflook.
-- Voeg het gehakt toe aan het mengsel. Rul het gehakt wat. Het gehakt moet niet te fijn gemaakt worden
-- Voeg hierbij Italiaanse kruiden, peper en zout naar eigen wens en smaak toe.
-- Voeg het laurierblaadje toe.
-- Naar eigen wens kan er nog wat suiker toegevoegd worden. Eventueel nog wat Italiaanse kruiden, zout en peper.
-- Laat dit geheel vervolgens circa 30 á 45 minuten sudderen onder af en toe roeren. Zorg hierbij dat het vuur laag staat en de deksel op de pan ligt.
-- Verwarm ondertussen de oven voor op 180 graden Celsius.
+- Finely chop the onion and garlic. 
+- Put a large frying pan on the heat with three tablespoons of olive oil.
+- Sauté the onion in the olive oil and when the onion starts to turn golden, add the garlic.
+- Then take a separate small saucepan and put it on high heat. Add all the tomato ingredients and keep stirring continuously so it doesn't burn.
+- When the tomato mixture no longer has an acidic smell you can add it to the onion and garlic.
+- Add the mince to the mixture. Break up the mince a little. The mince should not be made too fine.
+- Add Italian herbs, pepper and salt to your own preference and taste.
+- Add the bay leaf.
+- If desired, a little sugar can be added. If needed, a bit more Italian herbs, salt and pepper.
+- Allow the whole thing to simmer for about 30 to 45 minutes, stirring occasionally. Make sure the heat is low and the lid is on the pan.
+- Meanwhile preheat the oven to 180 degrees Celsius.
 
-Ondertussen kun je de Bechamel saus maken
+In the meantime you can make the béchamel sauce.
 
-## Bereiding Bechamel saus
-- Smelt boter in een pannetje, zorg er hierbij voor dat de boter niet bruin word. 
-- Roer er de bloem doorheen. Er ontstaat een klonterig geheel (als deeg).
-- Blijf roeren met een garde en voeg dan beetje bij beetje de koude melk. Er ontstaat weer een dikkere massa, dan kun je weer wat melk erbij doen.
-- Voeg halverwege de scheut witte-wijn-azijn toe.
-- Breng dit geheel aan de kook en blijf goed roeren tot er een dikke saus ontstaat.
-- Voeg dan naar eigen wens nog peper en zout toe.
+## Preparing the béchamel sauce
+- Melt butter in a small saucepan, making sure the butter does not brown. 
+- Stir in the flour. A lumpy mixture (like dough) will form.
+- Keep stirring with a whisk and then gradually add the cold milk. A thicker mass will form again, then you can add a little more milk.
+- Halfway through, add the splash of white wine vinegar.
+- Bring the whole thing to the boil and keep stirring well until a thick sauce forms.
+- Then add pepper and salt to taste.
 
-## Bereiding Lasagne
-- Snijd de bolletjes mozzarella alvast in plakjes.
-- Neem de ovenschaal en vet deze in met boter of olijfolie.
-- Leg wat lasagne saus op de bodem, zorg dat de gehele bodem bedekt is.
-- Leg een laag lasagnevellen op de laag saus.
-- Vervolgens één laag bechamelsaus, dan een laag bolognesesaus en daar de plakjes mozzarella bovenop.
-- Nu dit weer herhalen met een laag lasagnevellen, een laag bechamelsaus, een laag bolognesesaus en plakjes mozzarella.
-- Ten slotte nog een laag lasagnevellen, een laag bechamelsaus, een laag bolognesesaus en daarop een laag geraspte kaas. 
-- ! Eindig met een laag saus dus!
+## Preparing the lasagne
+- Slice the mozzarella balls into slices in advance.
+- Take the oven dish and grease it with butter or olive oil.
+- Put some lasagne sauce on the bottom, making sure the entire base is covered.
+- Place a layer of lasagne sheets on top of the sauce layer.
+- Then one layer of béchamel sauce, then a layer of bolognese sauce and the mozzarella slices on top.
+- Repeat this again with a layer of lasagne sheets, a layer of béchamel sauce, a layer of bolognese sauce and slices of mozzarella.
+- Finally another layer of lasagne sheets, a layer of béchamel sauce, a layer of bolognese sauce and on top a layer of grated cheese. 
+- ! Always finish with a layer of sauce!
 
-Plaats de ovenschaal in voor verwarmde oven en laat dit geheel nog 45 minuten door garen.
+Place the oven dish in the preheated oven and allow the whole thing to cook through for another 45 minutes.

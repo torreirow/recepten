@@ -4,10 +4,9 @@ ref: diner
 image: false
 category: dinner
 tags:
-  - null
   - quick
   - dinner
-time: 20+30
+time: 50 min
 quantity: 2-3
 ingredients:
   - name: Savory pie with spinach and ham

@@ -2,7 +2,7 @@
 title: Easy strawberry ice cream
 ref: strawberry-ice-cream
 image: true
-time: 30
+time: 30 min
 category: snacks
 tags:
   - sweet

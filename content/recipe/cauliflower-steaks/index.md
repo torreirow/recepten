@@ -2,7 +2,7 @@
 title: Cauliflower steaks with roasted red pepper & olive salsa
 ref: cauliflower-steaks
 image: true
-time: 30
+time: 30 min
 category: lunch
 tags:
   - vegan

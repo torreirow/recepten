@@ -4,33 +4,33 @@ ref: ''
 image: false
 category: dinner
 tags:
-  - low_carb
+  - low carb
   - dinner
 time: ''
-quantity: '2'
+quantity: 2
 ingredients:
-  - name: Bacon reepjes
+  - name: Bacon strips
     unit: gram
     amount: '150'
-  - name: Ui
+  - name: Onion
     unit: pcs
     amount: '1'
-  - name: Tomaten
+  - name: Tomatoes
     unit: gr
     amount: '300'
-  - name: Passata (tomaten saus)
+  - name: Passata (tomato sauce)
     unit: gr
     amount: '200'
-  - name: Groente bouillon
-    unit: blokje
+  - name: Vegetable stock cube
+    unit: cube
     amount: ½
-  - name: Kookzuivel
+  - name: Cooking cream
     unit: ml
     amount: '150'
-  - name: Gnocci
+  - name: Gnocchi
     unit: gr
     amount: '500'
-  - name: Strooikaas (low-carb)
+  - name: Grated cheese (low-carb)
     unit: taste
     amount: to
 side_image: ./images/gnocci_lowcarb.webp
@@ -38,20 +38,18 @@ resources: []
 
 ---
 
-- Doe 150 gram bacon-reepjes in de koekenpan en die laat je even goed krokant worden.
+- Put 150 grams of bacon strips in the frying pan and let them go nice and crispy.
 
-- Snipper ui en doe in de pan. Bak mee tot de ui een mooi bruin kleurtje krijgt.
+- Finely chop the onion and add to the pan. Fry until the onion gets a nice brown colour.
 
-- Snij 300 gram tomaten en voeg toe.
+- Slice 300 grams of tomatoes and add.
 
-- Voeg 200 gram passata toe, een half blokje groente boullion en 150ml
+- Add 200 grams of passata, half a vegetable stock cube and 150ml of cooking cream.
 
-- Daarbij goeie ik 200 gram passata, een half groente boeion blokje en 150ml kookzuivel.
+- Stir everything well together until you have a nice sauce.
 
-- Even goed door elkaar roeren totdat je een mooie saus krijgt.
+- Meanwhile, cook the gnocchi.
 
-- Ondertussen kook je de gnocci
+- Add the cooked gnocchi to the sauce.
 
-- Voeg de gekookte gnocci aan de saus toe
-
-- Voor de smaak kun je nog wat strooikaas.
+- To taste, you can add some grated cheese.

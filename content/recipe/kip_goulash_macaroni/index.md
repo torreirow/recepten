@@ -1,64 +1,64 @@
 ---
-title: Kip Goulash Macaroni
+title: Chicken Goulash Macaroni
 ref: ''
 image: true
 category: Dinner
-time: 30min
-quantity: 4pers
+time: 30 min
+quantity: 4
 tags:
-  - diner
-  - kip
-  - jorritsophie
-  - macaroni
+  - dinner
+  - chicken
+  - jorritsofie
+  - pasta
   - quick
 ingredients:
-  - name: Gehakt
+  - name: Minced meat
     unit: gram
     amount: '300'
-  - name: Kipfilet
+  - name: Chicken breast
     unit: gram
     amount: '600'
-  - name: Kippenbouillon
+  - name: Chicken stock
     unit: ml
     amount: '750'
-  - name: Paprika
-    unit: stuks
+  - name: Bell pepper
+    unit: pieces
     amount: '2'
-  - name: Ui
-    unit: stuks
+  - name: Onion
+    unit: pieces
     amount: '2'
-  - name: Knoflook
-    unit: teentjes
+  - name: Garlic
+    unit: cloves
     amount: '3'
-  - name: Crême fraiche
+  - name: Crème fraîche
     unit: ml
     amount: '200'
-  - name: Paprika poeder
+  - name: Paprika powder
     unit: tl
     amount: '2'
-  - name: Chili poeder
+  - name: Chilli powder
     unit: tl
     amount: '1'
-  - name: Laurierblaadje
-    unit: stuks
+  - name: Bay leaf
+    unit: pieces
     amount: '2'
-  - name: Karwijzaad
+  - name: Caraway seeds
     unit: tl
     amount: 1,5
 side_image: ./images/kipgoulashmetmacaroni.webp
 
 ---
 
-- Snijd de kip en paprika's in blokjes, snipper de uien en snijd de teentjes knoflook fijn
-- Giet een scheutje olie in de braadpan en bak de ui, knoflook en paprika aan voor 2-3 minuten
-- Voeg dan de kruiden toe en bak die even een minuutje mee
-- Voeg de tomatenblokjes en bouillon toe
-- Voeg de kipblokjes toe en breng de boel zachtjes aan de kook
-- Laat de kip goulash een minuut of 15-20 pruttelen.
-- Kook ondertussen de macaroni volgens de beschrijving van het pak macaroni
-- Na 15-20 minuten is de kip gaar
-- Voeg de pasta en de crême fraiche toe en meng het geheel
+- Cut the chicken and bell peppers into cubes, finely chop the onions and garlic cloves
+- Pour a splash of oil into the frying pan and fry the onion, garlic and bell pepper for 2-3 minutes
+- Add the spices and fry for a minute
+- Add the tomato pieces and stock
+- Add the chicken cubes and bring to a gentle boil
+- Let the chicken goulash simmer for about 15-20 minutes.
+- Meanwhile cook the macaroni according to the packet instructions
+- After 15-20 minutes the chicken is cooked through
+- Add the pasta and the crème fraîche and mix everything together
 
-Is de saus nog te dun? Dan kun je dit dikker maken met een maizena- of bloempapje, voordat je de macaroni toevoegd.
+Is the sauce still too thin? You can thicken it with a cornflour or flour slurry, before adding the macaroni.
 
-Roer voor het opdienen nog even goed door.
+Give everything a good stir before serving.

@@ -6,35 +6,35 @@ category: Drinks
 tags:
   - drinks
   - summer
-time: min. 4 h
-quantity: 1 liter
+time: min. 4 hours
+quantity: 1 litre
 ingredients:
-  - name: Thee naar smaak (bijvoorbeeld zwarte-, groene of kruidenthee)
-    unit: zakje
+  - name: Tea of choice (e.g. black, green or herbal tea)
+    unit: sachet
     amount: '8'
-  - name: Citroen (in plakjes)
-    unit: stuks
+  - name: Lemon (sliced)
+    unit: pcs
     amount: '1'
-  - name: Muntblaadjes (naar smaak)
-    unit: handje
+  - name: Mint leaves (to taste)
+    unit: handful
     amount: '1'
-  - name: Zoetstof naar keuze (suiker, honing,agavesiroop, stevia)
+  - name: Sweetener of choice (sugar, honey, agave syrup, stevia)
     unit: ''
     amount: ''
 side_image: ./images/icedtealemon.webp
 
 ---
 
-- Vul een grote kan met 1 liter koud water.
-- Voeg de theezakjes toe aan de kan met water.
-- Voeg de plakjes citroen en verse muntblaadjes toe aan de kan.
-- Dek de kan af en zet hem in de koelkast om te trekken. Laat de ijsthee minimaal 4 uur of gedurende de nacht in de koelkast staan voor een maximale smaakontwikkeling.
-- Na het trekken, verwijder de theezakjes en de citroenplakjes uit de kan.
-- Proef de ijsthee en voeg zoetstof naar smaak toe. Begin met een kleine hoeveelheid en voeg meer toe als dat nodig is.
-- Roer goed om de zoetstof op te lossen.
-- Vul glazen met ijsblokjes en schenk de ijsthee eroverheen.
-- Garneer met extra plakjes citroen en muntblaadjes, indien gewenst.
-- Serveer en geniet van de verfrissende zelfgemaakte ijsthee!
+- Fill a large jug with 1 litre of cold water.
+- Add the tea bags to the jug of water.
+- Add the lemon slices and fresh mint leaves to the jug.
+- Cover the jug and place in the fridge to steep. Leave the iced tea in the fridge for at least 4 hours or overnight for maximum flavour development.
+- After steeping, remove the tea bags and lemon slices from the jug.
+- Taste the iced tea and add sweetener to taste. Start with a small amount and add more if needed.
+- Stir well to dissolve the sweetener.
+- Fill glasses with ice cubes and pour the iced tea over them.
+- Garnish with extra lemon slices and mint leaves if desired.
+- Serve and enjoy the refreshing homemade iced tea!
 
 
 

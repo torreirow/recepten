@@ -1,65 +1,65 @@
 ---
-title: Gehaktballen - Wouters recept
+title: Meatballs - Wouter's recipe
 ref: "gehaktballen-wouters-recept"
 image: true
-category: hoofdgerecht
+category: main course
 tags:
-  - gehakt
-  - hollandse pot
-  - vlees
-time: 45 mins
-quantity: 4-5 grote ballen of 12-16 kleine ballen
+  - minced meat
+  - dutch
+  - meat
+time: 45 min
+quantity: 4-5 large balls or 12-16 small balls
 ingredients:
-  - name: Gehakt
+  - name: Minced meat
     amount: 500
     unit: g
-  - name: Gehaktkruiden (bijv. uitjes of croutons)
+  - name: Meatball seasoning (e.g. with onion or croutons)
     amount: 1
-    unit: zakje
-  - name: Zoete ketjap
+    unit: packet
+  - name: Sweet soy sauce (ketjap manis)
     amount: 2
     unit: tbsp
-  - name: Wit brood, sneetjes
+  - name: White bread, slices
     amount: 2
-    unit: stuks
-  - name: Pindakaas (optioneel)
+    unit: pieces
+  - name: Peanut butter (optional)
     amount: 1
     unit: tbsp
-  - name: Melk
-    amount: zoveel als nodig
+  - name: Milk
+    amount: as needed
     unit: ml
-  - name: Ei
+  - name: Egg
     amount: 1
-    unit: stuk
-  - name: Suiker (optioneel)
+    unit: piece
+  - name: Sugar (optional)
     amount: 1
     unit: tsp
-  - name: Bloem
+  - name: Flour
     amount: 0.5
     unit: cup (≈ 60 g)
-  - name: Boter of olie (om te bakken)
-    amount: naar wens
+  - name: Butter or oil (for frying)
+    amount: as desired
     unit: g/ml
 side_image: ./images/gehaktballen-wouters-recept.webp
 ---
-### **Bereiding**
-- Snijd de korsten van de sneetjes brood.  
-- Leg de sneetjes brood in een plonsje melk en laat 10 minuten weken.  
-- Meng de kruiden, het ei en de ketjap door het gehakt.  
-- Knijp het brood iets uit.  
-- Meng het brood door het gehaktmengsel en voeg de gehaktkruiden toe.  
-- Voeg eventueel de pindakaas toe voor een saté-achtige smaak.  
-- Draai 4 à 5 grote gehaktballen (100–125 g) of meerdere kleine (25–30 g) gehaktballen. Goed aandrukken!  
-- Strooi de bloem op een bordje.  
-- Rol de gehaktballen door de bloem zodat ze helemaal wit zijn.  
-- Laat de gehaktballen 5–10 minuten rusten in de koelkast.  
-- Smelt een flinke klont boter of gebruik een combinatie van boter en olijfolie in een braadpan.  
-- Braad de gehaktballen op een redelijk hoge temperatuur rondom bruin.  
-- Voeg melk toe in de pan zodat de gehaktballen iets in de melk staan.  
-- Breng het geheel aan de kook (de melk gaat wat schuimen).  
-- Voor een wat zoetere smaak kun je extra zoete ketjap of wat suiker toevoegen.  
-- Kook de gehaktballen in ongeveer 20 minuten gaar, draai ze af en toe om.  
+### **Preparation**
+- Remove the crusts from the slices of bread.  
+- Place the slices of bread in a splash of milk and soak for 10 minutes.  
+- Mix the seasoning, egg and soy sauce through the minced meat.  
+- Squeeze the bread out slightly.  
+- Mix the bread through the meat mixture and add the meatball seasoning.  
+- Optionally add the peanut butter for a satay-like flavour.  
+- Shape 4 to 5 large meatballs (100–125 g) or several small ones (25–30 g). Press firmly!  
+- Sprinkle flour onto a plate.  
+- Roll the meatballs through the flour until completely white.  
+- Leave the meatballs to rest in the fridge for 5–10 minutes.  
+- Melt a generous knob of butter or use a combination of butter and olive oil in a frying pan.  
+- Brown the meatballs all over at a fairly high temperature.  
+- Add milk to the pan so the meatballs are sitting slightly in the milk.  
+- Bring to the boil (the milk will foam a little).  
+- For a slightly sweeter flavour, you can add extra sweet soy sauce or a little sugar.  
+- Cook the meatballs for about 20 minutes, turning them occasionally.  
 
-### **Serveren**
-- Lekker met jus uit de pan eroverheen.  
+### **Serving**
+- Delicious with the gravy from the pan poured over them.  
 

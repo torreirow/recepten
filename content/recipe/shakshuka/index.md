@@ -1,59 +1,59 @@
 ---
-title: shakshuka
+title: Shakshuka
 ref: ''
 image: true
-category: diner
-time: 30min
+category: dinner
+time: 30 min
 quantity: 4
 tags:
   - jorritsofie
-  - vegetarisch
+  - vegetarian
 ingredients:
-  - name: Ui
+  - name: Onion
     unit: pcs
     amount: '1'
-  - name: Knoflook
-    unit: teentje
+  - name: Garlic
+    unit: clove
     amount: '1'
-  - name: Olijfolie
+  - name: Olive oil
     unit: el
     amount: '1'
-  - name: Komijn poeder
+  - name: Cumin powder
     unit: tsp
     amount: '1'
-  - name: Paprika poeder
-    unit: tl
+  - name: Paprika powder
+    unit: tsp
     amount: '1'
-  - name: Cayenne peper poeder
-    unit: tl
+  - name: Cayenne pepper powder
+    unit: tsp
     amount: '1'
-  - name: Venkel
+  - name: Fennel
     unit: pcs
     amount: '1'
-  - name: Verste tomaat
-    unit: gr
+  - name: Fresh tomato
+    unit: g
     amount: '300'
-  - name: Tomaten puree
+  - name: Tomato paste
     unit: tbsp
     amount: '1'
-  - name: Eieren
+  - name: Eggs
     unit: pcs
     amount: '4'
-  - name: Peper en zout naar smaak
+  - name: Salt and pepper to taste
     unit: ''
     amount: ''
 side_image: ./images/shakshuka_recept.webp
 
 ---
 
-- Neem een flinke koekenpan en verhit hierin de olijfolie
+- Take a large frying pan and heat the olive oil in it.
 
-- Fruit de uit toe en bak dit even mee.
+- Add the onion and sauté briefly.
 
-- Snijd ondertussen de venkel door de helft.
+- Meanwhile, cut the fennel in half.
 
-- Bak vervolgens de paprika en de mee on de pan tot deze zacht woren.
+- Then add the bell pepper and fennel to the pan and cook until soft.
 
-- Voeg de tomaatjes en tomatenpuree toe en laat even pruttelen tot de tomaatjes uit elkaar vallen en een saus vormen. Breng op smaak met peper en zout
+- Add the tomatoes and tomato paste and let simmer until the tomatoes break down and form a sauce. Season with salt and pepper.
 
-- Maak vier kuiltjes in de pan en breek hierin de eieren. Laat ze even meekoken tot het eiwit gestold is en serveer in de pan
+- Make four wells in the pan and crack the eggs into them. Let them cook until the egg whites have set and serve in the pan.

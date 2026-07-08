@@ -1,51 +1,50 @@
 ---
-title: Zilvervliesrijst met Groenten, Rozijnen en Walnoten
+title: Brown Rice with Vegetables, Raisins and Walnuts
 ref: "zilvervliesrijst_groenten_rozijnen_walnoten"
 image: true
 category: main
 tags:
-  - vegetarisch
-  - gezond
-  - rijst
-time: 30 mins
+  - vegetarian
+  - healthy
+  - rice
+time: 30 min
 quantity: 4
 ingredients:
-  - name: Bleekselderij
+  - name: Celery stalks
     amount: 6
-    unit: stengels
-  - name: Knolselderij
+    unit: stalks
+  - name: Celeriac
     amount: 0.5
-    unit: stuk
-  - name: Majoraan
+    unit: piece
+  - name: Marjoram
     amount: 1
-    unit: snufje
-  - name: Rijst (zilvervlies)
+    unit: pinch
+  - name: Rice (brown/wholegrain)
     amount: 400
     unit: g
-  - name: Rozijnen
+  - name: Raisins
     amount: 4
-    unit: el
-  - name: Ui
+    unit: tbsp
+  - name: Onion
     amount: 2
-    unit: kleine
-  - name: Gehakt
+    unit: small
+  - name: Minced meat
     amount: 4
-    unit: el
-  - name: Winterwortel
+    unit: tbsp
+  - name: Carrot
     amount: 2
-  - name: Walnoot
-    amount: naar smaak
+  - name: Walnuts
+    amount: to taste
 
 side_image: ./images/zilvervliesrijst_groenten_rozijnen_walnoten.webp
 ---
-### Bereiding
-1. Kook de zilvervliesrijst met de majoraan gaar.
-2. Week de rozijnen in water.
-3. Was ondertussen de groenten en snijd ze in stukjes.
-4. Kook de groenten, maar niet te lang. Zorg dat ze beetgaar zijn.
-5. Meng de groenten met de geweekte rozijnen.
-6. Garneer het gerecht met de walnoten.
-7. Voeg naar smaak verse kruiden toe.
+### Preparation
+1. Cook the brown rice with the marjoram until done.
+2. Soak the raisins in water.
+3. Meanwhile, wash the vegetables and cut them into pieces.
+4. Cook the vegetables, but not too long. Make sure they remain slightly firm.
+5. Mix the vegetables with the soaked raisins.
+6. Garnish the dish with the walnuts.
+7. Add fresh herbs to taste.
 
-Geniet van deze voedzame rijstschotel!
-
+Enjoy this nourishing rice dish!

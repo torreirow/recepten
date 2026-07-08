@@ -1,77 +1,76 @@
 ---
-title: Picanha van de BBQ  
+title: Picanha from the BBQ
 ref: "picanha-bbq"  
 image: true  
 category: main  
 tags:  
-  - vlees  
-  - bbq  
-  - reversed sear  
-time: 90 mins  
-quantity: 4-6  
+  - meat
+  - bbq
+  - reverse sear
+time: 90 min
+quantity: 4-6
 ingredients:  
-  - name: Picanha (staartstuk)  
+  - name: Picanha (rump cap)  
     amount: 1.3 - 1.5  
     unit: kg  
-  - name: Grof zeezout  
-    amount: naar smaak  
-  - name: Versgemalen zwarte peper  
-    amount: naar smaak  
-  - name: Dry rub (optioneel)  
-    amount: naar wens  
+  - name: Coarse sea salt  
+    amount: to taste  
+  - name: Freshly ground black pepper  
+    amount: to taste  
+  - name: Dry rub (optional)  
+    amount: to taste  
 
 tools:  
-  - Kernthermometer  
-  - Aluminiumfolie  
-  - Barbecue met twee zones  
-  - Aluminium lekbak  
+  - Meat thermometer  
+  - Aluminium foil  
+  - Barbecue with two zones  
+  - Aluminium drip tray  
 
 side_image: ./images/picanha-bbq.webp
 ---  
-### **Voorbereiding (ca. 1 uur vooraf)**  
-#### **Picanha voorbereiden**  
-   - Haal de Picanha uit de koelkast en verpakking.  
-   - Snijd overtollig vet weg, maar laat een vetlaag van ca. 7 mm intact.  
-   - Snijd de vetlaag kruislings in om kromtrekken te voorkomen en krokant resultaat te krijgen.  
-   - Dep het vlees droog met keukenpapier.  
+### **Preparation (approx. 1 hour ahead)**  
+#### **Preparing the Picanha**  
+   - Take the Picanha out of the fridge and packaging.  
+   - Trim excess fat, but leave a fat layer of approx. 7 mm intact.  
+   - Score the fat layer in a crosshatch pattern to prevent curling and achieve a crispy result.  
+   - Pat the meat dry with kitchen paper.  
 
-#### **Kruiden**  
-   - Bestrooi de Picanha met een dunne laag grof zeezout.  
-   - Breng versgemalen zwarte peper aan op de vleeskant.  
-   - Laat ca. 45 minuten rusten zodat de kruiden goed intrekken.  
+#### **Seasoning**  
+   - Sprinkle the Picanha with a thin layer of coarse sea salt.  
+   - Apply freshly ground black pepper to the meat side.  
+   - Leave to rest for approx. 45 minutes so the seasoning can penetrate.  
 
-#### **Optionele dry rub**  
-   - Voeg een dry rub naar keuze toe voor extra smaak.  
+#### **Optional dry rub**  
+   - Add a dry rub of your choice for extra flavour.  
 
-#### **Picanha op temperatuur laten komen**  
-   - Haal de Picanha 45 minuten voor het grillen uit de koelkast.  
-   - Bereid ondertussen de barbecue voor.  
+#### **Bringing the Picanha to temperature**  
+   - Take the Picanha out of the fridge 45 minutes before grilling.  
+   - In the meantime, prepare the barbecue.  
 
-### **Barbecue voorbereiden**  
-- Gebruik een barbecue met twee zones (directe en indirecte hitte).  
-- Houd een keteltemperatuur van 110 - 150°C aan.  
-- Plaats een aluminium lekbak onder het rooster om vet op te vangen.  
+### **Preparing the Barbecue**  
+- Use a barbecue with two zones (direct and indirect heat).  
+- Maintain a kettle temperature of 110 - 150°C.  
+- Place an aluminium drip tray under the grate to catch fat.  
 
-### **Bereiding – Reversed Sear Methode**  
-#### **Langzaam garen (indirecte hitte)**  
-   - Leg de Picanha met de vetkant boven op het rooster in de indirecte zone.  
-   - Sluit de deksel en laat garen tot een kerntemperatuur van 48°C (voor medium-rare).  
-   - Gebruik een kernthermometer om de temperatuur te controleren.  
-   - Dit duurt ongeveer 45-60 minuten.  
+### **Cooking – Reversed Sear Method**  
+#### **Slow cooking (indirect heat)**  
+   - Place the Picanha fat side up on the grate in the indirect zone.  
+   - Close the lid and cook until an internal temperature of 48°C (for medium-rare).  
+   - Use a meat thermometer to monitor the temperature.  
+   - This takes approximately 45-60 minutes.  
 
-#### **Rustperiode**  
-   - Haal de Picanha van de barbecue en wikkel losjes in aluminiumfolie.  
-   - Laat het vlees 10-15 minuten rusten.  
+#### **Resting period**  
+   - Remove the Picanha from the barbecue and wrap loosely in aluminium foil.  
+   - Let the meat rest for 10-15 minutes.  
 
-#### **Afgrillen (directe hitte)**  
-   - Stook de barbecue flink op voor directe hitte.  
-   - Gril de Picanha kort aan alle zijden tot de vetlaag krokant is.  
-   - Draai het vlees regelmatig en let op vlammen door smeltend vet.  
-   - Stop zodra de kerntemperatuur 55°C (medium-rare) bereikt.  
+#### **Searing (direct heat)**  
+   - Crank up the barbecue for direct heat.  
+   - Grill the Picanha briefly on all sides until the fat layer is crispy.  
+   - Turn the meat regularly and watch out for flare-ups from melting fat.  
+   - Stop once the internal temperature reaches 55°C (medium-rare).  
 
-### **Serveren**  
-- Snijd de Picanha haaks op de draad in dunne plakken.  
-- Serveer direct en geniet van een perfect gegaarde Picanha!  
+### **Serving**  
+- Slice the Picanha perpendicular to the grain into thin slices.  
+- Serve immediately and enjoy a perfectly cooked Picanha!  
 
-🔥 **Eet smakelijk!** 🔥  
-
+🔥 **Enjoy your meal!** 🔥  

@@ -1,70 +1,68 @@
 ---
-title: Roti Uit De Slowcooker
+title: Roti from the Slow Cooker
 ref: "roti_slowcooker"
 image: true
 category: dinner
 tags:
   - dinner
-  - slowcooker
+  - slow cooker
   - chicken
-  - Testing
-time: 4 hours 15 mins
+time: 4 hours 15 min
 quantity: 2
 ingredients:
 
-  - name: sjalot
+  - name: shallot
     amount: 1
     unit: pcs
-  - name: knoflook
+  - name: garlic
     amount: 2
     unit: cloves
-  - name: kipdijfilets
+  - name: chicken thigh fillets
     amount: 300
     unit: g
-  - name: kousenband
+  - name: yard-long beans
     amount: 400
     unit: g
-  - name: olijfolie
+  - name: olive oil
     amount: 1
     unit: tbsp
-  - name: komijnpoeder
+  - name: cumin powder
     amount: 1
     unit: tsp
   - name: sambal
     amount: 1
     unit: tsp
-  - name: geconcentreerde tomatenpuree
+  - name: concentrated tomato paste
     amount: 2
     unit: tbsp
   - name: garam masala
     amount: 2
     unit: tbsp
-  - name: krieltjes
+  - name: baby potatoes
     amount: 500
     unit: g
-  - name: kippenbouillon
+  - name: chicken stock
     amount: 200
     unit: ml
-  - name: eieren
+  - name: eggs
     amount: 2
     unit: pcs
-  - name: roti pannenkoeken
+  - name: roti flatbreads
     amount: 2
     unit: pcs
 side_image: ./images/roti_slowcooker.webp
 ---
 ### Step 1
-- Pel en snipper de sjalot. Pel en hak de knoflook fijn. Snijd de kip in blokjes en maak de kousenband schoon.
+- Peel and finely chop the shallot. Peel and mince the garlic. Cut the chicken into cubes and clean the yard-long beans.
 
 ### Step 2
-- Verdeel de olijfolie over de bodem van de slowcooker en voeg sjalot, knoflook en kip toe. Bestrooi met komijn, sambal, tomatenpuree, garam masala en wat peper en zout. Meng met een lepel zodat de kip bedekt is.
+- Spread the olive oil over the bottom of the slow cooker and add the shallot, garlic and chicken. Sprinkle with cumin, sambal, tomato paste, garam masala and some pepper and salt. Stir with a spoon so the chicken is coated.
 
 ### Step 3
-- Voeg de krieltjes en kousenband toe aan de slowcooker en giet de bouillon erbij. Doe de deksel erop en laat 4 uur garen op de hoge stand.
+- Add the baby potatoes and yard-long beans to the slow cooker and pour in the stock. Put the lid on and cook for 4 hours on the high setting.
 
 ### Step 4
-- Kook ondertussen de eieren hard, laat ze schrikken, pel en halveer.
+- Meanwhile, hard boil the eggs, cool in cold water, peel and halve.
 
 ### Step 5
-- Serveer de roti met het gekookte ei en de roti pannenkoek. Eet smakelijk!
-
+- Serve the roti with the hard-boiled egg and the roti flatbread. Enjoy your meal!

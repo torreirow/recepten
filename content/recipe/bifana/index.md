@@ -5,56 +5,55 @@ image: true
 category: dinner
 tags:
   - dinner
-  - portugal
-time: 30m
-quantity: 4/8
+  - portuguese
+time: 30 min
+quantity: 4-8
 ingredients:
-  - name: Varkenslapjes
-    unit: stuks
+  - name: Pork escalopes
+    unit: pieces
     amount: "4"
-  - name: Knoflook, fijngeraspt
-    unit: teentjes
+  - name: Garlic, finely grated
+    unit: cloves
     amount: "6"
-  - name: Droge witte wijn
+  - name: Dry white wine
     unit: ml
     amount: "250"
-  - name: Laurierblad
-    unit: stuks
+  - name: Bay leaf
+    unit: pieces
     amount: "1"
-  - name: Witte wijnazijn
+  - name: White wine vinegar
     unit: el
     amount: "1"
-  - name: Gerookte paprikapoeder
+  - name: Smoked paprika powder
     unit: el
     amount: "1"
-  - name: Zeezout
+  - name: Sea salt
     unit: el
     amount: "1"
-  - name: Italiaanse bollen
-    unit: stuks
+  - name: Italian rolls
+    unit: pieces
     amount: "4"
-  - name: Chili olie
+  - name: Chili oil
     unit: el
     amount: "4"
-  - name: Olijfolie extra vierge
+  - name: Extra virgin olive oil
     unit: el
     amount: "1"
-  - name: Mosterd
+  - name: Mustard
     unit:  
     amount: ""
 side_image: images/bifana.webp
 ---
 
-#### Voorbereiding
-- Sla het vlees plat en mals met een vleeshamer, of tussen twee stukjes plasticfolie met een zware pan, tot het vlees ca. ½ cm dik is. 
-- Halveer het vlees en meng in een kom met de knoflook, de wijn, het laurierblad, de witte wijnazijn, de gerookte paprikapoeder en het zout. 
-- Laat ca. 8 uur afgedekt marineren in de koelkast.
+#### Preparation
+- Pound the meat flat and tender with a meat mallet, or between two pieces of cling film with a heavy pan, until the meat is approximately ½ cm thick.
+- Halve the meat and mix in a bowl with the garlic, wine, bay leaf, white wine vinegar, smoked paprika powder and salt.
+- Leave to marinate covered in the fridge for approximately 8 hours.
 
-#### Bereiding
-- Snijd de Italiaanse bollen open en bestrijk de binnenkant met de chiliolie. 
-- Rooster de binnenkant broodjes in een droge koekenpan goudbruin. 
-- Haal de broodjes uit de pan en verhit de olijfolie in de pan. 
-- Voeg het vlees en een paar eetlepels van de marinade toe en bak het vlees goudbruin gaar.
-- Verdeel op ieder broodje 2 lappen vlees en drizzle er lekker veel mosterd er overheen. 
-- Serveer meteen.
-
+#### Cooking
+- Cut the Italian rolls open and brush the inside with the chili oil.
+- Toast the inside of the rolls golden brown in a dry frying pan.
+- Remove the rolls from the pan and heat the olive oil in the pan.
+- Add the meat and a few tablespoons of the marinade and cook the meat until golden brown.
+- Place 2 pieces of meat on each roll and drizzle generously with mustard.
+- Serve immediately.

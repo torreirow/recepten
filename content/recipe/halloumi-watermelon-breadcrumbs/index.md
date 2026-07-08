@@ -2,11 +2,11 @@
 title: Griddled halloumi with watermelon & caper breadcrumbs
 ref: halloumi-watermelon-breadcrumbs
 image: true
-time: 45
+time: 45 min
 category: dinner
 tags:
   - salad
-  - salty
+  - savoury
   - vegetarian
   - fruit
 ingredients:

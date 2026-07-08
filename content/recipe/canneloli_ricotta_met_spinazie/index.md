@@ -1,39 +1,39 @@
 ---
-title: Cannelloni met ricotta, spinazie en tomatensaus
+title: Cannelloni with Ricotta, Spinach and Tomato Sauce
 ref: cannelloni_ricotta_spinazie_tomatensaus
 image: true
 category: Dinner
 tags:
-  - Cannelloni
-  - Ovenschotel
-  - Italiaans
-  - Vegetarisch
-time: 30m prep, 40m cooking
-quantity: 4 people
+  - pasta
+  - oven dish
+  - italian
+  - vegetarian
+time: 70 min
+quantity: 4
 ingredients:
   - name: Cannelloni
     unit: g
     amount: "200"
-  - name: Spinazie
+  - name: Spinach
     unit: g
     amount: "400"
-  - name: Ui
+  - name: Onion
     unit: st
     amount: "1"
-  - name: Knoflook
-    unit: teentjes
+  - name: Garlic
+    unit: cloves
     amount: "2"
-  - name: Tomatenblokjes
+  - name: Chopped tomatoes
     unit: g
     amount: "800"
-  - name: Balsamicoazijn
+  - name: Balsamic vinegar
     unit: el
     amount: "1"
-  - name: Gedroogde oregano
+  - name: Dried oregano
     unit: el
     amount: "½"
-  - name: Verse basilicum
-    unit: handje
+  - name: Fresh basil
+    unit: handful
     amount: "1"
   - name: Ricotta
     unit: g
@@ -44,26 +44,26 @@ ingredients:
   - name: Mozzarella
     unit: g
     amount: "150"
-  - name: Ei
+  - name: Egg
     unit: st
     amount: "1"
-  - name: Zout
+  - name: Salt
     unit: tl
     amount: "½"
-  - name: Peper
+  - name: Pepper
     unit: tl
     amount: "¼"
 side_image: ./images/canneloli_ricotta_met_spinazie.webp
 ---
-- Verwarm de oven voor op 180 °C en vet een ruime ovenschaal licht in.
-- Snipper de ui en knoflook
+- Preheat the oven to 180 °C and lightly grease a large oven dish.
+- Finely chop the onion and garlic.
 
-- Verhit wat olie in twee koekenpannen en fruit de ui en knoflook tot de ui glazig is.
-- Bak de spinazie in één van de pannen tot deze volledig is geslonken.
-- Voeg in de andere pan de tomatenblokjes toe met balsamicoazijn, oregano, zout, peper en basilicum. Laat de saus op laag vuur zachtjes pruttelen.
-- Meng in een kom ricotta, 50 g van de mozzarella, mascarpone en het ei. Breng op smaak met peper.
-- Schep de gebakken spinazie met ui en knoflook door het kaasmengsel en roer goed door.
-- Vul de cannelloni met het ricotta-spinaziemengsel.
-- Schep een laagje tomatensaus in de ovenschaal en leg de gevulde cannelloni erop.
-- Verdeel de rest van de tomatensaus over de cannelloni en bestrooi met de resterende 100 g mozzarella.
-- Bak 40 minuten in de oven tot de pasta gaar is en de kaas goudbruin en krokant.
+- Heat some oil in two frying pans and sauté the onion and garlic until the onion is translucent.
+- Fry the spinach in one of the pans until it has completely wilted.
+- Add the chopped tomatoes to the other pan with balsamic vinegar, oregano, salt, pepper and basil. Let the sauce simmer gently on a low heat.
+- Mix ricotta, 50 g of the mozzarella, mascarpone and the egg in a bowl. Season with pepper.
+- Stir the fried spinach with onion and garlic through the cheese mixture and mix well.
+- Fill the cannelloni with the ricotta-spinach mixture.
+- Spread a layer of tomato sauce in the oven dish and lay the filled cannelloni on top.
+- Spread the remaining tomato sauce over the cannelloni and sprinkle with the remaining 100 g of mozzarella.
+- Bake for 40 minutes in the oven until the pasta is cooked and the cheese is golden brown and crispy.

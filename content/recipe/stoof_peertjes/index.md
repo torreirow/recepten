@@ -1,42 +1,42 @@
 ---
-title: Stoof Peertjes
+title: Stewed Pears
 ref: ""
 image: true
-category: sidedish
+category: side dish
 tags:
   - dinner
-time: 30m + 3-5h
+time: 30 min + 3-5 uur
 quantity: 5
 ingredients:
-  - name: Stoofperen
+  - name: Stewing pears
     unit: kg
     amount: "1"
-  - name: Rode wijn
+  - name: Red wine
     unit: ml
     amount: "500"
-  - name: Witte wijn
+  - name: White wine
     unit: ml
     amount: "250"
-  - name: (Stoofperen) suiker
+  - name: (Stewing pear) sugar
     unit: tbsp
     amount: "4-5"
-  - name: Kaneel
+  - name: Cinnamon
     unit: tsp
     amount: "1"
 side_image: images/stoof_peertjes.webp
 ---
 
-### Keuze van de wijn
-Voor een stevige "donkere" smaak, kies voor een stevige rode wijn.
-Voor een "zoetige" en "zachte" smaak, kies voor een fruitige wijn (fruitwijn?).
+### Choice of wine
+For a robust "dark" flavour, choose a full-bodied red wine.
+For a "sweet" and "mellow" flavour, choose a fruity wine (fruit wine?).
 
 
-## Bereiding
-- Schil de peren en verwijder het klokhuis  
-- Doe de peren in een grote pan en voeg de rode- en witte wijn toe  - Vul aan met water tot de peren net onder water staan  Breng aan de kook  
-- Voeg de suiker en kaneel toe en roer goed door.  
-- Laat het een 30 minuten zachtjes doorkoken en roer af en toe door
+## Preparation
+- Peel the pears and remove the core.
+- Place the pears in a large pan and add the red and white wine. Top up with water until the pears are just submerged. Bring to the boil.
+- Add the sugar and cinnamon and stir well.
+- Let it simmer gently for about 30 minutes, stirring occasionally.
 
-Je kunt nu op twee manieren verder:
-- Stoven: Zet vuur/kookplaat laag en laat minimaal 2,5u stoven, totdat ze  de gewenste zachtheid hebben 
-- Hooi Madam: zet in de hooi madam en laat +/- 4u staan  
+You can now continue in two ways:
+- Slow stewing: Turn the heat/hob to low and stew for at least 2.5 hours until they have reached the desired softness.
+- Hay box method: Place in the hay box and leave for approximately 4 hours.

@@ -1,66 +1,63 @@
 ---
-title: Bolognese saus Traditioneel
+title: Traditional Bolognese Sauce
 ref: ''
 image: false
 category: dinner
 tags:
-  - Italian
-  - Pasta
-time: 30 minutes
-quantity: 8 servings
+  - italian
+  - pasta
+time: 30 min
+quantity: 8
 ingredients:
-  - name: Rundergehakt
+  - name: Beef mince
     unit: gram
     amount: '650'
   - name: Passata di pomidoro
     unit: ml
     amount: '700'
-  - name: Tomatenpuree
-    unit: blikjes
+  - name: Tomato paste
+    unit: cans
     amount: '2'
-  - name: Witte uien
-    unit: stuks
+  - name: White onions
+    unit: pieces
     amount: '2'
-  - name: Knoflook
-    unit: teentjes
+  - name: Garlic
+    unit: cloves
     amount: '3'
-  - name: Winterpeen/Wortel
-    unit: stuks
+  - name: Carrot
+    unit: pieces
     amount: '2'
-  - name: Rode wijn
+  - name: Red wine
     unit: ml
     amount: '200'
-  - name: Volle melk
+  - name: Full-fat milk
     unit: ml
     amount: '50'
-  - name: Olijfolie
-    unit: eetlepels
+  - name: Olive oil
+    unit: tablespoons
     amount: '3'
-  - name: Rozemarijn (vers of gedroogd)
-    unit: takjes of theelepels
-    amount: 2 of 2
-  - name: Laurier
-    unit: blaadjes of theelepel
-    amount: 3 of 1 kleine
-  - name: Peper
-    unit: smaak
-    amount: naar
-  - name: Zout
-    unit: smaak
-    amount: naar
+  - name: Rosemary (fresh or dried)
+    unit: sprigs or teaspoons
+    amount: 2 or 2
+  - name: Bay leaf
+    unit: leaves or teaspoon
+    amount: 3 or 1 small
+  - name: Pepper
+    unit: taste
+    amount: to
+  - name: Salt
+    unit: taste
+    amount: to
 side_image: ./images/seed_631020_00002.webp
 
 ---
 
 
-
-
-
-1. Schil en snipper de ui, rasp de winterpeen.
-2. Verwarm de olijfolie in de pan en voeg de ui en winterpeen toe. Bak tot de ui glazig ziet.
-3. Braad het gehakt rul in een andere pan.
-4. Voeg het gehakt toe aan de ui en winterpeen mengsel.
-5. Schenk de rode wijn bij de ingrediënten en laat 5 minuten zachtjes pruttelen.
-6. Voeg de passata di pomedoro en tomatenpuree toe. Schenk ook de melk bij de saus.
-7. Laat de bolognese saus minstens 2 uur op een laag vuur pruttelen. Langer mag ook. Roer af en toe door. 
-8. Breng tot slot de saus op smaak met peper en zout en eventueel Italiaanse kruiden (of oregano)
+1. Peel and finely chop the onion, grate the carrot.
+2. Heat the olive oil in a pan and add the onion and carrot. Fry until the onion is translucent.
+3. Brown the mince in a separate pan, breaking it up as it cooks.
+4. Add the mince to the onion and carrot mixture.
+5. Pour in the red wine and let simmer gently for 5 minutes.
+6. Add the passata di pomodoro and tomato paste. Pour in the milk as well.
+7. Let the bolognese sauce simmer on a low heat for at least 2 hours. Longer is fine too. Stir occasionally.
+8. Finally, season the sauce with pepper and salt and optionally Italian herbs (or oregano).

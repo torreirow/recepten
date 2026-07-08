@@ -1,57 +1,55 @@
 ---
-title: Parelcouscous met Pompoen, Geitenkaas en Walnoten
+title: Pearl Couscous with Pumpkin, Goat Cheese and Walnuts
 ref: "parelcouscous_pompoen_geitenkaas_walnoten"
 image: true
 category: dinner
 tags:
   - dinner
   - vegetarian
-  - testing
-time: 30 mins
+time: 30 min
 quantity: 4
 ingredients:
 
-  - name: parelcouscous
+  - name: pearl couscous
     amount: 400
     unit: g
-  - name: dille
+  - name: dill
     amount: 1
     unit: tsp
-  - name: geitenkaas
+  - name: goat cheese
     amount: 100
     unit: g
-  - name: walnoten
+  - name: walnuts
     amount: 100
     unit: g
-  - name: rode bessen (takjes)
+  - name: red currants (sprigs)
     amount: 6
     unit: pcs
-  - name: gerookt paprikapoeder
+  - name: smoked paprika powder
     amount: 2
     unit: tsp
-  - name: pompoen blokjes
+  - name: pumpkin cubes
     amount: 800
     unit: g
-  - name: rucola
+  - name: rocket
     amount: 100
     unit: g
-  - name: zout
+  - name: salt
     amount: a generous pinch
     unit: none
-  - name: olijfolie
+  - name: olive oil
     amount: to taste
     unit: none
 side_image: ./images/parel_couscous_pompoen_geitenkaas_walnoten.webp
 ---
 ### Step 1
-- Verwarm de oven voor op 200 graden.
-- Verdeel de pompoenblokjes over een bakplaat en besprenkel met een beetje olijfolie en het gerookt paprikapoeder. Bak de pompoenblokjes ongeveer 20 minuten of tot ze gaar zijn.
+- Preheat the oven to 200 degrees.
+- Spread the pumpkin cubes on a baking tray and drizzle with a little olive oil and the smoked paprika powder. Bake the pumpkin cubes for about 20 minutes or until tender.
 
 ### Step 2
-- Kook de parelcouscous volgens de aanwijzingen op de verpakking in bouillon. Giet af zodra de parelcouscous gaar is en meng er een eetlepel olijfolie en een theelepel dille door.
+- Cook the pearl couscous according to the instructions on the packaging in stock. Drain once the pearl couscous is cooked and mix in a tablespoon of olive oil and a teaspoon of dill.
 
 ### Step 3
-- Hak de walnoten grof.
-- Verdeel de rucola over de borden. Meng de parelcouscous met de pompoen en verdeel dit over de rucola.
-- Strooi de rode bessen, gehakte walnoten en geitenkaas eroverheen. 
-
+- Roughly chop the walnuts.
+- Divide the rocket over the plates. Mix the pearl couscous with the pumpkin and divide over the rocket.
+- Scatter the red currants, chopped walnuts and goat cheese on top.

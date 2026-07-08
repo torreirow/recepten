@@ -4,39 +4,37 @@ ref: ''
 image: true
 category: Dinner
 tags:
-  - vegitarian
-  - sidedish
+  - vegetarian
+  - side dish
 ingredients:
-  - name: Wortelen
+  - name: Carrots
     unit: gram
     amount: '500'
-  - name: Bloem
+  - name: Flour
     unit: Eetlepel
     amount: '2'
-  - name: Olijfolie
-    unit: scheut
+  - name: Olive oil
+    unit: dash
     amount: '2'
-  - name: Paprika poeder
-    unit: smaak
-    amount: naar
-  - name: Peper (Cayenne)
-    unit: smaak
-    amount: naar
+  - name: Paprika powder
+    unit: taste
+    amount: to
+  - name: Pepper (Cayenne)
+    unit: taste
+    amount: to
 side_image: ./images/wortelfrietjes-met-parmezaa.webp
 
 ---
 
-{{< figure src="./images/wortelfrietjes-met-parmezaa.png" caption="lekker" >}}
-Maak de wortelen schoon
-Snijd ze in "patat" fomaat
-Doe de wortelpatat in een grote kom
-Giet olijfolie over de wortelen en roer rond met vork, zodat alle wortelen rondom met olie ingesmeerd zijn.
-Mix de paprika poeder en peper door de wortelpatat heen
-Mix de bloem door de wortelpatat heen. 
-Niet te veel, anders wordt het wat droog/korrelig.
+{{< figure src="./images/wortelfrietjes-met-parmezaa.png" caption="delicious" >}}
+Clean the carrots.
+Cut them into "chip" size.
+Place the carrot chips in a large bowl.
+Pour olive oil over the carrots and toss with a fork so all the carrots are coated with oil.
+Mix the paprika powder and pepper through the carrot chips.
+Mix the flour through the carrot chips.
+Not too much, otherwise it becomes a bit dry/grainy.
 
-Pak een grote bakplaat, leg er bakpapier op
-Verspreid de wortelpatat over de bakplaat.
-Let op: patatjes mogen elkaar niet aanraken. (Anders wordt die kant niet zo knapperig)
-
-
+Get a large baking tray and line it with baking paper.
+Spread the carrot chips over the baking tray.
+Note: the chips must not touch each other. (Otherwise that side won't get as crispy.)

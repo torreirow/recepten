@@ -1,58 +1,57 @@
 ---
-title: Krokante Aardappelpartjes uit de Oven / Airfryer  
+title: Crispy Potato Wedges from the Oven / Air Fryer
 ref: "krokante-aardappelpartjes"  
-truecategory: bijgerecht  
+truecategory: side dish  
 tags:  
-  - aardappelen  
-  - oven  
-  - airfryer  
-time: 30 mins  
-quantity: 4  
+  - potatoes
+  - oven
+  - air fryer
+time: 30 min
+quantity: 4
 ingredients:  
-  - name: Aardappelen  
+  - name: Potatoes  
     amount: 800  
     unit: g  
-  - name: Olijfolie  
+  - name: Olive oil  
     amount: 2  
     unit: el  
-  - name: Uiensoeppoeder  
+  - name: Onion soup powder  
     amount: 1  
     unit: el  
-  - name: Bloem (optioneel)  
+  - name: Flour (optional)  
     amount: 1  
     unit: el  
 
 side_image: ./images/krokante-aardappelpartjes.webp
 ---  
 
-### **Voorbereiding**  
-#### **Aardappelen voorbereiden**  
-   - Was de aardappelen schoon, maar laat de schil zitten.  
-   - Snijd de aardappelen in partjes van gelijke grootte.  
+### **Preparation**  
+#### **Preparing the potatoes**  
+   - Wash the potatoes clean, but leave the skin on.  
+   - Cut the potatoes into wedges of equal size.  
    
-#### **Op smaak brengen**  
-   - Doe de aardappelpartjes in een schaal.  
-   - Giet er een scheutje olijfolie overheen en hussel goed, zodat alle partjes bedekt zijn.  
-   - Voeg uiensoeppoeder toe en hussel opnieuw zodat de poeder goed verdeeld is over de aardappelen.  
-   - Voor extra krokante partjes kun je een beetje bloem toevoegen en dit goed door de aardappelen husselen.  
+#### **Seasoning**  
+   - Place the potato wedges in a bowl.  
+   - Drizzle with olive oil and toss well so that all wedges are coated.  
+   - Add the onion soup powder and toss again so that the powder is evenly distributed over the potatoes.  
+   - For extra crispy wedges you can add a little flour and toss this well through the potatoes.  
 
-#### **Oven of Airfryer voorbereiden**  
-   - Verwarm de oven voor op 200°C.  
-   - Als je de Airfryer gebruikt, stel de temperatuur in op 180°C.
+#### **Preparing the oven or Air Fryer**  
+   - Preheat the oven to 200°C.  
+   - If using the Air Fryer, set the temperature to 180°C.
 
-### **Bereiding**  
-#### **In de oven**  
-   - Verspreid de aardappelpartjes gelijkmatig op een bakplaat.  
-   - Bak de aardappelen in de voorverwarmde oven voor ongeveer 15-20 minuten, of totdat ze lekker krokant en goudbruin zijn.  
-   - Halverwege de baktijd kun je de aardappelen even omschudden voor een gelijkmatige garing.  
+### **Method**  
+#### **In the oven**  
+   - Spread the potato wedges evenly on a baking tray.  
+   - Bake the potatoes in the preheated oven for approximately 15-20 minutes, or until nicely crispy and golden brown.  
+   - Halfway through the baking time you can give the potatoes a shake for even cooking.  
 
-#### **In de Airfryer**  
-   - Plaats de aardappelpartjes in de Airfryer.  
-   - Bak de aardappelen voor ongeveer 12-15 minuten, afhankelijk van de grootte van de partjes en de Airfryer.  
-   - Schud de mand halverwege voor een gelijkmatige garing.
+#### **In the Air Fryer**  
+   - Place the potato wedges in the Air Fryer.  
+   - Cook the potatoes for approximately 12-15 minutes, depending on the size of the wedges and the Air Fryer.  
+   - Shake the basket halfway through for even cooking.
 
-### **Serveren**  
-- Serveer de aardappelpartjes direct, bijvoorbeeld als bijgerecht bij een barbecue of een vlees- of visgerecht.
+### **Serving**  
+- Serve the potato wedges immediately, for example as a side dish with a barbecue or a meat or fish dish.
 
-🔥 **Eet smakelijk!** 🔥
-
+🔥 **Enjoy your meal!** 🔥

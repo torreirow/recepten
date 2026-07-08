@@ -1,64 +1,64 @@
 ---
-title: Indian fried rice
+title: Indian Fried Rice
 ref: indian_fried_rice
 image: true
 category: Dinner
 tags:
-  - Rijst
-  - Aziatisch
-  - Pittig
-  - Vegetarisch
-time: 10m prep, 15m cooking
-quantity: 4 people
+  - rice
+  - asian
+  - spicy
+  - vegetarian
+time: 25 min
+quantity: 4
 ingredients:
-  - name: Gekookte rijst
+  - name: Cooked rice
     unit: cups
     amount: "2"
-  - name: Ui
+  - name: Onion
     unit: st
     amount: "1"
-  - name: Tomaat
+  - name: Tomato
     unit: st
     amount: "1"
-  - name: Groene chilipeper
+  - name: Green chilli pepper
     unit: st
     amount: "1"
-  - name: Knoflook
-    unit: teentjes
+  - name: Garlic
+    unit: cloves
     amount: "4"
-  - name: Komijnzaad
+  - name: Cumin seeds
     unit: el
     amount: "½"
-  - name: Olie
+  - name: Oil
     unit: el
     amount: "2"
-  - name: Gemengde groente
+  - name: Mixed vegetables
     unit: cups
     amount: "1½"
-  - name: Zout
+  - name: Salt
     unit: tl
     amount: "1"
-  - name: Chilipoeder
+  - name: Chilli powder
     unit: tl
     amount: "1"
-  - name: Zwarte peper
+  - name: Black pepper
     unit: tl
     amount: "1"
   - name: Garam masala
     unit: tl
     amount: "1"
-  - name: Schezwan saus
+  - name: Schezwan sauce
     unit: el
     amount: "1"
 side_image: ./images/indian_fried_rice.webp
 ---
 
-  - Verhit de olie in een pan op middelhoog vuur en voeg de komijnzaadjes toe tot ze beginnen te knetteren.
-  - Voeg de fijngehakte knoflook toe en bak kort tot het geurig is.
-  - Voeg de ui toe en bak tot deze goudbruin en licht gekaramelliseerd is.
-  - Voeg de tomaat en groene chilipeper toe en bak tot de tomaat zacht is.
-  - Voeg de gemengde groenten toe en bak enkele minuten tot ze licht gaar zijn.
-  - **Optioneel:** voeg de Schezwan saus toe en bak kort mee voor extra pit.
-  - Voeg zout, chilipoeder, zwarte peper en garam masala toe en meng goed.
-  - Voeg de gekookte rijst toe en schep voorzichtig om zodat alles goed gemengd is.
-  - ❗ Bak het geheel nog 2–3 minuten op hoog vuur voor een licht krokante structuur.
+  - Heat the oil in a pan over medium heat and add the cumin seeds until they start to splutter.
+  - Add the finely chopped garlic and fry briefly until fragrant.
+  - Add the onion and fry until golden brown and lightly caramelised.
+  - Add the tomato and green chilli pepper and fry until the tomato is soft.
+  - Add the mixed vegetables and fry for a few minutes until lightly cooked.
+  - **Optional:** add the Schezwan sauce and briefly fry together for extra heat.
+  - Add salt, chilli powder, black pepper and garam masala and mix well.
+  - Add the cooked rice and gently fold through so everything is well combined.
+  - ❗ Fry the whole mixture for another 2–3 minutes on high heat for a slightly crispy texture.

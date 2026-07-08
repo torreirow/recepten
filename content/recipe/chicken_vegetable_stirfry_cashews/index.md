@@ -6,83 +6,82 @@ category: main
 tags:
   - stir-fry
   - chicken
-  - Japanese
-  - testing
+  - japanese
 
-time: 30 mins
+time: 30 min
 quantity: 4
 ingredients:
-  - name: high-heat oil (zoals avocado- of druivenpitolie)
+  - name: high-heat oil (such as avocado or grapeseed oil)
     amount: 30
     unit: g
-  - name: kipfilet of kippendij
+  - name: chicken breast or chicken thigh
     amount: 450
     unit: g
-    note: "in hapklare stukjes gesneden"
+    note: "cut into bite-sized pieces"
   - name: broccoli
     amount: 400
     unit: g
-    note: "in roosjes, schoongemaakt"
-  - name: baby paksoi
+    note: "cut into florets, cleaned"
+  - name: baby bok choy
     amount: 800
     unit: g
-    note: "in de lengte gehalveerd of in kwarten gesneden"
-  - name: rode paprika
+    note: "halved or quartered lengthways"
+  - name: red bell pepper
     amount: 100
     unit: g
-    note: "in reepjes gesneden"
-  - name: witte ui
+    note: "cut into strips"
+  - name: white onion
     amount: 75
     unit: g
-    note: "in dunne plakjes gesneden"
-  - name: knoflook
+    note: "thinly sliced"
+  - name: garlic
     amount: 10
     unit: g
-    note: "fijngehakt"
-  - name: cashewnoten
+    note: "finely chopped"
+  - name: cashew nuts
     amount: 65
     unit: g
-  - name: sesamzaadjes
+  - name: sesame seeds
     amount: 20
     unit: g
-  - name: bosui
+  - name: spring onion
     amount: 20
     unit: g
-    note: "dun gesneden"
-  - name: kokossuiker (of bruine suiker)
+    note: "thinly sliced"
+  - name: coconut sugar (or brown sugar)
     amount: 100
     unit: g
-  - name: mirin (of vervanger zoals sake, marsala of zoete witte wijn)
+  - name: mirin (or substitute such as sake, marsala or sweet white wine)
     amount: 60
     unit: g
-  - name: tamari of sojasaus (of kokosaminos voor paleo)
+  - name: tamari or soy sauce (or coconut aminos for paleo)
     amount: 120
     unit: g
-  - name: rijstazijn
+  - name: rice vinegar
     amount: 60
     unit: g
-  - name: maizena (of arrowroot of aardappelzetmeel)
+  - name: cornstarch (or arrowroot or potato starch)
     amount: 10
     unit: g
     
 side_image: ./images/chicken_vegetable_stirfry_cashews.webp
 ---
 
-#### Notitie:
-- Maïzena gemengd met 30 g water
+#### Note:
+- Cornstarch mixed with 30 g water
 
-### Bereiding
-- Klop de marinade-ingrediënten door elkaar en zet opzij.
+### Preparation
+- Whisk the marinade ingredients together and set aside.
 
-- Zorg dat alle ingrediënten zijn gesneden en klaar om toe te voegen. Dep droog zodat de groenten niet gaan stomen.
+- Make sure all ingredients are cut and ready to add. Pat dry so the vegetables don't steam.
 
-- Verhit een zware koekenpan op hoog vuur. Voeg een theelepel olie toe en draai de pan zodat deze helemaal bedekt is.
+- Heat a heavy frying pan over high heat. Add a teaspoon of oil and swirl the pan to coat it completely.
 
-- Voeg de broccoli toe en bak 2-3 minuten tot deze heldergroen en net begint te worden. Haal uit de pan en zet apart.
+- Add the broccoli and fry for 2-3 minutes until bright green and just starting to char. Remove from the pan and set aside.
 
-- Voeg de paksoi, paprikareepjes en uiringen toe aan de pan. Bak een paar minuten tot de paksoi begint te slinken en de paprika’s beginnen te blaren. Haal uit de pan en zet apart bij de broccoli.
+- Add the bok choy, pepper strips and onion rings to the pan. Fry for a few minutes until the bok choy starts to wilt and the peppers start to blister. Remove from the pan and set aside with the broccoli.
 
-- Voeg de rest van de olie toe en draai de pan. Voeg de knoflook en kipstukjes toe en roer tot alle kipstukjes bruin zijn. Voeg de marinade toe en roer door de kip.
+- Add the remaining oil and swirl the pan. Add the garlic and chicken pieces and stir until all the chicken pieces are browned. Add the marinade and stir through the chicken.
 
-- Voeg de gebakken groenten terug in de pan en roer door de marinade. Indien gewenst, voeg een beetje maizena met water toe om in te dikken. Voeg de cashewnoten toe, strooi de sesamzaadjes erover, garneer met de bosui en serveer.
+- Add the fried vegetables back into the pan and stir through the marinade. If desired, add a little cornstarch with water to thicken. Add the cashew nuts, sprinkle the sesame seeds on top, garnish with the spring onion and serve.
 

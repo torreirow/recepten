@@ -6,7 +6,7 @@ category: dinner
 tags:
   - dinner
   - savoury
-time: 20m(prep) + 50m(baking)
+time: 70 min
 quantity: 6
 ingredients:
 

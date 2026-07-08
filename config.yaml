@@ -1,10 +1,10 @@
 baseURL: https://recepten.toorren.net
-languageCode: en-us
+locale: en-us
 title: Toorrenaer Recepten
 theme: summer-qremix
 params:
-  tagline: Family Best Recipes
-  copyright: © 2024 - W. van der Toorren
+  tagline: Familierecepten
+  copyright: © 2025 - W. van der Toorren
   links: []
   moreLinksTitle:
   moreLinks:
@@ -16,8 +16,8 @@ params:
   header_image: recepten-toorrenaer-banner.webp
   logo_image: logo.svg
   favicon_image: favicon.png
-  ingredientsLabel: Ingredients
-  instructionsLabel: Instructions
+  ingredientsLabel: Ingrediënten
+  instructionsLabel: Bereiding
 markup:
   goldmark:
     renderer:

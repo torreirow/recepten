@@ -16,8 +16,8 @@ params:
   header_image: recepten-toorrenaer-banner.webp
   logo_image: logo.svg
   favicon_image: favicon.png
-  ingredientsLabel: Ingrediënten
-  instructionsLabel: Bereiding
+  ingredientsLabel: Ingredients
+  instructionsLabel: Instructions
 markup:
   goldmark:
     renderer:

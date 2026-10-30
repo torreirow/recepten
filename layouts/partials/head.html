@@ -49,4 +49,8 @@
   <meta name="msapplication-TileColor" content="{{ .Site.Params.color }}">
   <meta name="theme-color" content="{{ .Site.Params.color }}">
 
+  {{- /* Umami-bezoekmeting (stats.toorren.net, anoniem, geen cookies); alleen in productie. */ -}}
+  {{- if hugo.IsProduction }}
+  <script defer src="https://stats.toorren.net/s.js" data-website-id="bc2d0ef2-9432-429a-ad1c-eeff0fa42d65" data-domains="recepten.toorren.net"></script>
+  {{- end }}
 </head>
